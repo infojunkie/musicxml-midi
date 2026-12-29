@@ -4,14 +4,12 @@ on: [push, pull_request]
 
 jobs:
   build:
-
+    if: "! contains(toJSON(github.event.commits.*.message), '[skip-ci]')"
     runs-on: ubuntu-latest
-
     strategy:
       matrix:
         node-version: [22, 24, 26]
         python-version: [3.14]
-
     steps:
     - name: Install dependencies
       run: sudo apt-get update && sudo apt-get install libxml2-utils xmlstarlet
