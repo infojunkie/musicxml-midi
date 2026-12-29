@@ -13,8 +13,7 @@ MusicXML to MIDI converter, including accompaniment generator using [Musical MID
 - `npm install && npm run build`
 
 # Convert a MusicXML score to MIDI
-- `npm run --silent convert:unroll song.musicxml > song-unrolled.musicxml` to unroll a MusicXML score by expanding all jumps and repeats
-  - Pass `generateMeasureIds=1` after the filename to replace measure IDs with stable IDs such as `m-P1-s3-n2a-rend4`. This records the part, one-based source position, original measure number and unrolled serial, even with `renumberMeasures=1`. Characters outside `[A-Za-z0-9._-]` in the number become underscores. By default, existing IDs are copied.
+- `npm run --silent convert:unroll song.musicxml > song-unrolled.musicxml` to unroll a MusicXML score by expanding all jumps and repeats. Param `renumberMeasures=1` ensures that measure numbers are not repeated; param `generateMeasureIds=1` generates stable and unique measure IDs such as `m-P1-s3-n2a-rend4`.
 - `npm run --silent convert:mma song.musicxml > song.mma` to both unroll a score and convert it to an MMA script
 - `npm run --silent convert:groove groove-name [chords="A,B,C"] [tempo=X] [count=Y] [keysig=Z] > groove.mma` to generate a groove MMA script
 - `npm run convert:midi /path/to/song.mma` to convert an MMA script to MIDI file at `/path/to/song.mid`
