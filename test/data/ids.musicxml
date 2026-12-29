@@ -1,0 +1,7 @@
+<score-partwise version="4.0">
+  <part-list><score-part id="P1"><part-name>Test</part-name></score-part></part-list>
+  <part id="P1">
+    <measure number="3" id="first"><barline location="left"><repeat direction="forward"/></barline></measure>
+    <measure number="3"><barline location="right"><repeat direction="backward"/></barline></measure>
+  </part>
+</score-partwise>

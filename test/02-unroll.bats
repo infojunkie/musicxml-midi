@@ -39,3 +39,12 @@ teardown() {
   run $(echo "$unroll" | xmllint --xpath "count(//measure[@number='1'])" -)
   assert_output --partial '2'
 }
+
+@test "unroll can identify repeat passes even when source numbers repeat" {
+  unroll=$(xslt3 -xsl:src/xsl/unroll.xsl -s:test/data/ids.musicxml "generateMeasureIds=1" "renumberMeasures=1")
+  echo "$unroll" | xmllint --schema src/xsd/musicxml.xsd --nonet --noout -
+  [ "$(echo "$unroll" | xmllint --xpath 'string(//measure[1]/@id)' -)" = 'm-P1-s1-n3-rend3' ]
+  [ "$(echo "$unroll" | xmllint --xpath 'string(//measure[2]/@id)' -)" = 'm-P1-s2-n3-rend4' ]
+  [ "$(echo "$unroll" | xmllint --xpath 'string(//measure[3]/@id)' -)" = 'm-P1-s1-n3-rend5' ]
+  [ "$(echo "$unroll" | xmllint --xpath 'string(//measure[4]/@id)' -)" = 'm-P1-s2-n3-rend6' ]
+}
