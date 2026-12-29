@@ -1,0 +1,138 @@
+// iReal Pro style: Jazz / Latin/Swing
+// Internal class: JazzLatinSwing
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: 'p4tran' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families plain; 7 usable variants.
+// 8-bar plan (generic): plain:first:-:0 plain:middle:A:0 plain:middle:A:1 plain:last:-:0 plain:middle:A:0 plain:middle:B:0 plain:middle:B:1 plain:last:-:1
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N35ED0 1 240t 90 ; 2.5 240t 90
+Drum Define N49ED0 1 1680t 50
+Drum Define N37ED0 2 240t 61
+Drum Define N44ED0 2 240t 59 ; 4 240t 59
+Drum Define N53ED0 2 480t 59 ; 3 240t 49 ; 3.5 480t 49 ; 4.5 1t 59
+Drum Define N59ED0 2 480t 49 ; 3 240t 39 ; 3.5 480t 39 ; 4.5 1t 49
+Drum Define N45ED0 4.5 1t 64
+Drum Define N35ED1 1 240t 90 ; 2.5 240t 90
+Drum Define N38ED1 1.5 240t 71 ; 2.4729 240t 62 ; 2.9729 240t 62 ; 3.9583 240t 74 ; 4.4583 20t 67
+Drum Define N53ED1 1.5 240t 48
+Drum Define N59ED1 1.5 240t 38
+Drum Define N44ED1 2 240t 59 ; 4 240t 59
+Drum Define N45ED1 2.5 240t 70 ; 3 240t 70
+Drum Define N43ED1 4 240t 74
+Drum Define N35ED2 1 240t 90 ; 2.5 240t 90 ; 4.5 1t 71
+Drum Define N38ED2 1.5 240t 84 ; 2 240t 84
+Drum Define N53ED2 1.5 240t 48 ; 2 480t 59 ; 3 240t 48 ; 3.5 480t 59 ; 4.5 1t 46
+Drum Define N59ED2 1.5 240t 38 ; 2 480t 49 ; 3 240t 38 ; 3.5 480t 49 ; 4.5 1t 36
+Drum Define N44ED2 2 240t 59 ; 4 240t 59
+Drum Define N45ED2 2.5 240t 77
+Drum Define N43ED2 3.5 240t 69 ; 4.5 1t 71
+Drum Define N35ED3 1 240t 90 ; 2.5 240t 90
+Drum Define N53ED3 1 480t 50 ; 2 480t 59 ; 3 240t 49 ; 3.5 480t 49 ; 4.5 1t 59
+Drum Define N59ED3 1 480t 40 ; 2 480t 49 ; 3 240t 39 ; 3.5 480t 39 ; 4.5 1t 49
+Drum Define N37ED3 2 240t 61
+Drum Define N44ED3 2 240t 59 ; 4 240t 59
+Drum Define N45ED3 4.5 1t 64
+Drum Define N35ED4 1 240t 90 ; 2.5 240t 90
+Drum Define N53ED4 1 480t 50 ; 2 480t 59 ; 3 240t 49 ; 3.5 240t 49 ; 4 240t 49 ; 4.5 1t 59
+Drum Define N59ED4 1 480t 40 ; 2 480t 49 ; 3 240t 39 ; 3.5 240t 39 ; 4 240t 39 ; 4.5 1t 49
+Drum Define N37ED4 2 240t 61
+Drum Define N44ED4 2 240t 59 ; 4 240t 59
+Drum Define N45ED4 4.5 1t 64
+Drum Define N35ED5 1 240t 90 ; 2.5 240t 90
+Drum Define N53ED5 1.5 240t 48 ; 2 480t 49 ; 3 480t 59 ; 4 240t 36 ; 4.5 1t 46
+Drum Define N59ED5 1.5 240t 38 ; 2 480t 39 ; 3 480t 49 ; 4 240t 26 ; 4.5 1t 36
+Drum Define N37ED5 2 240t 65
+Drum Define N44ED5 2 240t 59 ; 4 240t 59
+Drum Define N43ED5 2.5 240t 55 ; 3 240t 55
+Drum Define N45ED5 4 240t 78 ; 4.5 1t 71
+Drum Define N35ED6 1 240t 90 ; 2.5 240t 90
+Drum Define N53ED6 1.5 240t 48 ; 2 480t 59 ; 3 240t 48 ; 3.5 480t 59 ; 4.5 1t 46
+Drum Define N59ED6 1.5 240t 38 ; 2 480t 49 ; 3 240t 38 ; 3.5 480t 49 ; 4.5 1t 36
+Drum Define N37ED6 2 240t 65
+Drum Define N44ED6 2 240t 59 ; 4 240t 59
+Drum Define N43ED6 2.5 240t 55 ; 3 240t 55
+Drum Define N45ED6 4 240t 78 ; 4.5 1t 71
+
+Begin Drum-N35
+    Tone 35
+    Articulate 100
+    Sequence N35ED0 N35ED3 N35ED4 N35ED1 N35ED3 N35ED5 N35ED6 N35ED2
+End
+
+Begin Drum-N37
+    Tone 37
+    Articulate 100
+    Sequence N37ED0 N37ED3 N37ED4 z N37ED3 N37ED5 N37ED6 z
+End
+
+Begin Drum-N38
+    Tone 38
+    Articulate 100
+    Sequence z z z N38ED1 z z z N38ED2
+End
+
+Begin Drum-N43
+    Tone 43
+    Articulate 100
+    Sequence z z z N43ED1 z N43ED5 N43ED6 N43ED2
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence N44ED0 N44ED3 N44ED4 N44ED1 N44ED3 N44ED5 N44ED6 N44ED2
+End
+
+Begin Drum-N45
+    Tone 45
+    Articulate 100
+    Sequence N45ED0 N45ED3 N45ED4 N45ED1 N45ED3 N45ED5 N45ED6 N45ED2
+End
+
+Begin Drum-N49
+    Tone 49
+    Articulate 100
+    Sequence N49ED0 z z z z z z z
+End
+
+Begin Drum-N53
+    Tone 53
+    Articulate 100
+    Sequence N53ED0 N53ED3 N53ED4 N53ED1 N53ED3 N53ED5 N53ED6 N53ED2
+End
+
+Begin Drum-N59
+    Tone 59
+    Articulate 100
+    Sequence N59ED0 N59ED3 N59ED4 N59ED1 N59ED3 N59ED5 N59ED6 N59ED2
+End
+
+Chord Define C1 1.3333 720t 80 ; 2.8333 960t 80
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 480t 1+ 100 ; 2 480t 1+ 112 ; 3 1t 1++ 101
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Jazz-LatinSwing  iReal Pro Jazz: Latin/Swing

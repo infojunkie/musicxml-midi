@@ -1,0 +1,114 @@
+// iReal Pro style: Latin / Cuba: Bolero
+// Internal class: LatinCubaBolero
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4A' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families plain; 4 usable variants.
+// 8-bar plan (generic): plain:first:-:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:0 plain:middle:A:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N42ED0 1 240t 35 ; 1.5 120t 35 ; 1.75 120t 35 ; 2 240t 35 ; 2.5 240t 35 ; 3 240t 35 ; 3.5 240t 35 ; 4 240t 35 ; 4.5 1t 35
+Drum Define N57ED0 1 240t 40
+Drum Define N62ED0 1 240t 90 ; 1.5 240t 90 ; 2.5 240t 90 ; 3 240t 90
+Drum Define N70ED0 1 240t 60 ; 1.5 120t 60 ; 1.75 120t 60 ; 2 240t 60 ; 2.5 240t 60 ; 3 240t 60 ; 3.5 240t 60 ; 4 240t 60 ; 4.5 1t 60
+Drum Define N37ED0 2 240t 50 ; 4 240t 50
+Drum Define N61ED0 2 240t 120
+Drum Define N64ED0 3.5 240t 80 ; 4.5 1t 80
+Drum Define N63ED0 4 240t 80
+Drum Define N42ED1 1 240t 35 ; 1.5 240t 35 ; 2 240t 35 ; 2.5 240t 35 ; 3 240t 35 ; 3.5 240t 35 ; 4 240t 35 ; 4.5 1t 35
+Drum Define N62ED1 1 240t 90 ; 1.5 240t 90 ; 2.5 240t 90 ; 3 240t 90
+Drum Define N70ED1 1 240t 60 ; 1.5 240t 60 ; 2 240t 60 ; 2.5 240t 60 ; 3 240t 60 ; 3.5 240t 60 ; 4 240t 60 ; 4.5 1t 60
+Drum Define N37ED1 2 240t 50 ; 4 240t 60
+Drum Define N61ED1 2 240t 120
+Drum Define N64ED1 3.5 240t 80 ; 4.5 1t 80
+Drum Define N63ED1 4 240t 80
+Drum Define N42ED2 1 240t 35 ; 1.5 120t 35 ; 1.75 120t 35 ; 2 240t 35 ; 2.5 240t 35 ; 3 240t 35 ; 3.5 240t 35 ; 4 240t 35 ; 4.5 1t 35
+Drum Define N62ED2 1 240t 90 ; 1.5 240t 90 ; 2.5 240t 90 ; 3 240t 90
+Drum Define N70ED2 1 240t 60 ; 1.5 120t 60 ; 1.75 120t 60 ; 2 240t 60 ; 2.5 240t 60 ; 3 240t 60 ; 3.5 240t 60 ; 4 240t 60 ; 4.5 1t 60
+Drum Define N37ED2 2 240t 50 ; 4 240t 50
+Drum Define N61ED2 2 240t 120
+Drum Define N64ED2 3.5 240t 80 ; 4.5 1t 80
+Drum Define N63ED2 4 240t 80
+Drum Define N42ED3 1 240t 35 ; 1.5 240t 35 ; 2 240t 35 ; 2.5 240t 35 ; 3 240t 35 ; 3.5 240t 35 ; 4 240t 35 ; 4.5 1t 35
+Drum Define N62ED3 1 240t 90 ; 1.5 240t 90 ; 2.5 240t 90 ; 3 240t 90
+Drum Define N70ED3 1 240t 60 ; 1.5 240t 60 ; 2 240t 60 ; 2.5 240t 60 ; 3 240t 60 ; 3.5 240t 60 ; 4 240t 60 ; 4.5 1t 60
+Drum Define N37ED3 2 240t 50 ; 4 240t 60
+Drum Define N61ED3 2 240t 120
+Drum Define N64ED3 3.5 240t 80 ; 4.5 1t 80
+Drum Define N63ED3 4 240t 80
+
+Begin Drum-N37
+    Tone 37
+    Articulate 100
+    Sequence N37ED0 N37ED2 N37ED3 N37ED1 N37ED2 N37ED2 N37ED3 N37ED1
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED0 N42ED2 N42ED3 N42ED1 N42ED2 N42ED2 N42ED3 N42ED1
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED0 z z z z z z z
+End
+
+Begin Drum-N61
+    Tone 61
+    Articulate 100
+    Sequence N61ED0 N61ED2 N61ED3 N61ED1 N61ED2 N61ED2 N61ED3 N61ED1
+End
+
+Begin Drum-N62
+    Tone 62
+    Articulate 100
+    Sequence N62ED0 N62ED2 N62ED3 N62ED1 N62ED2 N62ED2 N62ED3 N62ED1
+End
+
+Begin Drum-N63
+    Tone 63
+    Articulate 100
+    Sequence N63ED0 N63ED2 N63ED3 N63ED1 N63ED2 N63ED2 N63ED3 N63ED1
+End
+
+Begin Drum-N64
+    Tone 64
+    Articulate 100
+    Sequence N64ED0 N64ED2 N64ED3 N64ED1 N64ED2 N64ED2 N64ED3 N64ED1
+End
+
+Begin Drum-N70
+    Tone 70
+    Articulate 100
+    Sequence N70ED0 N70ED2 N70ED3 N70ED1 N70ED2 N70ED2 N70ED3 N70ED1
+End
+
+Chord Define C1 1 1440t 110 ; 2.5021 719t 110 ; 3.9958 2t 110
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 960t 1 100 ; 2.5 240t 1 100 ; 3 1t 1+ 100
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Latin-CubaBolero  iReal Pro Latin: Cuba: Bolero

@@ -1,0 +1,190 @@
+// iReal Pro "Medium Blues" — reverse-engineered groove
+//
+// Source: iReal Pro 2025.10 (macOS), built-in Blues pack style
+//         BluesChicagoShuffle (drums/bass/harmony classes).
+// The app has no playback style literally named "Medium Blues": that is
+// the descriptive style field stored in the Crossroads song URL.  This
+// groove transcribes the Chicago Shuffle style, the pack's medium-tempo
+// shuffle and the musical match for Crossroads.
+//
+// Patterns decoded from the Swift binary (480 PPQ MIDI byte streams):
+//   drums   : p44middle (closed hat, first phrase), 44middle (open hat,
+//             later phrases), 16th kick/snare fills at bars 4 and 12
+//   harmony : p4 v0 and harmony2 "4" v0
+//   bass    : 4dominant (+ the engine's beat-4 pickup note)
+//
+// iReal Pro note tokens: R18=root, R1F=fifth, R21=+9 (sixth),
+// R22=+10 (flat seventh).  Drum notes 35/36/40/42/46/57 match the
+// bundled Blues-Chicago Shuffle.mid demo.
+
+Begin Doc
+
+  Medium blues shuffle, transcribed from iReal Pro's Blues:
+  Chicago Shuffle style (the "Medium Blues" style tag used by the
+  Crossroads demo chart).
+
+End
+
+SeqClear
+Time 4/4
+TimeSig 4/4
+SeqSize 12
+Tempo 90
+
+////////////////////////////////////////////////////////////////////////
+// Drums
+// Phrase 1 (bars 1-4): closed hi-hat on eighths (p44middle).
+// Phrase 2/3 (bars 5-12): open hi-hat on beats (44middle), crash at the
+// phrase start, and a 16th-note kick/snare fill at bars 4 and 12.
+
+Drum Define MB-Kick \
+    1 260t 127 ; 1+3+3 160t 40 ; 2 160t 127 ; 2+3+3 160t 40 ; \
+    3 240t 127 ; 3+3+3 160t 40 ; 4 240t 127 ; 4+3+3 160t 40
+
+Drum Define MB-Kick2 \
+    1 240t 127 ; 1+3+3 160t 51 ; 2 160t 127 ; 2+3+3 160t 51 ; \
+    3 240t 127 ; 3+3+3 160t 51 ; 4 240t 127 ; 4+3+3 160t 51
+
+Drum Define MB-KickFill \
+    1 160t 96 ; 1+3 160t 99 ; 1+3+3 160t 103 ; 2 160t 105 ; \
+    2+3 160t 107 ; 2+3+3 160t 110 ; 3 160t 113 ; 3+3 160t 115 ; \
+    3+3+3 160t 121 ; 4 160t 123 ; 4+3 160t 125 ; 4+3+3 160t 126
+
+// Closed hi-hat, on every eighth.
+Drum Define MB-Hat \
+    1 320t 55 ; 1+3+3 160t 35 ; 2 320t 55 ; 2+3+3 160t 35 ; \
+    3 320t 55 ; 3+3+3 160t 35 ; 4 320t 55 ; 4+3+3 160t 35
+
+// Open hi-hat, on the beats only.
+Drum Define MB-HatOpen \
+    1 480t 45 ; 2 480t 55 ; 3 480t 44 ; 4 480t 55
+
+Drum Define MB-HatFill \
+    1 320t 55 ; 1+3+3 160t 35 ; 2 320t 55 ; 2+3+3 160t 35 ; \
+    3 320t 55 ; 3+3+3 160t 35 ; 4 320t 55 ; 4+3+3 160t 24
+
+// Second phrase start: crash replaces the downbeat hat.
+Drum Define MB-HatOpenNo1 \
+    2 480t 55 ; 3 480t 44 ; 4 480t 55
+
+// Final-bar fill (open-hat phrase).
+Drum Define MB-HatFill2 \
+    1 480t 66 ; 2 480t 65 ; 3 160t 55 ; 3+3 160t 60 ; \
+    3+3+3 160t 64 ; 4 160t 70 ; 4+3 160t 75 ; 4+3+3 160t 80
+
+Drum Define MB-Snare 2 160t 88 ; 4 240t 88
+Drum Define MB-Snare2 2 160t 97 ; 4 240t 97
+
+Drum Define MB-SnareFill \
+    1 160t 85 ; 1+3 160t 65 ; 1+3+3 160t 65 ; 2 160t 90 ; \
+    2+3 160t 70 ; 2+3+3 160t 70 ; 3 160t 95 ; 3+3 160t 75 ; \
+    3+3+3 160t 75 ; 4 160t 101 ; 4+3 160t 85 ; 4+3+3 160t 85
+
+Drum Define MB-SnareFill2 \
+    1 160t 73 ; 1+3 160t 78 ; 1+3+3 160t 78 ; 2 160t 80 ; \
+    2+3 160t 84 ; 2+3+3 160t 84 ; 3 160t 88 ; 3+3 160t 90 ; \
+    3+3+3 160t 90 ; 4 160t 93 ; 4+3 160t 95 ; 4+3+3 160t 101
+
+Begin Drum-Kick
+    Articulate 100
+    Tone 35
+    Sequence MB-Kick MB-Kick MB-Kick MB-KickFill \
+             MB-Kick2 MB-Kick2 MB-Kick2 MB-Kick2 \
+             MB-Kick2 MB-Kick2 MB-Kick2 MB-KickFill
+End
+
+Begin Drum-Hat
+    Articulate 100
+    Tone 42 42 42 42 46 46 46 46 46 46 46 46
+    Sequence MB-Hat MB-Hat MB-Hat MB-HatFill \
+             MB-HatOpenNo1 MB-HatOpen MB-HatOpen MB-HatOpen \
+             MB-HatOpen MB-HatOpen MB-HatOpen MB-HatFill2
+End
+
+Begin Drum-Snare
+    Articulate 100
+    Tone 40
+    Sequence MB-Snare MB-Snare MB-Snare MB-SnareFill \
+             MB-Snare2 MB-Snare2 MB-Snare2 MB-Snare2 \
+             MB-Snare2 MB-Snare2 MB-Snare2 MB-SnareFill2
+End
+
+Begin Drum-Crash
+    Articulate 100
+    Tone 57
+    Sequence z z z z { 1 1 80 } z z z z z z z
+End
+
+////////////////////////////////////////////////////////////////////////
+// Bass
+// 4dominant: R18@0 (320t), R1F@320 (160t), R21@480 (320t),
+//            R1F@800 (160t), R22@960 (480t), R21@1440 (480t),
+// plus the engine's pickup R1F at 1760 (160t).
+// MMA degrees for a dominant (mixolydian) chord:
+//   R18=1, R1F=5, R21=6, R22=7 (the mixolydian seventh = flat seventh).
+
+Bass Define MB-Bass \
+    1 320t 1 127 ; 1+3+3 160t 5 127 ; 2 320t 6 127 ; \
+    2+3+3 160t 5 127 ; 3 480t 7 127 ; 4 320t 6 127 ; \
+    4+3+3 160t 5 127
+
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence MB-Bass
+End
+
+////////////////////////////////////////////////////////////////////////
+// Harmony (piano)
+// p4 v0: m1,m2 at beat 1, m3,m4,m5 at beat 1+2/3, velocity 65.
+// MMA chord patterns play the chord's notes; the volume list splits the
+// voicing into the low pair and the upper three notes.
+
+Chord Define MB-Piano \
+    1 65t 0 65 0 65 ; 2+3+3 65t 65 0 65 65
+
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence MB-Piano
+End
+
+////////////////////////////////////////////////////////////////////////
+// Second harmony (guitar)
+// harmony2 "4" variant 0: m1,m2 at 0; m4 at 320; m3 at 480;
+// m1,m2 at 800; m1,m2 at 1280.  Velocities 90/61.
+
+Chord Define MB-Guitar \
+    1 160t 90 90 0 0 ; 1+3+3 160t 0 0 0 61 ; \
+    2 160t 0 0 61 0 ; 2+3+3 160t 90 90 0 0 ; \
+    3+3+3 160t 90 90 0 0
+
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence MB-Guitar
+End
+
+DefGroove Blues-ChicagoShuffle  Medium blues (iReal Pro Blues: Chicago Shuffle)
+
+////////////////////////////////////////////////////////////////////////
+// Ending: one held A7 bar.  Matches the demo's final bar: bass root
+// (velocity 100), full piano/guitar chord, kick 36 + crash 57.
+
+Groove Blues-ChicagoShuffle
+
+Drum-Kick  Tone 36
+Drum-Kick  Sequence { 1 1 127 }
+Drum-Hat   Sequence z
+Drum-Snare Sequence z
+Drum-Crash Sequence { 1 1 65 }
+Bass       Sequence { 1 1 1 100 }
+Chord-Piano  Sequence { 1 1 69 }
+Chord-Guitar Sequence { 1 1 73 }
+
+DefGroove Blues-ChicagoShuffleEnd  Held A7 ending for the medium blues.

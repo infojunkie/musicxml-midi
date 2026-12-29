@@ -1,0 +1,124 @@
+// iReal Pro style: Blues / Flat Tire
+// Internal class: BluesFlatTire
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p/plain; 10 usable variants.
+// 12-bar plan (demo-derived): p:middle:-:0 p:middle:-:0 p:middle:-:0 p:last:-:2 plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 12
+Tempo 120
+
+Drum Define N36ED0 1 320t 110 ; 2 800t 110 ; 3 800t 110 ; 4 320t 110
+Drum Define N57ED0 1 1760t 80
+Drum Define N40ED0 1.6667 1440t 46 ; 2 1280t 110 ; 2.6667 960t 45 ; 3.6667 480t 45 ; 4 320t 110 ; 4.6667 1t 45
+Drum Define N44ED0 2 320t 61 ; 4 320t 61
+Drum Define N51ED0 2 1280t 55 ; 2.6667 960t 41 ; 3 800t 40 ; 3.6667 480t 41 ; 4 320t 55 ; 4.6667 1t 41
+Drum Define N36ED1 1 320t 110 ; 2 800t 110 ; 3 800t 110 ; 4 320t 110
+Drum Define N51ED1 1 1760t 40 ; 1.6667 1440t 41 ; 2 1280t 55 ; 2.6667 960t 41 ; 3 800t 40 ; 3.6667 480t 41 ; 4 320t 55
+Drum Define N40ED1 1.6667 320t 46 ; 2 1280t 110 ; 2.6667 960t 45 ; 3.6667 480t 74 ; 4 320t 87 ; 4.3333 160t 97 ; 4.6667 1t 104
+Drum Define N44ED1 2 320t 61 ; 4 320t 61
+Drum Define N36ED2 1 320t 110 ; 2 800t 110 ; 3 800t 110 ; 4 320t 110
+Drum Define N51ED2 1 1760t 40 ; 1.6667 1440t 41 ; 2 1280t 55 ; 2.6667 960t 41 ; 3 800t 40 ; 3.6667 480t 41 ; 4 320t 55
+Drum Define N40ED2 1.6667 320t 46 ; 2 1280t 110 ; 2.6667 960t 45 ; 3.3333 640t 61 ; 3.6667 480t 74 ; 4 320t 87 ; 4.3333 160t 97 ; 4.6667 1t 104
+Drum Define N44ED2 2 320t 61 ; 4 320t 61
+Drum Define N36ED3 1 320t 110 ; 2 800t 110 ; 3 800t 110 ; 4 320t 110
+Drum Define N51ED3 1 1760t 40 ; 1.6667 1440t 41 ; 2 1280t 55 ; 2.6667 960t 41 ; 3 800t 40 ; 3.6667 480t 41 ; 4 320t 55
+Drum Define N40ED3 1.6667 320t 22 ; 2 1280t 28 ; 2.3333 1120t 35 ; 2.6667 960t 39 ; 3 800t 45 ; 3.3333 640t 55 ; 3.6667 480t 66 ; 4 320t 79 ; 4.3333 160t 92 ; 4.6667 1t 107
+Drum Define N44ED3 2 320t 61 ; 4 320t 61
+Drum Define N36ED4 1 320t 110 ; 2 800t 110 ; 3 800t 110 ; 4 320t 110
+Drum Define N51ED4 1 1760t 40 ; 1.6667 1440t 41 ; 2 1280t 55 ; 2.6667 960t 41 ; 3 800t 40 ; 3.6667 480t 41 ; 4 320t 55
+Drum Define N40ED4 1.6667 320t 46 ; 2 1280t 110 ; 2.6667 960t 45 ; 3.6667 480t 45 ; 4 320t 110 ; 4.6667 1t 45
+Drum Define N44ED4 2 320t 61 ; 4 320t 61
+Drum Define N36ED5 1 320t 110 ; 2 800t 110 ; 3 800t 110 ; 4 320t 110
+Drum Define N57ED5 1 1760t 80
+Drum Define N40ED5 1.6667 1440t 16 ; 2 1280t 80 ; 2.6667 960t 15 ; 3.6667 480t 15 ; 4 320t 80 ; 4.6667 1t 15
+Drum Define N44ED5 2 320t 78 ; 4 320t 78
+Drum Define N42ED5 2 1280t 70 ; 2.6667 960t 56 ; 3 800t 55 ; 3.6667 480t 56 ; 4 320t 70 ; 4.6667 1t 56
+Drum Define N36ED6 1 320t 110 ; 2 800t 110 ; 3 800t 110 ; 4 320t 110
+Drum Define N42ED6 1 1760t 55 ; 1.6667 1440t 56 ; 2 1280t 70 ; 2.6667 960t 56 ; 3 800t 55 ; 3.6667 480t 56 ; 4 320t 70
+Drum Define N40ED6 1.6667 320t 16 ; 2 1280t 80 ; 2.6667 960t 15 ; 3.6667 480t 44 ; 4 320t 57 ; 4.3333 160t 67 ; 4.6667 1t 74
+Drum Define N44ED6 2 320t 78 ; 4 320t 78
+Drum Define N36ED7 1 320t 110 ; 2 800t 110 ; 3 800t 110 ; 4 320t 110
+Drum Define N42ED7 1 1760t 55 ; 1.6667 1440t 56 ; 2 1280t 70 ; 2.6667 960t 56 ; 3 800t 55 ; 3.6667 480t 56 ; 4 320t 70
+Drum Define N40ED7 1.6667 320t 16 ; 2 1280t 80 ; 2.6667 960t 15 ; 3.3333 640t 31 ; 3.6667 480t 44 ; 4 320t 57 ; 4.3333 160t 67 ; 4.6667 1t 74
+Drum Define N44ED7 2 320t 78 ; 4 320t 78
+Drum Define N36ED8 1 320t 110 ; 2 800t 110 ; 3 800t 110 ; 4 320t 110
+Drum Define N42ED8 1 1760t 55 ; 1.6667 1440t 56 ; 2 1280t 70 ; 2.6667 960t 56 ; 3 800t 55 ; 3.6667 480t 56 ; 4 320t 70
+Drum Define N40ED8 1.6667 320t 1 ; 2 1280t 7 ; 2.3333 1120t 14 ; 2.6667 960t 18 ; 3 800t 24 ; 3.3333 640t 34 ; 3.6667 480t 45 ; 4 320t 58 ; 4.3333 160t 71 ; 4.6667 1t 86
+Drum Define N44ED8 2 320t 78 ; 4 320t 78
+Drum Define N36ED9 1 320t 110 ; 2 800t 110 ; 3 800t 110 ; 4 320t 110
+Drum Define N42ED9 1 1760t 55 ; 1.6667 1440t 56 ; 2 1280t 70 ; 2.6667 960t 56 ; 3 800t 55 ; 3.6667 480t 56 ; 4 320t 70
+Drum Define N40ED9 1.6667 320t 16 ; 2 1280t 80 ; 2.6667 960t 15 ; 3.6667 480t 15 ; 4 320t 80 ; 4.6667 1t 15
+Drum Define N44ED9 2 320t 78 ; 4 320t 78
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED9 N36ED9 N36ED9 N36ED8 N36ED0 N36ED4 N36ED4 N36ED4 N36ED4 N36ED4 N36ED4 N36ED1
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence N40ED9 N40ED9 N40ED9 N40ED8 N40ED0 N40ED4 N40ED4 N40ED4 N40ED4 N40ED4 N40ED4 N40ED1
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED9 N42ED9 N42ED9 N42ED8 z z z z z z z z
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence N44ED9 N44ED9 N44ED9 N44ED8 N44ED0 N44ED4 N44ED4 N44ED4 N44ED4 N44ED4 N44ED4 N44ED1
+End
+
+Begin Drum-N51
+    Tone 51
+    Articulate 100
+    Sequence z z z z N51ED0 N51ED4 N51ED4 N51ED4 N51ED4 N51ED4 N51ED4 N51ED1
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence z z z z N57ED0 z z z z z z z
+End
+
+Chord Define C1 1 640t 79 ; 2.6667 160t 79
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1 1760t 45 ; 1.6438 1451t 75 ; 1.9812 1289t 45 ; 2.6437 971t 75 ; 2.9813 809t 45 ; 3.6437 491t 75 ; 3.9813 329t 45 ; 4.6437 11t 75
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 1440t 1 110 ; 1.6667 1120t 1 110 ; 2 960t 1+ 110 ; 2.6667 640t 1+ 110 ; 3 480t 1 110 ; 3.6667 160t 1 110 ; 4 1t 1+ 110
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Blues-FlatTire  iReal Pro Blues: Flat Tire

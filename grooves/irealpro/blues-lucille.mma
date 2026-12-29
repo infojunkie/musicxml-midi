@@ -1,0 +1,124 @@
+// iReal Pro style: Blues / Lucille
+// Internal class: BluesLucille
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p/plain; 10 usable variants.
+// 12-bar plan (demo-derived): p:middle:-:0 p:middle:-:0 p:middle:-:0 p:last:-:1 plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 12
+Tempo 120
+
+Drum Define N36ED0 1 480t 127 ; 2.6667 640t 50 ; 3 800t 127 ; 4.6667 1t 127
+Drum Define N57ED0 1 1760t 60
+Drum Define N51ED0 1.3333 160t 30 ; 1.6667 160t 45 ; 2 160t 73 ; 2.3333 160t 36 ; 2.6667 160t 58 ; 3 160t 59 ; 3.3333 160t 31 ; 3.6667 160t 57 ; 4 160t 73 ; 4.3333 160t 39 ; 4.6667 1t 64
+Drum Define N40ED0 2 160t 127 ; 4 320t 127
+Drum Define N51ED1 1 160t 63 ; 1.3333 160t 24 ; 1.6667 160t 45 ; 2 160t 73 ; 2.3333 160t 36 ; 2.6667 160t 58 ; 3 160t 59 ; 3.3333 160t 31 ; 3.6667 160t 57 ; 4 160t 73 ; 4.3333 160t 39 ; 4.6667 1t 64
+Drum Define N36ED1 1 480t 127 ; 2.6667 640t 50 ; 3 800t 127 ; 4.6667 1t 127
+Drum Define N40ED1 2 160t 127 ; 3.3333 640t 55 ; 3.5 560t 82 ; 3.6667 480t 112 ; 4 320t 92 ; 4.3333 160t 109 ; 4.6667 1t 127
+Drum Define N51ED2 1 160t 40 ; 1.3333 160t 20 ; 1.6667 160t 30 ; 2 160t 50 ; 2.3333 160t 40 ; 2.6667 160t 20 ; 3 160t 35 ; 3.3333 640t 33 ; 3.6667 480t 38 ; 4 320t 43 ; 4.3333 160t 48 ; 4.6667 1t 50
+Drum Define N36ED2 1 480t 127 ; 2.6667 640t 50 ; 3 800t 127 ; 4.6667 1t 127
+Drum Define N40ED2 2 160t 127 ; 3.3333 640t 45 ; 3.6667 480t 50 ; 4 320t 55 ; 4.3333 160t 61 ; 4.6667 1t 65
+Drum Define N51ED3 1 160t 63 ; 1.3333 160t 24 ; 1.6667 160t 45 ; 2 160t 73 ; 2.3333 160t 36 ; 2.6667 160t 58 ; 3 160t 59 ; 3.3333 160t 31 ; 3.6667 160t 57 ; 4 160t 73 ; 4.3333 160t 39 ; 4.6667 1t 64
+Drum Define N36ED3 1 480t 127 ; 2.6667 640t 50 ; 3 800t 127 ; 4.6667 1t 127
+Drum Define N40ED3 2 160t 127 ; 4 320t 126 ; 4.3333 160t 68 ; 4.5 80t 93 ; 4.6667 1t 127
+Drum Define N36ED4 1 160t 60 ; 1.3333 960t 65 ; 1.6667 1440t 70 ; 2 1280t 75 ; 2.3333 1120t 80 ; 2.6667 960t 84 ; 3 800t 95 ; 3.3333 640t 103 ; 3.6667 480t 113 ; 4 320t 115 ; 4.3333 160t 117 ; 4.6667 1t 119
+Drum Define N51ED4 1 160t 40 ; 1.3333 160t 56 ; 1.6667 160t 30 ; 2 160t 50 ; 2.3333 160t 40 ; 2.6667 160t 20 ; 3 160t 35 ; 3.3333 640t 33 ; 3.6667 480t 38 ; 4 320t 43 ; 4.3333 160t 48 ; 4.6667 1t 50
+Drum Define N40ED4 1 1760t 35 ; 1.3333 1600t 45 ; 1.6667 1440t 54 ; 2 1280t 59 ; 2.3333 1120t 61 ; 2.6667 960t 65 ; 3 800t 67 ; 3.3333 640t 72 ; 3.5 560t 82 ; 3.6667 480t 90 ; 4 320t 96 ; 4.3333 160t 102 ; 4.6667 1t 112
+Drum Define N51ED5 1 160t 63 ; 1.3333 160t 24 ; 1.6667 160t 45 ; 2 160t 73 ; 2.3333 160t 36 ; 2.6667 160t 58 ; 3 160t 59 ; 3.3333 160t 31 ; 3.6667 160t 57 ; 4 160t 73 ; 4.3333 160t 39
+Drum Define N36ED5 1 480t 127 ; 2.6667 640t 50 ; 3 800t 127 ; 4.6667 1t 127
+Drum Define N40ED5 2 320t 127 ; 4 320t 127
+Drum Define N53ED6 1 160t 60
+Drum Define N36ED6 1 480t 127 ; 2.6667 640t 50 ; 3 800t 127 ; 4.6667 1t 127
+Drum Define N49ED6 1.3333 160t 20 ; 1.6667 160t 30 ; 2 160t 50 ; 2.3333 160t 40 ; 2.6667 160t 20 ; 3 160t 35 ; 3.3333 160t 19 ; 3.6667 160t 27 ; 4 160t 50 ; 4.3333 160t 25
+Drum Define N37ED6 2 160t 90 ; 4 320t 90
+Drum Define N49ED7 1 159t 50 ; 1.3313 160t 30 ; 1.6646 160t 40 ; 1.9979 160t 60 ; 2.3312 160t 50 ; 2.6646 160t 30 ; 2.9979 160t 45 ; 3.3312 160t 29 ; 3.6646 160t 37 ; 3.9979 160t 60 ; 4.3312 160t 35 ; 4.6646 161t 35
+Drum Define N36ED7 1 479t 127 ; 2.6646 640t 50 ; 2.9979 961t 127 ; 4.6646 161t 127
+Drum Define N40ED7 1.3313 1761t 4 ; 1.6646 1601t 8 ; 1.9979 1441t 22 ; 2.3312 1281t 25 ; 2.6646 1121t 26 ; 2.9979 961t 32 ; 3.3312 801t 36 ; 3.6646 641t 38 ; 3.9979 481t 51 ; 4.3312 321t 53 ; 4.6646 161t 56
+Drum Define N46ED7 1.3313 1761t 4 ; 1.6646 1601t 8 ; 1.9979 1441t 22 ; 2.3312 1281t 25 ; 2.6646 1121t 26 ; 2.9979 961t 32 ; 3.3312 801t 36 ; 3.6646 641t 38 ; 3.9979 481t 51 ; 4.3312 321t 53 ; 4.6646 161t 56
+Drum Define N37ED7 1.9979 160t 90 ; 3.9979 481t 90 ; 4.6646 161t 90
+Drum Define N49ED8 1 160t 40 ; 1.3333 160t 20 ; 1.6667 160t 30 ; 2 160t 50 ; 2.3333 160t 40 ; 2.6667 160t 20 ; 3 160t 35 ; 3.3333 159t 19 ; 3.6646 160t 27 ; 3.9979 160t 50 ; 4.3312 160t 25 ; 4.6646 161t 25
+Drum Define N36ED8 1 480t 127 ; 2.6667 639t 50 ; 3 960t 127 ; 4.6646 161t 127
+Drum Define N37ED8 2 160t 90 ; 3.9979 481t 90 ; 4.6646 161t 90
+Drum Define N40ED8 3.3333 800t 45 ; 3.6646 641t 50 ; 3.9979 481t 55 ; 4.3312 321t 61 ; 4.6646 161t 65
+Drum Define N46ED8 3.3333 800t 15 ; 3.6646 641t 20 ; 3.9979 481t 25 ; 4.3312 321t 30 ; 4.6646 161t 32
+Drum Define N49ED9 1 160t 40 ; 1.3333 160t 20 ; 1.6667 160t 30 ; 2 160t 50 ; 2.3333 160t 40 ; 2.6667 160t 20 ; 3 160t 35 ; 3.3333 160t 19 ; 3.6667 160t 27 ; 4 160t 50 ; 4.3333 160t 25
+Drum Define N36ED9 1 480t 127 ; 2.6667 640t 50 ; 3 800t 127 ; 4.6667 1t 127
+Drum Define N37ED9 2 160t 90 ; 4 320t 90
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED9 N36ED9 N36ED9 N36ED8 N36ED0 N36ED5 N36ED5 N36ED5 N36ED5 N36ED5 N36ED5 N36ED1
+End
+
+Begin Drum-N37
+    Tone 37
+    Articulate 100
+    Sequence N37ED9 N37ED9 N37ED9 N37ED8 z z z z z z z z
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence z z z N40ED8 N40ED0 N40ED5 N40ED5 N40ED5 N40ED5 N40ED5 N40ED5 N40ED1
+End
+
+Begin Drum-N46
+    Tone 46
+    Articulate 100
+    Sequence z z z N46ED8 z z z z z z z z
+End
+
+Begin Drum-N49
+    Tone 49
+    Articulate 100
+    Sequence N49ED9 N49ED9 N49ED9 N49ED8 z z z z z z z z
+End
+
+Begin Drum-N51
+    Tone 51
+    Articulate 100
+    Sequence z z z z N51ED0 N51ED5 N51ED5 N51ED5 N51ED5 N51ED5 N51ED5 N51ED1
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence z z z z N57ED0 z z z z z z z
+End
+
+Chord Define C1 1 1920t 80
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1.9812 72t 60 ; 2.6667 160t 70 ; 2.9875 6t 70
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 800t 1 127 ; 2.6667 160t 1+ 127 ; 3 480t 1 127 ; 4 1t 1+ 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Blues-Lucille  iReal Pro Blues: Lucille

@@ -1,0 +1,934 @@
+
+/***************************************
+ * FUN_100128280 @ 100128280
+ ***************************************/
+
+void FUN_100128280(void)
+
+{
+  long unaff_R13;
+  
+  _swift_bridgeObjectRelease(*(undefined8 *)(unaff_R13 + 0x58));
+  return;
+}
+
+
+/***************************************
+ * FUN_10002b090 @ 10002b090
+ ***************************************/
+
+undefined8 FUN_10002b090(void)
+
+{
+  return 0;
+}
+
+
+/***************************************
+ * FUN_1000a4fa0 @ 1000a4fa0
+ ***************************************/
+
+void FUN_1000a4fa0(void)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = FUN_10002f3c0(&DAT_100882f88);
+  _swift_initStaticObject(uVar1,&DAT_1007fabe8);
+  return;
+}
+
+
+/***************************************
+ * FUN_1000ac540 @ 1000ac540
+ ***************************************/
+
+undefined1  [16] FUN_1000ac540(void)
+
+{
+  undefined1 auVar1 [16];
+  
+  auVar1._8_8_ = 0xe200000000000000;
+  auVar1._0_8_ = 0x3035;
+  return auVar1;
+}
+
+
+/***************************************
+ * FUN_100128250 @ 100128250
+ ***************************************/
+
+undefined1  [16] FUN_100128250(void)
+
+{
+  undefined1 auVar1 [16];
+  
+  auVar1._8_8_ = 0x800000010070cf90;
+  auVar1._0_8_ = 0xd00000000000001a;
+  return auVar1;
+}
+
+
+/***************************************
+ * FUN_10005d140 @ 10005d140
+ ***************************************/
+
+undefined1 FUN_10005d140(void)
+
+{
+  long unaff_R13;
+  
+  return *(undefined1 *)(unaff_R13 + 0x50);
+}
+
+
+/***************************************
+ * FUN_10005d150 @ 10005d150
+ ***************************************/
+
+undefined1 FUN_10005d150(void)
+
+{
+  long unaff_R13;
+  
+  return *(undefined1 *)(unaff_R13 + 0x51);
+}
+
+
+/***************************************
+ * FUN_10005d160 @ 10005d160
+ ***************************************/
+
+undefined1 FUN_10005d160(void)
+
+{
+  long unaff_R13;
+  
+  return *(undefined1 *)(unaff_R13 + 0x52);
+}
+
+
+/***************************************
+ * FUN_10005d170 @ 10005d170
+ ***************************************/
+
+ulong FUN_10005d170(void)
+
+{
+  undefined *puVar1;
+  char cVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  long lVar6;
+  ulong uVar7;
+  long *unaff_R13;
+  undefined1 auVar8 [16];
+  undefined4 local_78;
+  undefined4 uStack_74;
+  undefined4 uStack_70;
+  undefined4 uStack_6c;
+  undefined4 local_68;
+  undefined4 uStack_64;
+  undefined4 uStack_60;
+  undefined4 uStack_5c;
+  undefined8 local_58;
+  undefined8 uStack_50;
+  undefined8 local_48;
+  undefined8 uStack_40;
+  undefined8 local_30;
+  
+  uVar3 = _objc_opt_self(PTR__OBJC_CLASS___NSUserDefaults_1007cd6d0);
+  uVar3 = _objc_msgSend(uVar3,PTR_s_standardUserDefaults_1007c8dc8);
+  uVar3 = _objc_retainAutoreleasedReturnValue(uVar3);
+  auVar8 = __ss9_typeName_9qualifiedSSypXp_SbtF(*unaff_R13,0);
+  uVar4 = __sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF(auVar8._0_8_,auVar8._8_8_);
+  _swift_bridgeObjectRelease(auVar8._8_8_);
+  uVar5 = _objc_msgSend(uVar3,PTR_s_valueForKey__1007c8de8,uVar4);
+  lVar6 = _objc_retainAutoreleasedReturnValue(uVar5);
+  puVar1 = PTR__objc_release_10077fa38;
+  (*(code *)PTR__objc_release_10077fa38)(uVar3);
+  (*(code *)puVar1)(uVar4);
+  if (lVar6 == 0) {
+    local_48 = 0;
+    uStack_40 = 0;
+    local_58 = 0;
+    uStack_50 = 0;
+  }
+  else {
+    __ss018_bridgeAnyObjectToB0yypyXlSgF(&local_58,lVar6);
+    _swift_unknownObjectRelease(lVar6);
+  }
+  local_68 = (undefined4)local_48;
+  uStack_64 = local_48._4_4_;
+  uStack_60 = (undefined4)uStack_40;
+  uStack_5c = uStack_40._4_4_;
+  local_78 = (undefined4)local_58;
+  uStack_74 = local_58._4_4_;
+  uStack_70 = (undefined4)uStack_50;
+  uStack_6c = uStack_50._4_4_;
+  if (uStack_40 == 0) {
+    FUN_10005d470(&local_78);
+  }
+  else {
+    uVar3 = FUN_10005d4a0(0);
+    cVar2 = _swift_dynamicCast(&local_30,&local_78,PTR___sypN_100780658 + 8,uVar3,6);
+    if (cVar2 != '\0') {
+      uVar3 = _objc_msgSend(local_30,PTR_s_integerValue_1007c8df0);
+      uVar7 = FUN_1000625d0(uVar3);
+      if ((char)uVar7 == '/') {
+        uVar7 = (**(code **)(*unaff_R13 + 0x90))();
+        (*(code *)PTR__objc_release_10077fa38)(local_30);
+        return uVar7 & 0xffffffff;
+      }
+      (*(code *)PTR__objc_release_10077fa38)(local_30);
+      return uVar7 & 0xffffffff;
+    }
+  }
+  uVar7 = (**(code **)(*unaff_R13 + 0x90))();
+  return uVar7;
+}
+
+
+/***************************************
+ * FUN_10005d2d0 @ 10005d2d0
+ ***************************************/
+
+void FUN_10005d2d0(char param_1)
+
+{
+  long lVar1;
+  undefined *puVar2;
+  char cVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  undefined8 uVar6;
+  long *unaff_R13;
+  undefined1 auVar7 [16];
+  
+  uVar4 = _objc_opt_self(PTR__OBJC_CLASS___NSUserDefaults_1007cd6d0);
+  uVar4 = _objc_msgSend(uVar4,PTR_s_standardUserDefaults_1007c8dc8);
+  uVar4 = _objc_retainAutoreleasedReturnValue(uVar4);
+  cVar3 = (**(code **)(*unaff_R13 + 0x90))();
+  lVar1 = *(long *)(&DAT_100496b18 + (long)param_1 * 8);
+  if (lVar1 == *(long *)(&DAT_100496b18 + (long)cVar3 * 8)) {
+    auVar7 = __ss9_typeName_9qualifiedSSypXp_SbtF(*unaff_R13,0);
+    uVar5 = __sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF(auVar7._0_8_,auVar7._8_8_);
+    _swift_bridgeObjectRelease(auVar7._8_8_);
+    _objc_msgSend(uVar4,PTR_s_removeObjectForKey__1007c8de0,uVar5);
+  }
+  else {
+    uVar5 = _objc_allocWithZone(PTR__OBJC_CLASS___NSNumber_1007cd6d8);
+    uVar6 = _objc_msgSend(uVar5,PTR_s_initWithInteger__1007c8dd0,lVar1);
+    auVar7 = __ss9_typeName_9qualifiedSSypXp_SbtF(*unaff_R13,0);
+    uVar5 = __sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF(auVar7._0_8_,auVar7._8_8_);
+    _swift_bridgeObjectRelease(auVar7._8_8_);
+    _objc_msgSend(uVar4,PTR_s_setValue_forKey__1007c8dd8,uVar6,uVar5);
+    (*(code *)PTR__objc_release_10077fa38)(uVar6);
+  }
+  puVar2 = PTR__objc_release_10077fa38;
+  (*(code *)PTR__objc_release_10077fa38)(uVar5);
+  (*(code *)puVar2)(puVar2,uVar4);
+  return;
+}
+
+
+/***************************************
+ * FUN_1001271f0 @ 1001271f0
+ ***************************************/
+
+void FUN_1001271f0(void)
+
+{
+  char cVar1;
+  ulong uVar2;
+  undefined8 uVar3;
+  long *unaff_R13;
+  
+  cVar1 = (**(code **)(*unaff_R13 + 0x90))();
+  uVar2 = FUN_100127290();
+  uVar3 = FUN_1001095a0(0);
+  _swift_initStaticObject(uVar3,&DAT_1007f2858);
+  if ((byte)(cVar1 - 0xbU) < 9) {
+    if ((uVar2 & 1) == 0) {
+      FUN_100109460();
+    }
+    else {
+      FUN_1001094b0();
+    }
+  }
+  else if ((uVar2 & 1) == 0) {
+    FUN_1001093c0();
+  }
+  else {
+    FUN_100109410();
+  }
+  return;
+}
+
+
+/***************************************
+ * FUN_100127260 @ 100127260
+ ***************************************/
+
+undefined8 FUN_100127260(void)
+
+{
+  char cVar1;
+  undefined8 uVar2;
+  
+  cVar1 = FUN_10005d170();
+  uVar2 = 0x32;
+  if ((byte)(cVar1 - 3U) < 0x11) {
+    uVar2 = *(undefined8 *)(&DAT_10049bf08 + (ulong)(byte)(cVar1 - 3U) * 8);
+  }
+  return uVar2;
+}
+
+
+/***************************************
+ * FUN_100127290 @ 100127290
+ ***************************************/
+
+ulong FUN_100127290(void)
+
+{
+  undefined *puVar1;
+  undefined *puVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  undefined8 uVar6;
+  ulong uVar7;
+  ulong uVar8;
+  long lVar9;
+  long *unaff_R13;
+  undefined1 auVar10 [16];
+  undefined8 local_50;
+  undefined8 local_48;
+  undefined1 local_40 [16];
+  
+  local_40 = __ss9_typeName_9qualifiedSSypXp_SbtF(*unaff_R13,0);
+  uVar5 = local_40._8_8_;
+  local_50 = 0xd000000000000013;
+  local_48 = 0x800000010070d060;
+  _swift_bridgeObjectRetain(uVar5);
+  puVar2 = PTR___sSSSTsWP_1007801a0;
+  puVar1 = PTR___sSSN_100780188;
+  auVar10 = __sSSySSxcs25LosslessStringConvertibleRzSTRzSJ7ElementSTRtzlufC
+                      (local_40,PTR___sSSN_100780188,
+                       PTR___sSSs25LosslessStringConvertiblesWP_1007801c0,PTR___sSSSTsWP_1007801a0);
+  local_40 = auVar10;
+  __sSS6append10contentsOfyx_tSTRzSJ7ElementRtzlF(&local_50,puVar1,puVar2);
+  _swift_bridgeObjectRelease(uVar5);
+  uVar6 = local_40._8_8_;
+  uVar5 = local_40._0_8_;
+  uVar4 = _objc_opt_self(PTR__OBJC_CLASS___NSUserDefaults_1007cd6d0);
+  uVar4 = _objc_msgSend(uVar4,PTR_s_standardUserDefaults_1007c8dc8);
+  uVar4 = _objc_retainAutoreleasedReturnValue(uVar4);
+  uVar5 = __sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF(uVar5,uVar6);
+  _swift_bridgeObjectRelease(uVar6);
+  uVar6 = _objc_msgSend(uVar4,PTR_s_stringForKey__1007c90d8,uVar5);
+  uVar7 = _objc_retainAutoreleasedReturnValue(uVar6);
+  puVar1 = PTR__objc_release_10077fa38;
+  (*(code *)PTR__objc_release_10077fa38)(uVar4);
+  (*(code *)puVar1)(uVar5);
+  if (uVar7 == 0) {
+    uVar3 = (**(code **)(*unaff_R13 + 0x1e0))();
+    uVar7 = (ulong)uVar3;
+  }
+  else {
+    auVar10 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(uVar7);
+    lVar9 = auVar10._8_8_;
+    (*(code *)PTR__objc_release_10077fa38)(uVar7);
+    if (lVar9 == -0x1d00000000000000 && auVar10._0_8_ == 0x534559) {
+      _swift_bridgeObjectRelease(lVar9);
+    }
+    else {
+      uVar7 = 0;
+      uVar8 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                        (auVar10._0_8_,lVar9,0x534559,0xe300000000000000,0);
+      _swift_bridgeObjectRelease(lVar9);
+      if ((uVar8 & 1) == 0) goto LAB_100127425;
+    }
+    uVar7 = CONCAT71((int7)(uVar7 >> 8),1);
+  }
+LAB_100127425:
+  return uVar7 & 0xffffffff;
+}
+
+
+/***************************************
+ * FUN_100127440 @ 100127440
+ ***************************************/
+
+void FUN_100127440(char param_1)
+
+{
+  undefined *puVar1;
+  undefined *puVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  undefined8 uVar6;
+  undefined8 uVar7;
+  undefined8 *unaff_R13;
+  undefined1 auVar8 [16];
+  undefined8 local_50;
+  undefined8 local_48;
+  undefined1 local_40 [16];
+  
+  local_40 = __ss9_typeName_9qualifiedSSypXp_SbtF(*unaff_R13,0);
+  uVar5 = local_40._8_8_;
+  local_50 = 0xd000000000000013;
+  local_48 = 0x800000010070d060;
+  _swift_bridgeObjectRetain(uVar5);
+  puVar2 = PTR___sSSSTsWP_1007801a0;
+  puVar1 = PTR___sSSN_100780188;
+  auVar8 = __sSSySSxcs25LosslessStringConvertibleRzSTRzSJ7ElementSTRtzlufC
+                     (local_40,PTR___sSSN_100780188,
+                      PTR___sSSs25LosslessStringConvertiblesWP_1007801c0,PTR___sSSSTsWP_1007801a0);
+  local_40 = auVar8;
+  __sSS6append10contentsOfyx_tSTRzSJ7ElementRtzlF(&local_50,puVar1,puVar2);
+  _swift_bridgeObjectRelease(uVar5);
+  uVar3 = local_40._8_8_;
+  uVar5 = local_40._0_8_;
+  uVar4 = _objc_opt_self(PTR__OBJC_CLASS___NSUserDefaults_1007cd6d0);
+  uVar4 = _objc_msgSend(uVar4,PTR_s_standardUserDefaults_1007c8dc8);
+  uVar4 = _objc_retainAutoreleasedReturnValue(uVar4);
+  if (param_1 == '\x01') {
+    uVar6 = 0xe200000000000000;
+    uVar7 = 0x4f4e;
+  }
+  else {
+    if (param_1 != '\0') {
+      uVar5 = __sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF(uVar5,uVar3);
+      _swift_bridgeObjectRelease(uVar3);
+      _objc_msgSend(uVar4,PTR_s_removeObjectForKey__1007c8de0,uVar5);
+      goto LAB_1001275a1;
+    }
+    uVar6 = 0xe300000000000000;
+    uVar7 = 0x534559;
+  }
+  uVar6 = __sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF(uVar7,uVar6);
+  uVar5 = __sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF(uVar5,uVar3);
+  _swift_bridgeObjectRelease(uVar3);
+  _objc_msgSend(uVar4,PTR_s_setObject_forKey__1007c8fa8,uVar6,uVar5);
+  (*(code *)PTR__objc_release_10077fa38)(uVar6);
+LAB_1001275a1:
+  puVar1 = PTR__objc_release_10077fa38;
+  (*(code *)PTR__objc_release_10077fa38)(uVar5);
+  (*(code *)puVar1)(uVar4);
+  return;
+}
+
+
+/***************************************
+ * FUN_1001275d0 @ 1001275d0
+ ***************************************/
+
+undefined1 FUN_1001275d0(void)
+
+{
+  long unaff_R13;
+  
+  return *(undefined1 *)(unaff_R13 + 0x60);
+}
+
+
+/***************************************
+ * FUN_1001275e0 @ 1001275e0
+ ***************************************/
+
+undefined1  [16] FUN_1001275e0(long param_1,ulong param_2,ulong param_3,ulong param_4)
+
+{
+  code *pcVar1;
+  ulong uVar2;
+  char *pcVar3;
+  ulong uVar4;
+  undefined8 extraout_RDX;
+  undefined8 extraout_RDX_00;
+  char *pcVar5;
+  long *unaff_R13;
+  ulong uVar6;
+  undefined1 auVar7 [16];
+  undefined8 uVar8;
+  undefined8 local_48;
+  undefined8 local_40;
+  ulong local_38;
+  
+  if ((param_4 & 1) == 0) {
+    uVar6 = param_2 ^ 0xe200000000000000;
+    pcVar5 = "40 00 m4 40 3C 80 24 00";
+    if ((param_3 & 1) != 0) {
+      if (param_1 != 0x6e31 || uVar6 != 0) {
+        uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                          (0x6e31,0xe200000000000000,param_1,param_2,0);
+        pcVar5 = "40 00 m4 40 3C 80 24 00";
+        if (((uVar2 & 1) == 0) &&
+           (local_38 = param_2 ^ 0xe300000000000000, param_1 != 0x6e3170 || local_38 != 0)) {
+          uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                            (0x6e3170,0xe300000000000000,param_1,param_2,0);
+          pcVar5 = "40 00 m4 40 3C 80 24 00";
+          if ((uVar2 & 1) == 0) {
+            if ((((param_1 == 0x6e313531 && (param_2 ^ 0xe400000000000000) == 0) ||
+                 (uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                    (0x6e313531,0xe400000000000000,param_1,param_2,0),
+                 (uVar2 & 1) != 0)) ||
+                (param_1 == 0x6e31353170 && (param_2 ^ 0xe500000000000000) == 0)) ||
+               (uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                  (0x6e31353170,0xe500000000000000,param_1,param_2,0),
+               (uVar2 & 1) != 0)) {
+              (**(code **)(*unaff_R13 + 0xf0))();
+              local_48 = 0x3034203238;
+              local_40 = 0xe500000000000000;
+              uVar8 = FUN_10003a280();
+              uVar6 = __sSy10FoundationE8containsySbqd__SyRd__lF
+                                (&local_48,PTR___sSSN_100780188,PTR___sSSN_100780188,uVar8,uVar8);
+              _swift_bridgeObjectRelease(extraout_RDX);
+              pcVar3 = "00 90 32 00 87 40 80 32 00";
+              pcVar5 = "00 90 32 00 86 20 80 32 00";
+            }
+            else {
+              if (param_1 != 0x6e323531 || (param_2 ^ 0xe400000000000000) != 0) {
+                uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                  (0x6e323531,0xe400000000000000,param_1,param_2,0);
+                if ((((uVar2 & 1) == 0) &&
+                    (param_1 != 0x6e32353170 || (param_2 ^ 0xe500000000000000) != 0)) &&
+                   (uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                      (0x6e32353170,0xe500000000000000,param_1,param_2,0),
+                   (uVar2 & 1) == 0)) {
+                  pcVar5 = "00 90 32 00 85 50 80 32 00";
+                  if (param_1 != 0x6e32 || uVar6 != 0) {
+                    uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                      (0x6e32,0xe200000000000000,param_1,param_2,0);
+                    if (((uVar2 & 1) == 0) && (param_1 != 0x6e3270 || local_38 != 0)) {
+                      uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                        (0x6e3270,0xe300000000000000,param_1,param_2,0);
+                      pcVar5 = "00 90 32 00 85 50 80 32 00";
+                      if (((uVar2 & 1) == 0) &&
+                         (pcVar5 = "00 90 32 00 87 40 80 32 00", param_1 != 0x6e33 || uVar6 != 0)) {
+                        uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                          (0x6e33,0xe200000000000000,param_1,param_2,0);
+                        if (((uVar2 & 1) == 0) && (param_1 != 0x6e3370 || local_38 != 0)) {
+                          uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                            (0x6e3370,0xe300000000000000,param_1,param_2,0);
+                          pcVar5 = "00 90 32 00 87 40 80 32 00";
+                          if (((uVar2 & 1) == 0) &&
+                             (pcVar5 = "00 90 32 00 8B 20 80 32 00", param_1 != 0x6e34 || uVar6 != 0
+                             )) {
+                            uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                              (0x6e34,0xe200000000000000,param_1,param_2,0);
+                            if (((uVar6 & 1) == 0) && (param_1 != 0x6e3470 || local_38 != 0)) {
+                              uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                                (0x6e3470,0xe300000000000000,param_1,param_2,0);
+                              pcVar5 = "00 90 32 00 8B 20 80 32 00";
+                              if ((uVar6 & 1) == 0) {
+                                uVar8 = 0xaf;
+LAB_100128236:
+                                __ss17_assertionFailure__4file4line5flagss5NeverOs12StaticStringV_SSAHSus6UInt32VtF
+                                          ("Fatal error",0xb,2,0x8c9de2,0xa300000000000000,
+                                           "iRealPro/InstrumentHarmony.swift",0x20,2,uVar8,0);
+                    /* WARNING: Does not return */
+                                pcVar1 = (code *)invalidInstructionException();
+                                (*pcVar1)();
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                  goto LAB_100127c32;
+                }
+              }
+              (**(code **)(*unaff_R13 + 0xf0))();
+              local_48 = 0x3034203238;
+              local_40 = 0xe500000000000000;
+              uVar8 = FUN_10003a280();
+              uVar6 = __sSy10FoundationE8containsySbqd__SyRd__lF
+                                (&local_48,PTR___sSSN_100780188,PTR___sSSN_100780188,uVar8,uVar8);
+              _swift_bridgeObjectRelease(extraout_RDX_00);
+              pcVar3 = "00 90 32 00 83 60 80 32 00";
+              pcVar5 = "00 90 32 00 85 00 80 32 00";
+            }
+            if ((uVar6 & 1) != 0) {
+              pcVar5 = pcVar3;
+            }
+            pcVar5 = pcVar5 + -0x20;
+          }
+        }
+      }
+      goto LAB_100127c32;
+    }
+    if (param_1 == 0x6e31 && uVar6 == 0) goto LAB_100127c32;
+    uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                      (0x6e31,0xe200000000000000,param_1,param_2,0);
+    pcVar5 = "40 00 m4 40 3C 80 24 00";
+    if (((uVar2 & 1) != 0) ||
+       (uVar2 = param_2 ^ 0xe300000000000000, param_1 == 0x6e3170 && uVar2 == 0))
+    goto LAB_100127c32;
+    uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                      (0x6e3170,0xe300000000000000,param_1,param_2,0);
+    pcVar5 = "40 00 m4 40 3C 80 24 00";
+    if ((uVar4 & 1) != 0) goto LAB_100127c32;
+    pcVar5 = "00 90 32 00 83 60 80 32 00";
+    if (param_1 == 0x6e313531 && (param_2 ^ 0xe400000000000000) == 0) goto LAB_100127c32;
+    uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                      (0x6e313531,0xe400000000000000,param_1,param_2,0);
+    if (((uVar4 & 1) == 0) &&
+       (local_38 = param_2 ^ 0xe500000000000000, param_1 != 0x6e31353170 || local_38 != 0)) {
+      uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                        (0x6e31353170,0xe500000000000000,param_1,param_2,0);
+      if (((uVar4 & 1) == 0) && (param_1 != 0x6e323531 || (param_2 ^ 0xe400000000000000) != 0)) {
+        uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                          (0x6e323531,0xe400000000000000,param_1,param_2,0);
+        if (((uVar4 & 1) == 0) && (param_1 != 0x6e32353170 || local_38 != 0)) {
+          uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                            (0x6e32353170,0xe500000000000000,param_1,param_2,0);
+          pcVar5 = "00 90 32 00 83 60 80 32 00";
+          if (((uVar4 & 1) == 0) &&
+             (pcVar5 = "00 90 32 00 85 50 80 32 00", param_1 != 0x6e32 || uVar6 != 0)) {
+            uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                              (0x6e32,0xe200000000000000,param_1,param_2,0);
+            if (((uVar4 & 1) == 0) &&
+               (pcVar5 = "00 90 32 00 85 50 80 32 00", param_1 != 0x6e3270 || uVar2 != 0)) {
+              uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                (0x6e3270,0xe300000000000000,param_1,param_2,0);
+              pcVar5 = "00 90 32 00 85 50 80 32 00";
+              if (((uVar4 & 1) == 0) &&
+                 (pcVar5 = "00 90 32 00 87 40 80 32 00", param_1 != 0x6e33 || uVar6 != 0)) {
+                uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                  (0x6e33,0xe200000000000000,param_1,param_2,0);
+                if (((uVar4 & 1) == 0) && (param_1 != 0x6e3370 || uVar2 != 0)) {
+                  uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                    (0x6e3370,0xe300000000000000,param_1,param_2,0);
+                  pcVar5 = "00 90 32 00 87 40 80 32 00";
+                  if (((uVar4 & 1) == 0) &&
+                     (pcVar5 = "00 90 32 00 8B 20 80 32 00", param_1 != 0x6e34 || uVar6 != 0)) {
+                    uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                      (0x6e34,0xe200000000000000,param_1,param_2,0);
+                    if (((uVar6 & 1) == 0) && (param_1 != 0x6e3470 || uVar2 != 0)) {
+                      uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                                        (0x6e3470,0xe300000000000000,param_1,param_2,0);
+                      pcVar5 = "00 90 32 00 8B 20 80 32 00";
+                      if ((uVar6 & 1) == 0) {
+                        uVar8 = 0xbd;
+                        goto LAB_100128236;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          goto LAB_100127c32;
+        }
+      }
+    }
+    goto LAB_100127c2b;
+  }
+  uVar6 = param_2 ^ 0xe300000000000000;
+  if ((param_1 == 0x6e3170 && uVar6 == 0) ||
+     (uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                        (0x6e3170,0xe300000000000000,param_1,param_2,0), (uVar2 & 1) != 0)) {
+    pcVar5 = "40 00 m4 40 3C 80 24 00";
+    goto LAB_100127c32;
+  }
+  uVar2 = param_2 ^ 0xe700000000000000;
+  pcVar5 = "00 90 32 00 86 70 80 32 00";
+  if (param_1 == 0x6e6172746e3170 && uVar2 == 0) goto LAB_100127c32;
+  uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                    (0x6e6172746e3170,0xe700000000000000,param_1,param_2,0);
+  pcVar5 = "00 90 32 00 86 70 80 32 00";
+  if ((uVar4 & 1) != 0) goto LAB_100127c32;
+  local_38 = param_2 ^ 0xe500000000000000;
+  pcVar5 = "00 90 32 00 83 60 80 32 00";
+  if (param_1 == 0x6e31353170 && local_38 == 0) goto LAB_100127c32;
+  uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                    (0x6e31353170,0xe500000000000000,param_1,param_2,0);
+  if ((uVar4 & 1) != 0) {
+LAB_100127c2b:
+    pcVar5 = "00 90 32 00 83 60 80 32 00";
+    goto LAB_100127c32;
+  }
+  if (param_2 == 0xe90000000000006e && param_1 == 0x6172746e31353170) {
+    pcVar5 = "00 90 32 00 8A 50 80 32 00";
+    goto LAB_100127c32;
+  }
+  uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                    (0x6172746e31353170,0xe90000000000006e,param_1,param_2,0);
+  if ((uVar4 & 1) != 0) {
+LAB_100127c01:
+    pcVar5 = "00 90 32 00 8A 50 80 32 00";
+    goto LAB_100127c32;
+  }
+  if (param_1 == 0x6e32353170 && local_38 == 0) goto LAB_100127c2b;
+  uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                    (0x6e32353170,0xe500000000000000,param_1,param_2,0);
+  pcVar5 = "00 90 32 00 83 60 80 32 00";
+  if (((uVar4 & 1) != 0) ||
+     (pcVar5 = "00 90 32 00 85 50 80 32 00", param_1 == 0x6e3270 && uVar6 == 0)) goto LAB_100127c32;
+  uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                    (0x6e3270,0xe300000000000000,param_1,param_2,0);
+  if ((uVar4 & 1) != 0) goto LAB_100127d39;
+  if (param_1 == 0x6e6172746e3270 && uVar2 == 0) goto LAB_100127c01;
+  uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                    (0x6e6172746e3270,0xe700000000000000,param_1,param_2,0);
+  pcVar5 = "00 90 32 00 8A 50 80 32 00";
+  if ((uVar4 & 1) != 0) goto LAB_100127c32;
+  if ((param_1 == 0x6e3370 && uVar6 == 0) ||
+     (uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                        (0x6e3370,0xe300000000000000,param_1,param_2,0), (uVar4 & 1) != 0)) {
+LAB_100127fbe:
+    pcVar5 = "00 90 32 00 87 40 80 32 00";
+    goto LAB_100127c32;
+  }
+  if (param_1 == 0x6e6172746e3370 && uVar2 == 0) {
+    pcVar5 = "00 90 32 00 8E 30 80 32 00";
+    goto LAB_100127c32;
+  }
+  uVar4 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                    (0x6e6172746e3370,0xe700000000000000,param_1,param_2,0);
+  pcVar5 = "00 90 32 00 8E 30 80 32 00";
+  if ((uVar4 & 1) != 0) goto LAB_100127c32;
+  if ((param_1 == 0x6e3470 && uVar6 == 0) ||
+     (uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                        (0x6e3470,0xe300000000000000,param_1,param_2,0), (uVar6 & 1) != 0)) {
+LAB_100128041:
+    pcVar5 = "00 90 32 00 8B 20 80 32 00";
+    goto LAB_100127c32;
+  }
+  pcVar5 = "entHarmony.swift";
+  if (param_1 == 0x6e6172746e3470 && uVar2 == 0) goto LAB_100127c32;
+  uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                    (0x6e6172746e3470,0xe700000000000000,param_1,param_2,0);
+  pcVar5 = "entHarmony.swift";
+  if ((uVar6 & 1) != 0) goto LAB_100127c32;
+  uVar6 = param_2 ^ 0xe200000000000000;
+  if ((param_1 == 0x6e31 && uVar6 == 0) ||
+     (uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                        (0x6e31,0xe200000000000000,param_1,param_2,0), (uVar2 & 1) != 0)) {
+LAB_1001280d6:
+    pcVar5 = "40 00 m4 40 3C 80 24 00";
+  }
+  else {
+    if ((param_1 != 0x6e313531 || (param_2 ^ 0xe400000000000000) != 0) &&
+       (uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                          (0x6e313531,0xe400000000000000,param_1,param_2,0), (uVar2 & 1) == 0)) {
+      if (param_1 == 0x6e323531 && (param_2 ^ 0xe400000000000000) == 0) goto LAB_1001280d6;
+      uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                        (0x6e323531,0xe400000000000000,param_1,param_2,0);
+      pcVar5 = "40 00 m4 40 3C 80 24 00";
+      if ((uVar2 & 1) != 0) goto LAB_100127c32;
+      if (param_1 != 0x6e32 || uVar6 != 0) {
+        uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                          (0x6e32,0xe200000000000000,param_1,param_2,0);
+        pcVar5 = "00 90 32 00 85 50 80 32 00";
+        if ((uVar2 & 1) != 0) goto LAB_100127c32;
+        if (param_1 == 0x6e33 && uVar6 == 0) goto LAB_100127fbe;
+        uVar2 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                          (0x6e33,0xe200000000000000,param_1,param_2,0);
+        pcVar5 = "00 90 32 00 87 40 80 32 00";
+        if ((uVar2 & 1) != 0) goto LAB_100127c32;
+        if (param_1 != 0x6e34 || uVar6 != 0) {
+          uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                            (0x6e34,0xe200000000000000,param_1,param_2,0);
+          pcVar5 = "00 90 32 00 8B 20 80 32 00";
+          if ((uVar6 & 1) == 0) {
+            uVar8 = 0xa2;
+            goto LAB_100128236;
+          }
+          goto LAB_100127c32;
+        }
+        goto LAB_100128041;
+      }
+    }
+LAB_100127d39:
+    pcVar5 = "00 90 32 00 85 50 80 32 00";
+  }
+LAB_100127c32:
+  auVar7._8_8_ = (ulong)pcVar5 | 0x8000000000000000;
+  auVar7._0_8_ = 0xd00000000000001a;
+  return auVar7;
+}
+
+
+/***************************************
+ * FUN_1001299b0 @ 1001299b0
+ ***************************************/
+
+void FUN_1001299b0(void)
+
+{
+  undefined *puVar1;
+  long unaff_R13;
+  
+  puVar1 = PTR__objc_release_10077fa38;
+  (*(code *)PTR__objc_release_10077fa38)(*(undefined8 *)(unaff_R13 + 0x10));
+  (*(code *)puVar1)(*(undefined8 *)(unaff_R13 + 0x18));
+  _swift_deallocClassInstance();
+  return;
+}
+
+
+/***************************************
+ * FUN_100129700 @ 100129700
+ ***************************************/
+
+void FUN_100129700(undefined8 param_1,undefined8 param_2)
+
+{
+  code *pcVar1;
+  undefined1 *puVar2;
+  long lVar3;
+  void *aBlock;
+  long lVar4;
+  long lVar5;
+  long lVar6;
+  undefined8 uVar7;
+  undefined8 uVar8;
+  undefined8 uVar9;
+  long unaff_R13;
+  undefined8 uStack_b0;
+  undefined *local_a8;
+  undefined8 local_a0;
+  code *local_98;
+  undefined *local_90;
+  code *local_88;
+  long local_80;
+  undefined *local_78;
+  long local_70;
+  long local_68;
+  long local_60;
+  long local_58;
+  undefined1 *local_50;
+  undefined8 local_48;
+  long local_40;
+  void *local_38;
+  
+  uStack_b0 = 0x100129721;
+  local_58 = __s8Dispatch0A13WorkItemFlagsVMa(0);
+  local_70 = *(long *)(local_58 + -8);
+  uStack_b0 = 0x100129736;
+  lVar4 = FUN_10002f5a0(*(undefined8 *)(local_70 + 0x40));
+  lVar4 = -(lVar4 + 0xfU & 0xfffffffffffffff0);
+  local_50 = (undefined1 *)((long)&local_a8 + lVar4);
+  *(undefined8 *)((long)&uStack_b0 + lVar4) = 0x10012974c;
+  local_68 = __s8Dispatch0A3QoSVMa(0);
+  local_60 = *(long *)(local_68 + -8);
+  uVar7 = *(undefined8 *)(local_60 + 0x40);
+  *(undefined8 *)((long)&uStack_b0 + lVar4) = 0x100129761;
+  lVar5 = FUN_10002f5a0(uVar7);
+  lVar5 = -(lVar5 + 0xfU & 0xfffffffffffffff0);
+  local_48 = *(undefined8 *)(unaff_R13 + 0x18);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x10012978d;
+  lVar6 = _swift_allocObject(&DAT_1007833a0,0x18,7);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x10012979c;
+  _swift_weakInit(lVar6 + 0x10);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x1001297b2;
+  local_80 = _swift_allocObject(&DAT_1007833c8,0x28,7);
+  *(long *)(local_80 + 0x10) = lVar6;
+  *(undefined8 *)(local_80 + 0x18) = param_1;
+  *(undefined8 *)(local_80 + 0x20) = param_2;
+  local_88 = FUN_100067d30;
+  local_a8 = PTR___NSConcreteStackBlock_10077fae0;
+  local_a0 = 0x42000000;
+  local_98 = FUN_100371140;
+  local_90 = &DAT_1007833e0;
+  local_40 = lVar6;
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x100129812;
+  local_38 = __Block_copy(&local_a8);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x10012981e;
+  _swift_retain(lVar6);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x100129829;
+  FUN_100056770(param_1,param_2);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x100129834;
+  __s8Dispatch0A3QoSV11unspecifiedACvgZ((long)&local_a8 + lVar5 + lVar4);
+  local_78 = PTR___swiftEmptyArrayStorage_100780670;
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x100129859;
+  uVar7 = FUN_10002c810(&DAT_100883d38,PTR___s8Dispatch0A13WorkItemFlagsVMa_1007806a8,
+                        PTR___s8Dispatch0A13WorkItemFlagsVs10SetAlgebraAAMc_1007806b8);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x10012986b;
+  uVar8 = FUN_10002f3c0(&DAT_100883d40);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x100129884;
+  uVar9 = FUN_100129da0(&DAT_100883d48,&DAT_100883d40,PTR___sSayxGSTsMc_100780248);
+  puVar2 = local_50;
+  lVar6 = local_58;
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x1001298a7;
+  __ss10SetAlgebraPyxqd__ncSTRd__7ElementQyd__ACRtzlufCTj(puVar2,&local_78,uVar8,uVar9,lVar6,uVar7);
+  aBlock = local_38;
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x1001298bf;
+  __sSo17OS_dispatch_queueC8DispatchE5async5group3qos5flags7executeySo0a1_b1_F0CSg_AC0D3QoSVAC0D13WorkItemFlagsVyyXBtF
+            (0,(long)&local_a8 + lVar5 + lVar4,puVar2,aBlock);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x1001298c7;
+  __Block_release(aBlock);
+  pcVar1 = *(code **)(local_70 + 8);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x1001298d4;
+  (*pcVar1)(puVar2,lVar6);
+  lVar6 = local_68;
+  pcVar1 = *(code **)(local_60 + 8);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x1001298e2;
+  (*pcVar1)((long)&local_a8 + lVar5 + lVar4,lVar6);
+  lVar3 = local_40;
+  lVar6 = local_80;
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x1001298ef;
+  _swift_release(lVar3);
+  *(undefined8 *)((long)&uStack_b0 + lVar5 + lVar4) = 0x1001298f7;
+  _swift_release(lVar6);
+  return;
+}
+
+
+/***************************************
+ * FUN_1001401b0 @ 1001401b0
+ ***************************************/
+
+void FUN_1001401b0(void)
+
+{
+  long unaff_R13;
+  
+  _swift_bridgeObjectRelease(*(undefined8 *)(unaff_R13 + 0x10));
+  _swift_bridgeObjectRelease(*(undefined8 *)(unaff_R13 + 0x18));
+  _swift_bridgeObjectRelease(*(undefined8 *)(unaff_R13 + 0x20));
+  _swift_deallocClassInstance();
+  return;
+}
+
+
+/***************************************
+ * FUN_100140100 @ 100140100
+ ***************************************/
+
+undefined8 FUN_100140100(undefined8 param_1,undefined8 param_2)
+
+{
+  long lVar1;
+  long lVar2;
+  byte extraout_DL;
+  long unaff_R13;
+  undefined8 uVar3;
+  
+  lVar1 = *(long *)(unaff_R13 + 0x10);
+  if (*(long *)(lVar1 + 0x10) == 0) {
+    uVar3 = 0;
+  }
+  else {
+    _swift_bridgeObjectRetain(param_2);
+    _swift_bridgeObjectRetain(lVar1);
+    lVar2 = FUN_1001409b0(param_1,param_2);
+    if ((extraout_DL & 1) == 0) {
+      uVar3 = 0;
+    }
+    else {
+      uVar3 = *(undefined8 *)(*(long *)(lVar1 + 0x38) + lVar2 * 8);
+      _swift_unknownObjectRetain(uVar3);
+    }
+    _swift_bridgeObjectRelease(param_2);
+    _swift_bridgeObjectRelease(lVar1);
+  }
+  return uVar3;
+}
+

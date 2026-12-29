@@ -1,0 +1,97 @@
+// iReal Pro style: Pop / RnB
+// Internal class: PopRnB
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p/plain; 8 usable variants.
+// 8-bar plan (generic): p:first:-:0 p:middle:A:0 p:middle:B:0 p:last:-:0 plain:first:-:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N36ED0 1 160t 127 ; 2.8333 80t 127 ; 3.5 80t 127
+Drum Define N57ED0 1 1600t 50
+Drum Define N42ED0 1.5 160t 40 ; 2 160t 40 ; 2.5 160t 40 ; 3 160t 40 ; 4 160t 40
+Drum Define N37ED0 2 160t 110 ; 4 80t 110
+Drum Define N46ED0 3.5 276t 50
+Drum Define N36ED1 1 160t 127 ; 2.8333 80t 127 ; 3.3333 80t 127 ; 3.5 80t 127 ; 4.3333 80t 127
+Drum Define N42ED1 1 160t 40 ; 1.5 160t 40 ; 2 160t 40 ; 2.5 160t 40 ; 3 160t 40 ; 4 160t 40 ; 4.5 1t 40
+Drum Define N37ED1 2 160t 110 ; 4 80t 110
+Drum Define N46ED1 3.5 280t 50
+Drum Define N36ED2 1 160t 127 ; 2.8333 80t 127 ; 3.5 80t 127
+Drum Define N42ED2 1 160t 40 ; 1.5 160t 40 ; 2 160t 40 ; 2.5 160t 40 ; 3 160t 40 ; 4 80t 40
+Drum Define N37ED2 2 160t 110 ; 4 80t 110
+Drum Define N46ED2 3.5 276t 50
+Drum Define N36ED3 1 160t 127 ; 2.8333 80t 127 ; 3.3333 80t 127 ; 3.5 80t 127 ; 4.3333 80t 127
+Drum Define N42ED3 1 160t 40 ; 1.5 160t 40 ; 2 160t 40 ; 2.5 160t 40 ; 3 160t 40 ; 4 160t 40 ; 4.5 1t 40
+Drum Define N37ED3 2 160t 110 ; 4 80t 110
+Drum Define N46ED3 3.5 280t 50
+Drum Define N36ED4 1 160t 127 ; 2.8333 80t 127
+Drum Define N57ED4 1 1520t 40
+Drum Define N42ED4 1.5 160t 40 ; 2.5 160t 40 ; 3.5 160t 40
+Drum Define N37ED4 2 160t 110 ; 4 80t 110
+Drum Define N36ED5 1 160t 127 ; 2.8333 80t 127
+Drum Define N42ED5 1.5 160t 40 ; 2.5 160t 40 ; 3.5 160t 40 ; 4.5 1t 40
+Drum Define N37ED5 2 160t 110 ; 4 80t 110
+Drum Define N36ED6 1 160t 127 ; 2.8333 80t 127
+Drum Define N42ED6 1.5 160t 40 ; 2.5 160t 40 ; 3.5 160t 40
+Drum Define N37ED6 2 160t 110 ; 4 1t 110
+Drum Define N36ED7 1 160t 127 ; 2.8333 80t 127
+Drum Define N42ED7 1.5 160t 40 ; 2.5 160t 40 ; 3.5 160t 40 ; 4.5 1t 40
+Drum Define N37ED7 2 160t 110 ; 4 80t 110
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED4 N36ED6 N36ED7 N36ED5 N36ED0 N36ED2 N36ED3 N36ED1
+End
+
+Begin Drum-N37
+    Tone 37
+    Articulate 100
+    Sequence N37ED4 N37ED6 N37ED7 N37ED5 N37ED0 N37ED2 N37ED3 N37ED1
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED4 N42ED6 N42ED7 N42ED5 N42ED0 N42ED2 N42ED3 N42ED1
+End
+
+Begin Drum-N46
+    Tone 46
+    Articulate 100
+    Sequence z z z z N46ED0 N46ED2 N46ED3 N46ED1
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED4 z z z N57ED0 z z z
+End
+
+Chord Define C1 1 1430t 102 ; 3.9958 482t 97
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 80t 1 127 ; 1.5 80t 1 127 ; 1.8333 80t 1 127 ; 2.8333 80t 1 127 ; 3.3333 80t 1 127 ; 3.5 80t 1 127 ; 4 80t 1 127 ; 4.3333 1t 1 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Pop-RnB  iReal Pro Pop: RnB

@@ -1,0 +1,180 @@
+
+/***************************************
+ * FUN_1003e4cc9 @ 1003e4cc9
+ ***************************************/
+
+void FUN_1003e4cc9(long param_1)
+
+{
+  undefined8 uVar1;
+  undefined *puVar2;
+  ulong uVar3;
+  ulong uVar4;
+  undefined8 *puVar5;
+  undefined *local_80;
+  undefined8 local_78;
+  code *local_70;
+  undefined *local_68;
+  undefined8 local_60;
+  undefined1 local_58;
+  undefined1 local_57;
+  undefined *local_50;
+  undefined8 local_48;
+  code *local_40;
+  undefined *local_38;
+  undefined8 local_30;
+  
+  uVar3 = (*(code *)PTR__objc_msgSend_10077fa30)
+                    (*(undefined8 *)(param_1 + 0x20),PTR_s_countOfStoreModificationEvents_1007cbb98)
+  ;
+  puVar2 = PTR__objc_msgSend_10077fa30;
+  if (uVar3 < 0x97) {
+    uVar4 = (*(code *)PTR__objc_msgSend_10077fa30)
+                      (*(undefined8 *)(param_1 + 0x20),PTR_s_countOfAllObjectChanges_1007cbb78);
+    local_58 = 100 < uVar3;
+    uVar1 = *(undefined8 *)(param_1 + 0x20);
+    puVar5 = &local_60;
+    local_57 = 499 < uVar4;
+    local_80 = PTR___NSConcreteStackBlock_10077fae0;
+    local_78 = 0xc2000000;
+    local_70 = FUN_1003e4dee;
+    local_68 = &DAT_10078d2d8;
+    local_60 = (*(code *)PTR__objc_retain_10077fa40)(*(undefined8 *)(param_1 + 0x28));
+    (*(code *)puVar2)(uVar1,PTR_s_estimateEventStoreCompactionFoll_1007cbd98,&local_80);
+  }
+  else {
+    puVar5 = &local_30;
+    local_50 = PTR___NSConcreteStackBlock_10077fae0;
+    local_48 = 0xc2000000;
+    local_40 = FUN_1003e4dd3;
+    local_38 = &DAT_10078d158;
+    local_30 = (*(code *)PTR__objc_retain_10077fa40)(*(undefined8 *)(param_1 + 0x28));
+    _dispatch_async(PTR___dispatch_main_q_10077fb08,&local_50);
+  }
+  (*(code *)PTR__objc_release_10077fa38)(*puVar5);
+  return;
+}
+
+
+/***************************************
+ * FUN_1001f9c60 @ 1001f9c60
+ ***************************************/
+
+void FUN_1001f9c60(void)
+
+{
+  code *pcVar1;
+  undefined *puVar2;
+  long lVar3;
+  ulong uVar4;
+  undefined8 uVar5;
+  undefined8 uVar6;
+  long lVar7;
+  long lVar8;
+  long unaff_R13;
+  long lVar9;
+  ulong local_68 [3];
+  undefined8 local_50;
+  
+  if (*(long *)(unaff_R13 + _TtC8iRealPro21SidebarViewController::currentUserPlaylist) != 0) {
+    uVar5 = (*(code *)PTR__objc_retain_10077fa40)();
+    uVar6 = FUN_1000fc980();
+    _swift_bridgeObjectRetain(uVar6);
+    (*(code *)PTR__objc_release_10077fa38)(uVar5);
+    _swift_bridgeObjectRetain(uVar6);
+    local_68[0] = FUN_1001f9950(uVar6);
+    FUN_1001f9ac0();
+    _swift_bridgeObjectRelease(uVar6);
+    uVar4 = local_68[0];
+    if ((local_68[0] & 0x4000000000000001) == 0) {
+      lVar8 = *(long *)(local_68[0] + 0x10);
+    }
+    else {
+      lVar8 = __ss18_CocoaArrayWrapperV8endIndexSivg(local_68[0]);
+    }
+    if (lVar8 != 0) {
+      if (lVar8 < 1) {
+                    /* WARNING: Does not return */
+        pcVar1 = (code *)invalidInstructionException();
+        (*pcVar1)();
+      }
+      _swift_retain(uVar4);
+      lVar9 = 0;
+      do {
+        if ((uVar4 & 0xc000000000000003) == 0) {
+          uVar5 = (*(code *)PTR__objc_retain_10077fa40)(*(undefined8 *)(uVar4 + 0x20 + lVar9 * 8));
+        }
+        else {
+          uVar5 = FUN_100141020(lVar9,uVar4);
+        }
+        if (lVar9 == 0) {
+          uVar6 = _objc_msgSend(uVar5,PTR_s_playlist_1007c8c68);
+          lVar7 = _objc_retainAutoreleasedReturnValue(uVar6);
+          if (lVar7 != 0) {
+            uVar6 = *(undefined8 *)(lVar7 + Playlist::_songTitles);
+            *(undefined8 *)(lVar7 + Playlist::_songTitles) = 0;
+            _swift_bridgeObjectRelease(uVar6);
+            uVar6 = *(undefined8 *)(lVar7 + Playlist::_songDictionary);
+            *(undefined8 *)(lVar7 + Playlist::_songDictionary) = 0;
+            _swift_bridgeObjectRelease(uVar6);
+            lVar3 = Playlist::_songsArray;
+            _swift_beginAccess(lVar7 + Playlist::_songsArray,local_68,1,0);
+            local_50 = *(undefined8 *)(lVar7 + lVar3);
+            *(undefined8 *)(lVar7 + lVar3) = 0;
+            (*(code *)PTR__objc_release_10077fa38)(lVar7);
+            _swift_bridgeObjectRelease(local_50);
+          }
+          lVar7 = 1;
+        }
+        else {
+          if (lVar9 < -0x8000) {
+                    /* WARNING: Does not return */
+            pcVar1 = (code *)invalidInstructionException();
+            (*pcVar1)();
+          }
+          if (0x7fff < lVar9) {
+                    /* WARNING: Does not return */
+            pcVar1 = (code *)invalidInstructionException();
+            (*pcVar1)();
+          }
+          lVar7 = lVar9 + 1;
+        }
+        _objc_msgSend(uVar5,PTR_s_setSortingIndex__1007c8bf8,(int)(short)lVar9);
+        (*(code *)PTR__objc_release_10077fa38)(uVar5);
+        lVar9 = lVar7;
+      } while (lVar7 != lVar8);
+      _swift_release(uVar4);
+    }
+    if (DAT_1007e6018 != -1) {
+      _swift_once(&DAT_1007e6018,&DAT_1000604b0);
+    }
+    uVar5 = DAT_10098d390;
+    uVar6 = _objc_opt_self(PTR__OBJC_CLASS___NSObject_1007cd690);
+    puVar2 = PTR_s_saveContext_1007c8c10;
+    uVar5 = (*(code *)PTR__objc_retain_10077fa40)(uVar5);
+    _objc_msgSend(uVar6,PTR_s_cancelPreviousPerformRequestsWit_1007c8c18,uVar5,puVar2,0);
+    _objc_msgSend(DAT_1004946b0,uVar5,PTR_s_performSelector_withObject_after_1007c8c20,puVar2,0);
+    _swift_release(uVar4);
+    (*(code *)PTR__objc_release_10077fa38)(uVar5);
+    lVar8 = *(long *)(unaff_R13 + _TtC8iRealPro21SidebarViewController::delegate);
+    if (lVar8 != 0) {
+      _swift_unknownObjectRetain(lVar8);
+      FUN_1001b9820();
+      _swift_unknownObjectRelease(lVar8);
+    }
+  }
+  return;
+}
+
+
+/***************************************
+ * FUN_1001f9a00 @ 1001f9a00
+ ***************************************/
+
+void FUN_1001f9a00(void)
+
+{
+  FUN_1001f9a10();
+  return;
+}
+

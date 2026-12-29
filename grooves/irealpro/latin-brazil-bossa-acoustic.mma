@@ -1,0 +1,57 @@
+// iReal Pro style: Latin / Brazil: Bossa Acoustic
+// Internal class: LatinBrazilBossaAcoustic
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families plain; 4 usable variants.
+// 8-bar plan (generic): plain:first:-:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:0 plain:middle:A:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N37ED0 1 240t 80 ; 2.5 240t 80 ; 4 240t 80
+Drum Define N70ED0 1 240t 52 ; 1.5 240t 73 ; 2 240t 66 ; 2.5 240t 61 ; 3 240t 52 ; 3.5 240t 73 ; 4 240t 66
+Drum Define N70ED1 1 240t 52 ; 1.5 240t 73 ; 2 240t 66 ; 2.5 240t 61 ; 3 240t 52 ; 3.5 240t 73 ; 4 1t 66
+Drum Define N37ED1 2 240t 80 ; 3.5 240t 80
+Drum Define N37ED2 1 240t 80 ; 2.5 240t 80 ; 4 240t 80
+Drum Define N70ED2 1 240t 52 ; 1.5 240t 73 ; 2 240t 66 ; 2.5 240t 61 ; 3 240t 52 ; 3.5 240t 73 ; 4 240t 66
+Drum Define N70ED3 1 240t 52 ; 1.5 240t 73 ; 2 240t 66 ; 2.5 240t 61 ; 3 240t 52 ; 3.5 240t 73 ; 4 1t 66
+Drum Define N37ED3 2 240t 80 ; 3.5 240t 80
+
+Begin Drum-N37
+    Tone 37
+    Articulate 100
+    Sequence N37ED0 N37ED2 N37ED3 N37ED1 N37ED2 N37ED2 N37ED3 N37ED1
+End
+
+Begin Drum-N70
+    Tone 70
+    Articulate 100
+    Sequence N70ED0 N70ED2 N70ED3 N70ED1 N70ED2 N70ED2 N70ED3 N70ED1
+End
+
+Chord Define C1 1.4896 425t 99 ; 2.4896 485t 99 ; 3.9896 485t 69
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 720t 1 100 ; 2.5 240t 1 100 ; 3 1t 1+ 100
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Latin-BrazilBossaAcoustic  iReal Pro Latin: Brazil: Bossa Acoustic

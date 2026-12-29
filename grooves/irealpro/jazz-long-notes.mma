@@ -1,0 +1,80 @@
+// iReal Pro style: Jazz / Long Notes
+// Internal class: JazzLongNotes
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '0' variant 0.
+// Drums: families plain; 3 usable variants.
+// 8-bar plan (generic): plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N35ED0 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED0 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N49ED0 1 1440t 40
+Drum Define N44ED0 2 480t 50 ; 4 1t 50
+Drum Define N35ED1 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED1 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N44ED1 2 480t 50 ; 4 1t 50
+Drum Define N35ED2 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED2 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N44ED2 2 480t 50 ; 4 1t 50
+
+Begin Drum-N35
+    Tone 35
+    Articulate 100
+    Sequence N35ED0 N35ED2 N35ED2 N35ED1 N35ED2 N35ED2 N35ED2 N35ED1
+End
+
+Begin Drum-N41
+    Tone 41
+    Articulate 100
+    Sequence N41ED0 N41ED2 N41ED2 N41ED1 N41ED2 N41ED2 N41ED2 N41ED1
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence N44ED0 N44ED2 N44ED2 N44ED1 N44ED2 N44ED2 N44ED2 N44ED1
+End
+
+Begin Drum-N49
+    Tone 49
+    Articulate 100
+    Sequence N49ED0 z z z z z z z
+End
+
+Chord Define C1 1 1920t 102
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1 1920t 102
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 1875t 1 100
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Jazz-LongNotes  iReal Pro Jazz: Long Notes

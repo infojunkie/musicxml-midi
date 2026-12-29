@@ -1,0 +1,96 @@
+// iReal Pro style: Blues / Mo-Slo
+// Internal class: BluesMoSlo
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p/plain; 6 usable variants.
+// 12-bar plan (demo-derived): p:middle:-:0 p:middle:-:0 p:middle:-:0 p:last:-:0 plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 12
+Tempo 120
+
+Drum Define N36ED0 1 480t 95 ; 3 480t 95
+Drum Define N57ED0 1 1760t 45
+Drum Define N51ED0 1.3333 160t 38 ; 1.6667 160t 42 ; 2 160t 66 ; 2.3333 160t 41 ; 2.6667 160t 41 ; 3 160t 38 ; 3.3333 160t 41 ; 3.6667 160t 44 ; 4 160t 63 ; 4.3333 160t 42
+Drum Define N37ED0 2 160t 75 ; 4 320t 76
+Drum Define N51ED1 1 160t 40 ; 1.3333 160t 35 ; 1.6667 160t 39 ; 2 160t 48 ; 2.3333 160t 40 ; 2.6667 160t 38 ; 3 160t 37 ; 3.3333 160t 35 ; 3.6667 160t 37 ; 4 160t 49 ; 4.3333 160t 37 ; 4.6667 1t 33
+Drum Define N36ED1 1 480t 96 ; 3 480t 95 ; 4.2188 215t 96 ; 4.6667 1t 96
+Drum Define N37ED1 2 320t 76 ; 4 320t 74 ; 4.5604 51t 74
+Drum Define N51ED2 1 160t 40 ; 1.3333 160t 35 ; 1.6667 160t 39 ; 2 160t 48 ; 2.3333 160t 40 ; 2.6667 160t 38 ; 3 160t 37 ; 3.3333 160t 35 ; 3.6667 160t 37 ; 4 160t 49 ; 4.3333 160t 37
+Drum Define N36ED2 1 480t 96 ; 3 480t 95
+Drum Define N37ED2 2 320t 76 ; 4 320t 74
+Drum Define N53ED3 1 160t 51
+Drum Define N36ED3 1 480t 79 ; 3 480t 81
+Drum Define N49ED3 1.3333 160t 20 ; 1.6667 160t 30 ; 2 320t 50 ; 2.3333 320t 40 ; 2.6667 320t 20 ; 3 320t 35 ; 3.3333 320t 19 ; 3.6667 320t 27 ; 4 160t 50 ; 4.3333 1t 25
+Drum Define N37ED3 2 160t 70 ; 4 160t 70
+Drum Define N49ED4 1 160t 51 ; 1.3333 160t 31 ; 1.6667 160t 41 ; 2 160t 61 ; 2.3333 160t 51 ; 2.6667 160t 31 ; 3 160t 46 ; 3.3333 160t 30 ; 3.6667 160t 38 ; 4 160t 61 ; 4.3333 160t 36 ; 4.6667 49t 36
+Drum Define N36ED4 1 480t 80 ; 3 480t 80 ; 4.5521 104t 69
+Drum Define N37ED4 2 160t 70 ; 4 369t 69 ; 4.6667 49t 69
+Drum Define N49ED5 1 160t 51 ; 1.3333 160t 31 ; 1.6667 160t 41 ; 2 160t 61 ; 2.3333 160t 51 ; 2.6667 160t 31 ; 3 160t 46 ; 3.3333 160t 30 ; 3.6667 160t 38 ; 4 160t 61 ; 4.3333 1t 36
+Drum Define N36ED5 1 480t 80 ; 3 480t 80
+Drum Define N37ED5 2 160t 70 ; 4 160t 69
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED5 N36ED5 N36ED5 N36ED4 N36ED0 N36ED2 N36ED2 N36ED2 N36ED2 N36ED2 N36ED2 N36ED1
+End
+
+Begin Drum-N37
+    Tone 37
+    Articulate 100
+    Sequence N37ED5 N37ED5 N37ED5 N37ED4 N37ED0 N37ED2 N37ED2 N37ED2 N37ED2 N37ED2 N37ED2 N37ED1
+End
+
+Begin Drum-N49
+    Tone 49
+    Articulate 100
+    Sequence N49ED5 N49ED5 N49ED5 N49ED4 z z z z z z z z
+End
+
+Begin Drum-N51
+    Tone 51
+    Articulate 100
+    Sequence z z z z N51ED0 N51ED2 N51ED2 N51ED2 N51ED2 N51ED2 N51ED2 N51ED1
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence z z z z N57ED0 z z z z z z z
+End
+
+Chord Define C1 1 1920t 65
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1.9812 48t 80 ; 3.9813 49t 80
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 448t 1 127 ; 2 55t 1 127 ; 3 460t 1 127 ; 4 1t 1 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Blues-MoSlo  iReal Pro Blues: Mo-Slo

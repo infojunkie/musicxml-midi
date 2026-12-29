@@ -1,0 +1,3385 @@
+[
+  {
+    "demo": 1075,
+    "mma": 1073,
+    "tp": 1073,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.9981,
+    "f1": 0.9991,
+    "velocity_ok": 593,
+    "velocity_ok_pct": 55.3,
+    "duration_mae": 5.8,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9991,
+    "best_fixed_f1": 0.6261,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D22",
+      "D33",
+      "D32",
+      "D43",
+      "D28",
+      "D33",
+      "D26",
+      "D43",
+      "D6",
+      "D13",
+      "D3",
+      "D14",
+      "D4",
+      "D11",
+      "D1",
+      "D11",
+      "D31",
+      "D42",
+      "D31",
+      "D42",
+      "D26",
+      "D33",
+      "D32",
+      "D43"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 10
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 10
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 6
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 10
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 9
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 9
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 9
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 9
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 10
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 10
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Afro 6/8",
+    "demoFile": "Salsa-Cuba-Afro 6-8.mid",
+    "tempo": 110,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaAfro68",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 834,
+    "mma": 834,
+    "tp": 834,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "velocity_ok": 834,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 10.7,
+    "demo_plan_used": true,
+    "oracle_f1": 1.0,
+    "best_fixed_f1": 0.7139,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D9",
+      "D2",
+      "D1",
+      "D1",
+      "D11",
+      "D1",
+      "D12",
+      "D0",
+      "D2",
+      "D1",
+      "D1",
+      "D1",
+      "D1",
+      "D1",
+      "D9",
+      "D0",
+      "D2",
+      "D1",
+      "D2",
+      "D12",
+      "D2",
+      "D12",
+      "D2",
+      "D2"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 8
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 10
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 11
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 8
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 11
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 11
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Bolero",
+    "demoFile": "Salsa-Cuba-Bolero.mid",
+    "tempo": 90,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaBolero",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 488,
+    "mma": 473,
+    "tp": 473,
+    "fp": 0,
+    "fn": 15,
+    "precision": 1.0,
+    "recall": 0.9693,
+    "f1": 0.9844,
+    "velocity_ok": 309,
+    "velocity_ok_pct": 65.3,
+    "duration_mae": 17.2,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9844,
+    "best_fixed_f1": 0.6653,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D3",
+      "D10",
+      "D1",
+      "D8",
+      "D1",
+      "D8",
+      "D3",
+      "D0",
+      "D5",
+      "D12",
+      "D1",
+      "D8",
+      "D3",
+      "D10",
+      "D6",
+      "D0",
+      "D1",
+      "D8",
+      "D2",
+      "D9",
+      "D2",
+      "D9",
+      "D1",
+      "D8"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 5
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Cha Cha Cha",
+    "demoFile": "Salsa-Cuba-Cha Cha Cha.mid",
+    "tempo": 110,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaChaChaCha",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 604,
+    "mma": 604,
+    "tp": 604,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "velocity_ok": 604,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 24.6,
+    "demo_plan_used": true,
+    "oracle_f1": 1.0,
+    "best_fixed_f1": 0.5695,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D14",
+      "D29",
+      "D1",
+      "D16",
+      "D3",
+      "D18",
+      "D10",
+      "D0",
+      "D14",
+      "D29",
+      "D10",
+      "D25",
+      "D11",
+      "D26",
+      "D7",
+      "D0",
+      "D5",
+      "D20",
+      "D13",
+      "D28",
+      "D5",
+      "D20",
+      "D7",
+      "D24"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 13
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 13
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 9
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 13
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 13
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 9
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 9
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 10
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 10
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 12
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 12
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 8
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Comparsa",
+    "demoFile": "Salsa-Cuba-Comparsa.mid",
+    "tempo": 270,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaComparsa",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 431,
+    "mma": 424,
+    "tp": 424,
+    "fp": 0,
+    "fn": 7,
+    "precision": 1.0,
+    "recall": 0.9838,
+    "f1": 0.9918,
+    "velocity_ok": 424,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 28.7,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9918,
+    "best_fixed_f1": 0.5673,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D12",
+      "D17",
+      "D14",
+      "D19",
+      "D16",
+      "D21",
+      "D14",
+      "D11",
+      "D4",
+      "D9",
+      "D2",
+      "D7",
+      "D5",
+      "D10",
+      "D5",
+      "D0",
+      "D12",
+      "D17",
+      "D12",
+      "D17",
+      "D15",
+      "D20",
+      "D14",
+      "D19"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Danzon",
+    "demoFile": "Salsa-Cuba-Danzon.mid",
+    "tempo": 110,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaDanzon",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 838,
+    "mma": 838,
+    "tp": 838,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "velocity_ok": 838,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 11.1,
+    "demo_plan_used": true,
+    "oracle_f1": 1.0,
+    "best_fixed_f1": 0.8939,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D2",
+      "D3",
+      "D2",
+      "D3",
+      "D2",
+      "D3",
+      "D2",
+      "D0",
+      "D2",
+      "D3",
+      "D2",
+      "D3",
+      "D2",
+      "D3",
+      "D2",
+      "D0",
+      "D2",
+      "D3",
+      "D2",
+      "D3",
+      "D2",
+      "D3",
+      "D2",
+      "D3"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Guajira",
+    "demoFile": "Salsa-Cuba-Guajira.mid",
+    "tempo": 90,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaGuajira",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 807,
+    "mma": 807,
+    "tp": 779,
+    "fp": 28,
+    "fn": 28,
+    "precision": 0.9653,
+    "recall": 0.9653,
+    "f1": 0.9653,
+    "velocity_ok": 759,
+    "velocity_ok_pct": 97.4,
+    "duration_mae": 9.6,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9653,
+    "best_fixed_f1": 0.5316,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D19",
+      "D23",
+      "D21",
+      "D25",
+      "D21",
+      "D25",
+      "D19",
+      "D17",
+      "D8",
+      "D16",
+      "D3",
+      "D11",
+      "D4",
+      "D12",
+      "D6",
+      "D0",
+      "D19",
+      "D23",
+      "D20",
+      "D24",
+      "D20",
+      "D24",
+      "D19",
+      "D23"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 5
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Guaracha",
+    "demoFile": "Salsa-Cuba-Guaracha.mid",
+    "tempo": 220,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaGuaracha",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 580,
+    "mma": 580,
+    "tp": 568,
+    "fp": 12,
+    "fn": 12,
+    "precision": 0.9793,
+    "recall": 0.9793,
+    "f1": 0.9793,
+    "velocity_ok": 436,
+    "velocity_ok_pct": 76.8,
+    "duration_mae": 21.3,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9793,
+    "best_fixed_f1": 0.6436,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D1",
+      "D2",
+      "D1",
+      "D2",
+      "D1",
+      "D2",
+      "D1",
+      "D0",
+      "D1",
+      "D2",
+      "D1",
+      "D2",
+      "D1",
+      "D2",
+      "D1",
+      "D0",
+      "D1",
+      "D2",
+      "D1",
+      "D2",
+      "D1",
+      "D2",
+      "D1",
+      "D2"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Mambo",
+    "demoFile": "Salsa-Cuba-Mambo.mid",
+    "tempo": 180,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaMambo",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 600,
+    "mma": 600,
+    "tp": 600,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "velocity_ok": 600,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 11.1,
+    "demo_plan_used": true,
+    "oracle_f1": 1.0,
+    "best_fixed_f1": 0.5261,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D0",
+      "D2",
+      "D1",
+      "D3",
+      "D0",
+      "D2",
+      "D1",
+      "D2",
+      "D0",
+      "D2",
+      "D1",
+      "D3",
+      "D0",
+      "D2",
+      "D1",
+      "D2",
+      "D0",
+      "D2",
+      "D1",
+      "D3",
+      "D0",
+      "D2",
+      "D1",
+      "D3"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Mozambique",
+    "demoFile": "Salsa-Cuba-Mozambique.mid",
+    "tempo": 220,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaMozambique",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 425,
+    "mma": 425,
+    "tp": 425,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "velocity_ok": 401,
+    "velocity_ok_pct": 94.4,
+    "duration_mae": 34.4,
+    "demo_plan_used": true,
+    "oracle_f1": 1.0,
+    "best_fixed_f1": 0.534,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D13",
+      "D16",
+      "D1",
+      "D16",
+      "D14",
+      "D30",
+      "D4",
+      "D22",
+      "D3",
+      "D19",
+      "D6",
+      "D22",
+      "D14",
+      "D30",
+      "D3",
+      "D16",
+      "D7",
+      "D23",
+      "D11",
+      "D27",
+      "D5",
+      "D21",
+      "D3",
+      "D19"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 13
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 14
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 14
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 14
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 14
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 11
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 11
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 5
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 5
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Rumba Guaguanco",
+    "demoFile": "Salsa-Cuba-Rumba Guaguanco.mid",
+    "tempo": 210,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaRumbaGuaguanco",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 804,
+    "mma": 804,
+    "tp": 776,
+    "fp": 28,
+    "fn": 28,
+    "precision": 0.9652,
+    "recall": 0.9652,
+    "f1": 0.9652,
+    "velocity_ok": 756,
+    "velocity_ok_pct": 97.4,
+    "duration_mae": 9.0,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9652,
+    "best_fixed_f1": 0.5802,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D21",
+      "D25",
+      "D22",
+      "D26",
+      "D22",
+      "D26",
+      "D21",
+      "D19",
+      "D6",
+      "D15",
+      "D4",
+      "D13",
+      "D1",
+      "D10",
+      "D4",
+      "D0",
+      "D21",
+      "D25",
+      "D21",
+      "D25",
+      "D21",
+      "D25",
+      "D21",
+      "D25"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 5
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 5
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Son Montuno 2\u20133",
+    "demoFile": "Salsa-Cuba-Son Montuno 2-3.mid",
+    "tempo": 180,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaSonMontuno23",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 819,
+    "mma": 819,
+    "tp": 791,
+    "fp": 28,
+    "fn": 28,
+    "precision": 0.9658,
+    "recall": 0.9658,
+    "f1": 0.9658,
+    "velocity_ok": 771,
+    "velocity_ok_pct": 97.5,
+    "duration_mae": 10.2,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9658,
+    "best_fixed_f1": 0.5388,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D22",
+      "D26",
+      "D20",
+      "D24",
+      "D21",
+      "D25",
+      "D21",
+      "D19",
+      "D3",
+      "D12",
+      "D8",
+      "D17",
+      "D1",
+      "D10",
+      "D1",
+      "D0",
+      "D20",
+      "D24",
+      "D23",
+      "D27",
+      "D21",
+      "D25",
+      "D23",
+      "D27"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Son Montuno 3\u20132",
+    "demoFile": "Salsa-Cuba-Son Montuno 3-2.mid",
+    "tempo": 180,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaSonMontuno32",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 580,
+    "mma": 579,
+    "tp": 579,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9983,
+    "f1": 0.9991,
+    "velocity_ok": 579,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 55.1,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9991,
+    "best_fixed_f1": 0.4932,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D10",
+      "D15",
+      "D11",
+      "D16",
+      "D13",
+      "D18",
+      "D10",
+      "D9",
+      "D4",
+      "D8",
+      "D3",
+      "D7",
+      "D4",
+      "D8",
+      "D1",
+      "D0",
+      "D14",
+      "D19",
+      "D14",
+      "D19",
+      "D10",
+      "D15",
+      "D14",
+      "D19"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 3
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Songo",
+    "demoFile": "Salsa-Cuba-Songo.mid",
+    "tempo": 200,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaSongo",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 831,
+    "mma": 831,
+    "tp": 831,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "velocity_ok": 831,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 7.0,
+    "demo_plan_used": true,
+    "oracle_f1": 1.0,
+    "best_fixed_f1": 0.4651,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D16",
+      "D24",
+      "D18",
+      "D26",
+      "D18",
+      "D26",
+      "D23",
+      "D28",
+      "D2",
+      "D10",
+      "D0",
+      "D8",
+      "D6",
+      "D14",
+      "D6",
+      "D9",
+      "D23",
+      "D31",
+      "D16",
+      "D24",
+      "D17",
+      "D25",
+      "D16",
+      "D24"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 7
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 7
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 7
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Cuba: Timba",
+    "demoFile": "Salsa-Cuba-Timba.mid",
+    "tempo": 200,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-CubaTimba",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 423,
+    "mma": 418,
+    "tp": 418,
+    "fp": 0,
+    "fn": 5,
+    "precision": 1.0,
+    "recall": 0.9882,
+    "f1": 0.9941,
+    "velocity_ok": 418,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 24.7,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9941,
+    "best_fixed_f1": 0.4664,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D31",
+      "D40",
+      "D24",
+      "D33",
+      "D24",
+      "D33",
+      "D30",
+      "D41",
+      "D7",
+      "D19",
+      "D9",
+      "D21",
+      "D11",
+      "D23",
+      "D6",
+      "D16",
+      "D32",
+      "D41",
+      "D28",
+      "D37",
+      "D24",
+      "D33",
+      "D32",
+      "D41"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 7
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 7
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 6
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 8
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 9
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 9
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 11
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 11
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 8
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 8
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 8
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 8
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Dominican Republic: Merengue",
+    "demoFile": "Salsa-Dominican Republic-Merengue.mid",
+    "tempo": 260,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-DominicanRepublicMerengue",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 645,
+    "mma": 624,
+    "tp": 624,
+    "fp": 0,
+    "fn": 21,
+    "precision": 1.0,
+    "recall": 0.9674,
+    "f1": 0.9835,
+    "velocity_ok": 348,
+    "velocity_ok_pct": 55.8,
+    "duration_mae": 8.6,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9835,
+    "best_fixed_f1": 0.591,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D4",
+      "D12",
+      "D1",
+      "D9",
+      "D2",
+      "D10",
+      "D5",
+      "D15",
+      "D4",
+      "D12",
+      "D0",
+      "D8",
+      "D2",
+      "D10",
+      "D4",
+      "D15",
+      "D4",
+      "D12",
+      "D6",
+      "D14",
+      "D4",
+      "D12",
+      "D7",
+      "D15"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 5
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 6
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 4
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 7
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Puerto Rico: Bomba",
+    "demoFile": "Salsa-Puerto Rico-Bomba.mid",
+    "tempo": 200,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-PuertoRicoBomba",
+    "key": "\u2014",
+    "transpose": 0
+  },
+  {
+    "demo": 450,
+    "mma": 432,
+    "tp": 432,
+    "fp": 0,
+    "fn": 18,
+    "precision": 1.0,
+    "recall": 0.96,
+    "f1": 0.9796,
+    "velocity_ok": 354,
+    "velocity_ok_pct": 81.9,
+    "duration_mae": 10.1,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9796,
+    "best_fixed_f1": 0.5376,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D33",
+      "D45",
+      "D26",
+      "D38",
+      "D26",
+      "D38",
+      "D28",
+      "D41",
+      "D10",
+      "D22",
+      "D11",
+      "D23",
+      "D7",
+      "D19",
+      "D10",
+      "D20",
+      "D34",
+      "D46",
+      "D29",
+      "D41",
+      "D25",
+      "D37",
+      "D25",
+      "D37"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 9
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 9
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 2
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 4
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 5
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 10
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 10
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 11
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 11
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "A",
+        "idx": 10
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "B",
+        "idx": 8
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 10
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 10
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 5
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 5
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "A",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "B",
+        "idx": 1
+      }
+    ],
+    "bass": null,
+    "chords": {},
+    "style": "Puerto Rico: Plena",
+    "demoFile": "Salsa-Puerto Rico-Plena.mid",
+    "tempo": 260,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Salsa-PuertoRicoPlena",
+    "key": "\u2014",
+    "transpose": 0
+  }
+]

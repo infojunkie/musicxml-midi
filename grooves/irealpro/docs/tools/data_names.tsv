@@ -1,0 +1,10 @@
+0x10098d3e8	gMidiGeneratorShared
+0x1007e6088	gMidiGeneratorOnce
+0x10098d398	gDrumSampleLibraryShared
+0x1007e6020	gDrumSampleLibraryOnce
+0x10016e3e8	drumBreakJumpTable
+0x10016e3f8	drumBreakFallbackJumpTable
+0x100174ce0	drumRoleJumpTable
+0x10016041c	generateArrangementJumpTable
+0x100168078	resetSequencerJumpTable
+0x10016ece8	updateDrumBreakJumpTable

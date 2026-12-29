@@ -1,0 +1,104 @@
+// iReal Pro style: Jazz / Bossa/Swing
+// Internal class: JazzBossaSwing
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: 'p4tran' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families plain; 5 usable variants.
+// 8-bar plan (generic): plain:first:-:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:0 plain:middle:A:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:1
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 160
+
+Drum Define N35ED0 1 240t 101 ; 2.5 240t 111 ; 3 240t 122 ; 4.5 1t 82
+Drum Define N37ED0 1 240t 84 ; 2.5 240t 84 ; 4 240t 84
+Drum Define N72ED0 1 1680t 60
+Drum Define N71ED0 1.5 240t 54 ; 2 240t 68 ; 2.5 240t 73 ; 3 240t 80 ; 3.5 240t 54 ; 4 240t 67 ; 4.5 1t 74
+Drum Define N44ED0 2 240t 43 ; 4 240t 43
+Drum Define N35ED1 1 240t 101 ; 2.5 240t 111 ; 3 240t 122 ; 4.5 1t 82
+Drum Define N71ED1 1 240t 81 ; 1.5 240t 54 ; 2 240t 68 ; 2.5 240t 73 ; 3 240t 80 ; 3.5 240t 54 ; 4 240t 67
+Drum Define N45ED1 1.5 240t 94
+Drum Define N37ED1 2 240t 84 ; 3.5 240t 84
+Drum Define N44ED1 2 240t 43 ; 4 240t 43
+Drum Define N43ED1 2.5 240t 100 ; 3.5 240t 100 ; 4 240t 100
+Drum Define N35ED2 1 240t 101 ; 2.5 240t 111 ; 3 240t 122 ; 4.5 1t 82
+Drum Define N71ED2 1 240t 81 ; 1.5 240t 54 ; 2 240t 68 ; 2.5 240t 73 ; 3 240t 80 ; 3.5 240t 54 ; 4 240t 67
+Drum Define N45ED2 1.5 240t 94 ; 2 240t 100
+Drum Define N37ED2 2 240t 84 ; 3.5 240t 84
+Drum Define N44ED2 2 240t 43 ; 4 240t 43
+Drum Define N43ED2 3.5 240t 100 ; 4 240t 100
+Drum Define N35ED3 1 240t 101 ; 2.5 240t 111 ; 3 240t 122 ; 4.5 1t 82
+Drum Define N37ED3 1 240t 84 ; 2.5 240t 84 ; 4 240t 84
+Drum Define N71ED3 1 240t 81 ; 1.5 240t 54 ; 2 240t 68 ; 2.5 240t 73 ; 3 240t 80 ; 3.5 240t 54 ; 4 240t 67
+Drum Define N44ED3 2 240t 43 ; 4 240t 43
+Drum Define N35ED4 1 240t 101 ; 2.5 240t 111 ; 3 240t 122 ; 4.5 1t 82
+Drum Define N71ED4 1 240t 78 ; 1.5 240t 56 ; 2 240t 64 ; 2.5 240t 77 ; 3 240t 83 ; 3.5 240t 52 ; 4 240t 64
+Drum Define N37ED4 2 240t 84 ; 3.5 240t 84
+Drum Define N44ED4 2 240t 43 ; 4 240t 43
+
+Begin Drum-N35
+    Tone 35
+    Articulate 100
+    Sequence N35ED0 N35ED3 N35ED4 N35ED1 N35ED3 N35ED3 N35ED4 N35ED2
+End
+
+Begin Drum-N37
+    Tone 37
+    Articulate 100
+    Sequence N37ED0 N37ED3 N37ED4 N37ED1 N37ED3 N37ED3 N37ED4 N37ED2
+End
+
+Begin Drum-N43
+    Tone 43
+    Articulate 100
+    Sequence z z z N43ED1 z z z N43ED2
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence N44ED0 N44ED3 N44ED4 N44ED1 N44ED3 N44ED3 N44ED4 N44ED2
+End
+
+Begin Drum-N45
+    Tone 45
+    Articulate 100
+    Sequence z z z N45ED1 z z z N45ED2
+End
+
+Begin Drum-N71
+    Tone 71
+    Articulate 100
+    Sequence N71ED0 N71ED3 N71ED4 N71ED1 N71ED3 N71ED3 N71ED4 N71ED2
+End
+
+Begin Drum-N72
+    Tone 72
+    Articulate 100
+    Sequence N72ED0 z z z z z z z
+End
+
+Chord Define C1 1.3333 720t 80 ; 2.8333 960t 80
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 480t 1+ 100 ; 2 480t 1+ 112 ; 3 1t 1++ 101
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Jazz-BossaSwing  iReal Pro Jazz: Bossa/Swing

@@ -1,0 +1,143 @@
+// iReal Pro style: Brazilian / Maracatu
+// Internal class: BrazilianMaracatu
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4A' variant 0.
+// Bass: '4rootA' variant 0.
+// Drums: families plain; 3 usable variants.
+// 24-bar plan (demo-derived): plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:last:-:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:last:-:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 24
+Tempo 120
+
+Drum Define N6ED0 1 64t 70 ; 3 67t 70
+Drum Define N13ED0 1 240t 50 ; 2.9896 188t 50
+Drum Define N43ED0 1 240t 60 ; 2.9896 188t 60
+Drum Define N124ED0 1.0125 78t 66 ; 3.0104 63t 60
+Drum Define N102ED0 1.0146 71t 12 ; 1.4354 61t 80 ; 1.5625 47t 80 ; 1.6604 40t 80 ; 1.7437 37t 31 ; 1.8208 72t 16 ; 2.0083 76t 10 ; 2.1667 63t 4 ; 2.4562 71t 24 ; 2.9792 72t 14 ; 3.4333 61t 80 ; 3.5604 47t 80 ; 3.6583 40t 80 ; 3.7417 37t 31 ; 3.8188 72t 16 ; 4.0062 76t 10 ; 4.1646 63t 4 ; 4.4562 45t 24
+Drum Define N14ED0 1.5 201t 19 ; 2.4667 205t 38 ; 3.9688 243t 49
+Drum Define N45ED0 1.5 213t 39 ; 2.4667 217t 58 ; 3.9688 255t 69
+Drum Define N33ED0 1.5 480t 85 ; 3.5 504t 85
+Drum Define N36ED0 1.5 480t 110 ; 3.5 504t 110
+Drum Define N123ED0 1.9146 69t 49 ; 2.3979 73t 65 ; 3.9104 71t 57 ; 4.4 72t 45
+Drum Define N7ED0 3.5 67t 50
+Drum Define N102ED1 1 63t 80 ; 1.5417 70t 10 ; 1.9646 72t 4 ; 2.4625 69t 80 ; 2.9854 69t 12 ; 3.4458 53t 80 ; 3.5562 42t 80 ; 3.6437 49t 76 ; 3.7458 65t 37 ; 3.9583 69t 12 ; 4.4625 50t 20
+Drum Define N6ED1 1 65t 70 ; 3 64t 70
+Drum Define N124ED1 1 69t 60 ; 2.9917 72t 60
+Drum Define N13ED1 1 519t 50 ; 2.9958 470t 50
+Drum Define N43ED1 1 519t 60 ; 2.9958 470t 60
+Drum Define N33ED1 1 960t 85 ; 3.5 512t 85
+Drum Define N36ED1 1 960t 110 ; 3.5 512t 110
+Drum Define N123ED1 1.9521 68t 46 ; 2.4229 77t 50 ; 3.9167 69t 41 ; 4.3833 65t 45
+Drum Define N14ED1 1.9812 289t 13 ; 3.975 272t 32
+Drum Define N45ED1 1.9812 301t 33 ; 3.975 284t 52
+Drum Define N6ED2 1 64t 70 ; 3 67t 70
+Drum Define N13ED2 1 240t 50 ; 2.9896 188t 50
+Drum Define N43ED2 1 240t 60 ; 2.9896 188t 60
+Drum Define N124ED2 1.0125 78t 66 ; 3.0104 63t 60
+Drum Define N102ED2 1.0146 71t 12 ; 1.4354 61t 80 ; 1.5625 47t 80 ; 1.6604 40t 80 ; 1.7437 37t 31 ; 1.8208 72t 16 ; 2.0083 76t 10 ; 2.1667 63t 4 ; 2.4562 71t 24 ; 2.9792 72t 14 ; 3.4333 61t 80 ; 3.5604 47t 80 ; 3.6583 40t 80 ; 3.7417 37t 31 ; 3.8188 72t 16 ; 4.0062 76t 10 ; 4.1646 63t 4 ; 4.4562 45t 24
+Drum Define N14ED2 1.5 201t 19 ; 2.4667 205t 38 ; 3.9688 243t 49
+Drum Define N45ED2 1.5 213t 39 ; 2.4667 217t 58 ; 3.9688 255t 69
+Drum Define N33ED2 1.5 480t 85 ; 3.5 504t 85
+Drum Define N36ED2 1.5 480t 110 ; 3.5 504t 110
+Drum Define N123ED2 1.9146 69t 49 ; 2.3979 73t 65 ; 3.9104 71t 57 ; 4.4 72t 45
+
+Begin Drum-N6
+    Tone 6
+    Articulate 100
+    Sequence N6ED1 N6ED2 N6ED1 N6ED2 N6ED1 N6ED2 N6ED1 N6ED0 N6ED1 N6ED2 N6ED1 N6ED2 N6ED1 N6ED2 N6ED1 N6ED0 N6ED1 N6ED2 N6ED1 N6ED2 N6ED1 N6ED2 N6ED1 N6ED0
+End
+
+Begin Drum-N7
+    Tone 7
+    Articulate 100
+    Sequence z z z z z z z N7ED0 z z z z z z z N7ED0 z z z z z z z N7ED0
+End
+
+Begin Drum-N13
+    Tone 13
+    Articulate 100
+    Sequence N13ED1 N13ED2 N13ED1 N13ED2 N13ED1 N13ED2 N13ED1 N13ED0 N13ED1 N13ED2 N13ED1 N13ED2 N13ED1 N13ED2 N13ED1 N13ED0 N13ED1 N13ED2 N13ED1 N13ED2 N13ED1 N13ED2 N13ED1 N13ED0
+End
+
+Begin Drum-N14
+    Tone 14
+    Articulate 100
+    Sequence N14ED1 N14ED2 N14ED1 N14ED2 N14ED1 N14ED2 N14ED1 N14ED0 N14ED1 N14ED2 N14ED1 N14ED2 N14ED1 N14ED2 N14ED1 N14ED0 N14ED1 N14ED2 N14ED1 N14ED2 N14ED1 N14ED2 N14ED1 N14ED0
+End
+
+Begin Drum-N33
+    Tone 33
+    Articulate 100
+    Sequence N33ED1 N33ED2 N33ED1 N33ED2 N33ED1 N33ED2 N33ED1 N33ED0 N33ED1 N33ED2 N33ED1 N33ED2 N33ED1 N33ED2 N33ED1 N33ED0 N33ED1 N33ED2 N33ED1 N33ED2 N33ED1 N33ED2 N33ED1 N33ED0
+End
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED1 N36ED2 N36ED1 N36ED2 N36ED1 N36ED2 N36ED1 N36ED0 N36ED1 N36ED2 N36ED1 N36ED2 N36ED1 N36ED2 N36ED1 N36ED0 N36ED1 N36ED2 N36ED1 N36ED2 N36ED1 N36ED2 N36ED1 N36ED0
+End
+
+Begin Drum-N43
+    Tone 43
+    Articulate 100
+    Sequence N43ED1 N43ED2 N43ED1 N43ED2 N43ED1 N43ED2 N43ED1 N43ED0 N43ED1 N43ED2 N43ED1 N43ED2 N43ED1 N43ED2 N43ED1 N43ED0 N43ED1 N43ED2 N43ED1 N43ED2 N43ED1 N43ED2 N43ED1 N43ED0
+End
+
+Begin Drum-N45
+    Tone 45
+    Articulate 100
+    Sequence N45ED1 N45ED2 N45ED1 N45ED2 N45ED1 N45ED2 N45ED1 N45ED0 N45ED1 N45ED2 N45ED1 N45ED2 N45ED1 N45ED2 N45ED1 N45ED0 N45ED1 N45ED2 N45ED1 N45ED2 N45ED1 N45ED2 N45ED1 N45ED0
+End
+
+Begin Drum-N102
+    Tone 102
+    Articulate 100
+    Sequence N102ED1 N102ED2 N102ED1 N102ED2 N102ED1 N102ED2 N102ED1 N102ED0 N102ED1 N102ED2 N102ED1 N102ED2 N102ED1 N102ED2 N102ED1 N102ED0 N102ED1 N102ED2 N102ED1 N102ED2 N102ED1 N102ED2 N102ED1 N102ED0
+End
+
+Begin Drum-N123
+    Tone 123
+    Articulate 100
+    Sequence N123ED1 N123ED2 N123ED1 N123ED2 N123ED1 N123ED2 N123ED1 N123ED0 N123ED1 N123ED2 N123ED1 N123ED2 N123ED1 N123ED2 N123ED1 N123ED0 N123ED1 N123ED2 N123ED1 N123ED2 N123ED1 N123ED2 N123ED1 N123ED0
+End
+
+Begin Drum-N124
+    Tone 124
+    Articulate 100
+    Sequence N124ED1 N124ED2 N124ED1 N124ED2 N124ED1 N124ED2 N124ED1 N124ED0 N124ED1 N124ED2 N124ED1 N124ED2 N124ED1 N124ED2 N124ED1 N124ED0 N124ED1 N124ED2 N124ED1 N124ED2 N124ED1 N124ED2 N124ED1 N124ED0
+End
+
+Chord Define C1 1 542t 70 ; 2 210t 84 ; 3 536t 80 ; 4 56t 74
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1 120t 95 ; 1.9917 120t 95 ; 2.9917 50t 48 ; 3.4917 604t 95
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 340t 1 114 ; 2.5 480t 1 83 ; 3 240t 1 114 ; 3.5 1t 1 114
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Brazilian-Maracatu  iReal Pro Brazilian: Maracatu

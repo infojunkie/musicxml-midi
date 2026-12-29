@@ -1,0 +1,94 @@
+// iReal Pro style: Blues / Stax
+// Internal class: BluesStax
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4rootA' variant 0.
+// Drums: families plain; 4 usable variants.
+// 12-bar plan (demo-derived): plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:1
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 12
+Tempo 120
+
+Drum Define N36ED0 1 480t 127 ; 3 720t 127
+Drum Define N57ED0 1 1680t 57
+Drum Define N42ED0 1.5 1440t 50 ; 2 1200t 50 ; 2.5 960t 50 ; 3 720t 50 ; 3.5 480t 50 ; 4 240t 50
+Drum Define N38ED0 2 1200t 90 ; 4 240t 90
+Drum Define N40ED0 2 1200t 90 ; 2.8333 800t 60 ; 4 240t 90
+Drum Define N42ED1 1 240t 50 ; 1.5 1560t 50 ; 2 1320t 50 ; 2.5 1080t 50 ; 3 840t 50 ; 3.5 600t 50 ; 4 360t 50 ; 4.5 120t 50
+Drum Define N36ED1 1 480t 127 ; 3 480t 127 ; 4.5 120t 80
+Drum Define N38ED1 2 1320t 90 ; 4 360t 90 ; 4.5 120t 80
+Drum Define N40ED1 2 1320t 90 ; 2.8333 920t 60
+Drum Define N42ED2 1 240t 50 ; 1.5 1440t 50 ; 2 1200t 50 ; 2.5 960t 50 ; 3 720t 50
+Drum Define N36ED2 1 480t 127 ; 3.5 240t 127 ; 4.5 1t 127
+Drum Define N38ED2 2 240t 90 ; 3 720t 90 ; 4 240t 90
+Drum Define N40ED2 2 1200t 90 ; 2.8333 800t 60
+Drum Define N57ED2 3.5 480t 56
+Drum Define N42ED3 1 240t 50 ; 1.5 1440t 50 ; 2 1200t 50 ; 2.5 960t 50 ; 3 720t 50 ; 3.5 480t 50 ; 4 240t 50
+Drum Define N36ED3 1 480t 127 ; 3 480t 127
+Drum Define N40ED3 2 240t 90 ; 2.8333 800t 60 ; 4 240t 90
+Drum Define N38ED3 2 1200t 90 ; 4 240t 90
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED0 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED2
+End
+
+Begin Drum-N38
+    Tone 38
+    Articulate 100
+    Sequence N38ED0 N38ED3 N38ED3 N38ED3 N38ED3 N38ED3 N38ED3 N38ED3 N38ED3 N38ED3 N38ED3 N38ED2
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence N40ED0 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED2
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED0 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED2
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED0 z z z z z z z z z z N57ED2
+End
+
+Chord Define C1 1 80t 49 ; 1.5 1520t 49 ; 2 1280t 49 ; 2.5 1040t 49 ; 3 800t 49 ; 3.5 560t 49 ; 4 320t 49 ; 4.5 80t 49
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1.9812 129t 80 ; 3.9813 129t 80
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 669t 1 127 ; 2.5 240t 1 127 ; 3 240t 1+ 127 ; 3.5 1t 1 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Blues-Stax  iReal Pro Blues: Stax

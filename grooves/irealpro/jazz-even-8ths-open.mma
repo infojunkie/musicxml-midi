@@ -1,0 +1,152 @@
+// iReal Pro style: Jazz / Even 8ths Open
+// Internal class: JazzEven8thsOpen
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 2.
+// Drums: families plain; 24 usable variants.
+// 8-bar plan (generic): plain:first:-:0 plain:middle:-:0 plain:middle:-:1 plain:last:-:0 plain:middle:-:0 plain:middle:-:2 plain:middle:-:3 plain:last:-:1
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 140
+
+Drum Define N60ED0 1 240t 71 ; 1.5 240t 46 ; 2.5 240t 71
+Drum Define N57ED0 1 960t 50
+Drum Define N57ED1 1 1440t 51
+Drum Define N60ED1 1.5 240t 46 ; 2 240t 71 ; 2.5 240t 31 ; 3.5 240t 71
+Drum Define N46ED2 1 1440t 49
+Drum Define N60ED2 1.5 480t 72 ; 2.5 480t 61 ; 3.5 240t 44
+Drum Define N35ED3 1 240t 98
+Drum Define N60ED3 1 240t 71 ; 2.5 240t 46 ; 3 240t 71
+Drum Define N46ED3 1 960t 54 ; 3 240t 54
+Drum Define N35ED4 1 240t 90
+Drum Define N44ED4 1 240t 40 ; 2.5 240t 40 ; 4 1t 40
+Drum Define N60ED4 1 240t 71 ; 2 480t 71 ; 3.5 240t 46
+Drum Define N60ED5 1 240t 71 ; 3 240t 71 ; 3.5 240t 46
+Drum Define N46ED5 2 720t 40 ; 3.5 240t 40
+Drum Define N60ED6 1 240t 71 ; 1.5 240t 46 ; 2.5 240t 71 ; 4 240t 71
+Drum Define N46ED6 3.5 480t 53
+Drum Define N60ED7 1 240t 46 ; 2 240t 71 ; 3.5 240t 71 ; 4 240t 32
+Drum Define N45ED7 2.5 960t 84 ; 3 720t 84
+Drum Define N35ED7 3.5 240t 84 ; 4 240t 84
+Drum Define N38ED7 4.5 1t 84
+Drum Define N46ED8 1 960t 40
+Drum Define N60ED8 1.5 480t 72 ; 2.5 480t 61 ; 3.5 240t 44
+Drum Define N35ED8 2.5 240t 86
+Drum Define N44ED8 3 240t 40
+Drum Define N38ED8 3.5 240t 57 ; 4 240t 70 ; 4.5 1t 86
+Drum Define N60ED9 1 240t 71 ; 2.5 240t 46 ; 3 240t 71 ; 4 240t 46
+Drum Define N38ED9 1.5 240t 104 ; 3 720t 104
+Drum Define N46ED9 1.5 1440t 40
+Drum Define N35ED9 2 240t 98 ; 3.5 480t 98
+Drum Define N38ED10 1 240t 95 ; 2.5 240t 86
+Drum Define N60ED10 1.5 240t 46 ; 2.5 240t 31 ; 3 240t 46 ; 4 240t 32
+Drum Define N44ED10 3 240t 40
+Drum Define N46ED10 4 240t 40
+Drum Define N44ED11 1 240t 40 ; 4 1t 40
+Drum Define N60ED11 1.5 480t 72 ; 2.5 480t 61
+Drum Define N38ED11 2 240t 86
+Drum Define N35ED11 3 240t 86
+Drum Define N35ED12 1 240t 90
+Drum Define N44ED12 1 240t 40 ; 2.5 240t 40 ; 4 1t 40
+Drum Define N60ED12 1 240t 71 ; 2 480t 71 ; 3.5 240t 46
+Drum Define N60ED13 1 240t 71 ; 3 240t 71 ; 3.5 240t 46
+Drum Define N46ED13 2 720t 40 ; 3.5 240t 40
+Drum Define N60ED14 1 480t 71 ; 2.5 240t 54 ; 3.5 240t 46 ; 4 1t 53
+Drum Define N44ED14 1.5 240t 40 ; 3 240t 40
+Drum Define N46ED15 1 1200t 40
+Drum Define N60ED15 2 240t 32 ; 2.5 240t 46 ; 3 240t 54
+Drum Define N60ED16 1 240t 71 ; 3 240t 46 ; 3.5 480t 71
+Drum Define N35ED16 1.5 240t 76 ; 2 240t 91
+Drum Define N44ED16 2.5 240t 40 ; 4 240t 40
+Drum Define N38ED17 1 240t 95 ; 2.5 240t 86
+Drum Define N60ED17 1.5 240t 46 ; 2.5 240t 31 ; 3 240t 46 ; 4 240t 32
+Drum Define N44ED17 3 240t 40
+Drum Define N46ED17 4 240t 40
+Drum Define N44ED18 1 240t 40 ; 4 1t 40
+Drum Define N60ED18 1.5 480t 72 ; 2.5 480t 61
+Drum Define N38ED18 2 240t 86
+Drum Define N35ED18 3 240t 86
+Drum Define N35ED19 1 240t 82 ; 2 240t 82
+Drum Define N60ED19 1 240t 71 ; 2.5 240t 46 ; 3.5 1t 71
+Drum Define N44ED19 3 240t 40
+Drum Define N60ED20 1 240t 71 ; 1.5 240t 46 ; 2 240t 71 ; 4 240t 71
+Drum Define N46ED20 3 720t 40
+Drum Define N60ED21 1.5 240t 46 ; 2 240t 71 ; 2.5 240t 31 ; 3.5 240t 71 ; 4 240t 32
+Drum Define N35ED21 3.5 240t 84 ; 4 240t 84
+Drum Define N46ED22 1 960t 40
+Drum Define N60ED22 1.5 480t 72 ; 2.5 480t 61 ; 3.5 240t 44
+Drum Define N35ED22 2.5 240t 86
+Drum Define N44ED22 3 240t 40
+Drum Define N38ED22 3.5 240t 86
+Drum Define N35ED23 1 240t 98
+Drum Define N60ED23 1 240t 71 ; 2.5 240t 46 ; 3 240t 71
+Drum Define N46ED23 1.5 1200t 40
+Drum Define N38ED23 3.5 240t 104
+
+Begin Drum-N35
+    Tone 35
+    Articulate 100
+    Sequence z N35ED12 z z N35ED12 z z N35ED7
+End
+
+Begin Drum-N38
+    Tone 38
+    Articulate 100
+    Sequence z z z z z z z N38ED7
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence z N44ED12 z z N44ED12 N44ED14 z z
+End
+
+Begin Drum-N45
+    Tone 45
+    Articulate 100
+    Sequence z z z z z z z N45ED7
+End
+
+Begin Drum-N46
+    Tone 46
+    Articulate 100
+    Sequence z z N46ED13 N46ED6 z z N46ED15 z
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED0 z z z z z z z
+End
+
+Begin Drum-N60
+    Tone 60
+    Articulate 100
+    Sequence N60ED0 N60ED12 N60ED13 N60ED6 N60ED12 N60ED14 N60ED15 N60ED7
+End
+
+Chord Define C1 1.5 1680t 110
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 1920t 1 100
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Jazz-Even8thsOpen  iReal Pro Jazz: Even 8ths Open

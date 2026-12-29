@@ -1,0 +1,55 @@
+// iReal Pro style: Pop / Bluegrass
+// Internal class: PopBluegrass
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families plain; 3 usable variants.
+// 8-bar plan (generic): plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N36ED0 1 480t 100
+Drum Define N36ED1 1 480t 100
+Drum Define N36ED2 1 480t 100
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED0 N36ED2 N36ED2 N36ED1 N36ED2 N36ED2 N36ED2 N36ED1
+End
+
+Chord Define C1 1 960t 110 ; 1.5 960t 100 ; 2 960t 120 ; 2.5 960t 100 ; 3 720t 110 ; 3.5 480t 100 ; 4 240t 120 ; 4.5 1t 100
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1 160t 61 ; 2 160t 110 ; 3 160t 61 ; 4 160t 110
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 480t 1 100 ; 3 480t 1+ 100
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Pop-Bluegrass  iReal Pro Pop: Bluegrass

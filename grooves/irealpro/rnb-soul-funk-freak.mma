@@ -1,0 +1,89 @@
+// iReal Pro style: RnB / Soul Funk Freak
+// Internal class: RnBSoulFunkFreak
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4rootA' variant 0.
+// Drums: families plain; 3 usable variants.
+// 8-bar plan (generic): plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N36ED0 1 180t 127 ; 1.5 180t 127 ; 2.5 180t 127 ; 3.5 180t 127
+Drum Define N42ED0 1 180t 40 ; 2 180t 40 ; 2.5 180t 40 ; 3 180t 40 ; 4 180t 40 ; 4.5 120t 40
+Drum Define N57ED0 1 1800t 64
+Drum Define N46ED0 1.5 240t 50 ; 3.5 240t 50
+Drum Define N40ED0 2 180t 124 ; 4 240t 124 ; 4.75 1t 100
+Drum Define N36ED1 1 180t 127 ; 1.5 180t 127 ; 2.5 180t 127 ; 3.5 180t 127
+Drum Define N42ED1 1 180t 40 ; 2 180t 40 ; 2.5 180t 40 ; 3 180t 40 ; 4 180t 40 ; 4.5 120t 40
+Drum Define N46ED1 1.5 240t 50 ; 3.5 240t 50
+Drum Define N40ED1 2 180t 124 ; 3.25 120t 124 ; 4 240t 124 ; 4.5 120t 121
+Drum Define N36ED2 1 180t 127 ; 1.5 180t 127 ; 2.5 180t 127 ; 3.5 180t 127
+Drum Define N42ED2 1 180t 40 ; 2 180t 40 ; 2.5 180t 40 ; 3 180t 40 ; 4 180t 40 ; 4.5 1t 40
+Drum Define N46ED2 1.5 240t 50 ; 3.5 240t 50
+Drum Define N40ED2 2 180t 124 ; 4 240t 124
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED0 N36ED2 N36ED2 N36ED1 N36ED2 N36ED2 N36ED2 N36ED1
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence N40ED0 N40ED2 N40ED2 N40ED1 N40ED2 N40ED2 N40ED2 N40ED1
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED0 N42ED2 N42ED2 N42ED1 N42ED2 N42ED2 N42ED2 N42ED1
+End
+
+Begin Drum-N46
+    Tone 46
+    Articulate 100
+    Sequence N46ED0 N46ED2 N46ED2 N46ED1 N46ED2 N46ED2 N46ED2 N46ED1
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED0 z z z z z z z
+End
+
+Chord Define C1 1 240t 70 ; 1.5 240t 70 ; 2 240t 105 ; 2.0521 213t 100 ; 2.5 240t 95 ; 3 240t 70 ; 3.5 240t 70 ; 4 1t 95
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1 1920t 102
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 240t 1+ 127 ; 1.5 240t 7 127 ; 2 240t 1+ 127 ; 3 240t 1+ 127 ; 3.5 240t 1+ 127 ; 4 1t 7 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove RnB-SoulFunkFreak  iReal Pro RnB: Soul Funk Freak

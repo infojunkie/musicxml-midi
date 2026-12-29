@@ -1,0 +1,211 @@
+// iReal Pro style: Pop / Glam Funk
+// Internal class: PopGlamFunk
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4rootA' variant 0.
+// Drums: families p/plain; 10 usable variants.
+// 8-bar plan (generic): p:first:-:0 p:middle:A:0 p:middle:B:0 p:last:-:0 plain:first:-:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:1
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N36ED0 1 240t 127 ; 2 1320t 127 ; 3 840t 127 ; 4 360t 127
+Drum Define N57ED0 1 1800t 66
+Drum Define N44ED0 1.5 1560t 27 ; 2.25 1200t 35 ; 3.5 600t 27 ; 4.25 240t 35
+Drum Define N62ED0 1.5 1560t 29 ; 2.5 1080t 66 ; 3.75 480t 66
+Drum Define N46ED0 1.75 1440t 65 ; 2.75 960t 60 ; 3.25 720t 65 ; 3.75 480t 65
+Drum Define N61ED0 1.75 1440t 66
+Drum Define N39ED0 2 240t 90 ; 4 360t 90
+Drum Define N40ED0 2 1320t 120 ; 4 360t 120
+Drum Define N42ED0 2.5 1080t 65 ; 3 840t 65 ; 4 360t 65 ; 4.25 240t 34 ; 4.5 120t 65
+Drum Define N63ED0 3.25 720t 66 ; 4.5 120t 66
+Drum Define N36ED1 1 240t 127 ; 2 1320t 127 ; 3 840t 127 ; 4 360t 127 ; 4.75 1t 48
+Drum Define N42ED1 1 1800t 65 ; 2.5 1080t 65 ; 3 840t 65 ; 3.75 480t 65
+Drum Define N64ED1 1.25 1680t 66
+Drum Define N44ED1 1.5 1560t 27 ; 2.25 1200t 35 ; 4.25 240t 35
+Drum Define N62ED1 1.5 1560t 29 ; 2.5 1080t 66 ; 3.75 480t 66
+Drum Define N46ED1 1.75 1440t 65 ; 2.75 960t 60 ; 3.25 720t 65 ; 3.5 600t 60 ; 4 360t 65 ; 4.5 120t 47
+Drum Define N61ED1 1.75 1440t 66
+Drum Define N39ED1 2 120t 90 ; 3.5 600t 30 ; 4 360t 90
+Drum Define N40ED1 2 1320t 120 ; 3 840t 80 ; 3.5 600t 120 ; 3.7625 474t 27 ; 3.7812 465t 37 ; 4 360t 120 ; 4.5 120t 58 ; 4.75 1t 58
+Drum Define N63ED1 3.25 720t 66 ; 4.5 120t 66
+Drum Define N36ED2 1 240t 127 ; 2 1320t 127 ; 3 840t 127 ; 4 360t 127 ; 4.75 1t 48
+Drum Define N42ED2 1 1800t 65 ; 2.5 1080t 65 ; 3 840t 65 ; 3.75 480t 65
+Drum Define N64ED2 1.25 1680t 66
+Drum Define N44ED2 1.5 1560t 27 ; 2.25 1200t 35 ; 4.25 240t 35
+Drum Define N62ED2 1.5 1560t 29 ; 2.5 1080t 66 ; 3.75 480t 66
+Drum Define N46ED2 1.75 1440t 65 ; 2.75 960t 60 ; 3.25 720t 65 ; 3.5 600t 60 ; 4 360t 65 ; 4.5 120t 47
+Drum Define N61ED2 1.75 1440t 66
+Drum Define N39ED2 2 120t 90 ; 3.5 600t 30 ; 4 360t 90
+Drum Define N40ED2 2 1320t 120 ; 3 840t 80 ; 3.5 600t 120 ; 3.7625 474t 27 ; 3.7812 465t 37 ; 4 360t 120 ; 4.5 120t 58 ; 4.75 1t 58
+Drum Define N63ED2 3.25 720t 66 ; 4.5 120t 66
+Drum Define N36ED3 1 240t 127 ; 2 480t 127 ; 3 1t 127
+Drum Define N42ED3 1 960t 65 ; 2.5 240t 65
+Drum Define N64ED3 1.25 840t 66
+Drum Define N44ED3 1.5 720t 27 ; 2.25 360t 35
+Drum Define N62ED3 1.5 720t 29 ; 1.5 720t 29 ; 2.5 240t 66
+Drum Define N46ED3 1.75 600t 65 ; 2.75 120t 60
+Drum Define N61ED3 1.75 600t 66
+Drum Define N39ED3 2 120t 90
+Drum Define N40ED3 2 480t 120 ; 3 1t 80
+Drum Define N57ED3 3 1t 89
+Drum Define N36ED4 1 240t 127 ; 2 1320t 127 ; 3 840t 127 ; 4 360t 127
+Drum Define N42ED4 1 1800t 65 ; 2.5 1080t 65 ; 3 840t 65 ; 4 360t 65 ; 4.25 240t 34 ; 4.5 120t 65
+Drum Define N44ED4 1.5 1560t 27 ; 2.25 1200t 35 ; 3.5 600t 27 ; 4.25 240t 35
+Drum Define N62ED4 1.5 1560t 29 ; 2.5 1080t 66 ; 3.75 480t 66
+Drum Define N46ED4 1.75 1440t 65 ; 2.75 960t 60 ; 3.25 720t 65 ; 3.75 480t 65
+Drum Define N61ED4 1.75 1440t 66
+Drum Define N39ED4 2 240t 90 ; 4 360t 90
+Drum Define N40ED4 2 1320t 120 ; 4 360t 120
+Drum Define N63ED4 3.25 720t 66 ; 4.5 120t 66
+Drum Define N36ED5 1 240t 127 ; 2 1320t 127 ; 3 840t 127 ; 4 360t 127 ; 4.75 1t 48
+Drum Define N42ED5 1 1800t 65 ; 2.5 1080t 65 ; 3 840t 65 ; 3.75 480t 65
+Drum Define N64ED5 1.25 1680t 66
+Drum Define N44ED5 1.5 1560t 27 ; 2.25 1200t 35 ; 4.25 240t 35 ; 4.75 1t 74
+Drum Define N62ED5 1.5 1560t 29 ; 2.5 1080t 66 ; 3.75 480t 66
+Drum Define N46ED5 1.75 1440t 65 ; 2.75 960t 60 ; 3.25 720t 65 ; 3.5 600t 60 ; 4 360t 65 ; 4.5 120t 47
+Drum Define N61ED5 1.75 1440t 66
+Drum Define N39ED5 2 120t 90 ; 3.5 600t 30 ; 4 360t 90
+Drum Define N40ED5 2 1320t 120 ; 4 360t 120 ; 4.75 1t 60
+Drum Define N63ED5 3.25 720t 66 ; 4.5 120t 66
+Drum Define N56ED5 3.5 600t 52 ; 3.7563 477t 54
+Drum Define N55ED5 4.5 120t 47 ; 4.75 1t 51
+Drum Define N36ED6 1 240t 127 ; 2 1200t 127 ; 3 720t 127 ; 4 240t 127
+Drum Define N57ED6 1 1680t 65
+Drum Define N44ED6 1.5 1440t 40 ; 3.5 480t 40
+Drum Define N46ED6 1.7563 1317t 40 ; 2.5 960t 40 ; 4.5 1t 40
+Drum Define N39ED6 2 1200t 44 ; 2 1200t 60 ; 4 240t 60
+Drum Define N40ED6 2 1200t 110 ; 2.7563 837t 10 ; 3.2563 597t 24 ; 4 240t 110
+Drum Define N42ED6 2 1200t 96 ; 3 720t 75 ; 4 240t 75
+Drum Define N75ED6 2 1200t 45
+Drum Define N36ED7 1 240t 127 ; 2 1320t 127 ; 3 840t 127 ; 4 360t 127 ; 4.75 1t 39
+Drum Define N42ED7 1 1800t 75 ; 2.2563 1197t 64 ; 3 840t 75 ; 4 360t 75
+Drum Define N40ED7 1.2563 1677t 11 ; 2 1320t 110 ; 3 840t 80 ; 3.5 600t 110 ; 3.7625 474t 27 ; 3.7812 465t 37 ; 4 360t 110 ; 4.5 120t 64
+Drum Define N44ED7 1.5 1560t 40 ; 4 360t 40
+Drum Define N46ED7 1.7563 1437t 40 ; 2.5 1080t 58 ; 3.5 600t 40 ; 4.5 120t 40
+Drum Define N39ED7 2 1320t 44 ; 2 1320t 60 ; 4 360t 60
+Drum Define N75ED7 2 1320t 48
+Drum Define N36ED8 1 240t 127 ; 2 1200t 127 ; 3 720t 127 ; 4 240t 127
+Drum Define N42ED8 1 1680t 75 ; 2 1200t 96 ; 3 720t 75 ; 4 240t 75
+Drum Define N44ED8 1.5 1440t 40 ; 3.5 480t 40
+Drum Define N46ED8 1.7563 1317t 40 ; 2.5 960t 40 ; 4.5 1t 40
+Drum Define N39ED8 2 1200t 44 ; 2 1200t 60 ; 4 240t 60
+Drum Define N40ED8 2 1200t 110 ; 2.7563 837t 10 ; 3.2563 597t 24 ; 4 240t 110
+Drum Define N75ED8 2 1200t 45
+Drum Define N36ED9 1 240t 127 ; 2 1200t 127 ; 3 720t 127 ; 4 240t 127
+Drum Define N42ED9 1 1680t 75 ; 2.2563 1077t 64 ; 3 720t 75 ; 4 240t 75
+Drum Define N40ED9 1.2563 1557t 11 ; 2 1200t 110 ; 3.2563 597t 51 ; 4 240t 110
+Drum Define N44ED9 1.5 1440t 40 ; 4 240t 40
+Drum Define N46ED9 1.7563 1317t 40 ; 2.5 960t 58 ; 3.5 480t 40 ; 4.5 1t 40
+Drum Define N39ED9 2 1200t 44 ; 2 1200t 60 ; 4 240t 60
+Drum Define N75ED9 2 1200t 48
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED6 N36ED8 N36ED9 N36ED7 N36ED0 N36ED4 N36ED5 N36ED2
+End
+
+Begin Drum-N39
+    Tone 39
+    Articulate 100
+    Sequence N39ED6 N39ED8 N39ED9 N39ED7 N39ED0 N39ED4 N39ED5 N39ED2
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence N40ED6 N40ED8 N40ED9 N40ED7 N40ED0 N40ED4 N40ED5 N40ED2
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED6 N42ED8 N42ED9 N42ED7 N42ED0 N42ED4 N42ED5 N42ED2
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence N44ED6 N44ED8 N44ED9 N44ED7 N44ED0 N44ED4 N44ED5 N44ED2
+End
+
+Begin Drum-N46
+    Tone 46
+    Articulate 100
+    Sequence N46ED6 N46ED8 N46ED9 N46ED7 N46ED0 N46ED4 N46ED5 N46ED2
+End
+
+Begin Drum-N55
+    Tone 55
+    Articulate 100
+    Sequence z z z z z z N55ED5 z
+End
+
+Begin Drum-N56
+    Tone 56
+    Articulate 100
+    Sequence z z z z z z N56ED5 z
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED6 z z z N57ED0 z z z
+End
+
+Begin Drum-N61
+    Tone 61
+    Articulate 100
+    Sequence z z z z N61ED0 N61ED4 N61ED5 N61ED2
+End
+
+Begin Drum-N62
+    Tone 62
+    Articulate 100
+    Sequence z z z z N62ED0 N62ED4 N62ED5 N62ED2
+End
+
+Begin Drum-N63
+    Tone 63
+    Articulate 100
+    Sequence z z z z N63ED0 N63ED4 N63ED5 N63ED2
+End
+
+Begin Drum-N64
+    Tone 64
+    Articulate 100
+    Sequence z z z z z z N64ED5 N64ED2
+End
+
+Begin Drum-N75
+    Tone 75
+    Articulate 100
+    Sequence N75ED6 N75ED8 N75ED9 N75ED7 z z z z
+End
+
+Chord Define C1 1 1920t 110
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 1680t 1 127 ; 2 1200t 1 127 ; 2.5 960t 1+ 127 ; 3 720t 1 127 ; 3.5 480t 1+ 127 ; 4 240t 1+ 127 ; 4.25 120t 1+ 127 ; 4.5 1t 1 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Pop-GlamFunk  iReal Pro Pop: Glam Funk

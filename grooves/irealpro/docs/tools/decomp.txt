@@ -1,0 +1,103 @@
+
+/***************************************
+ * FUN_1000d2e10 @ 1000d2e10
+ ***************************************/
+
+undefined8 FUN_1000d2e10(void)
+
+{
+  undefined8 uVar1;
+  long lVar2;
+  undefined8 uVar3;
+  undefined1 local_220 [488];
+  long local_38;
+  
+  uVar1 = FUN_10002f3c0(&DAT_100882f68);
+  lVar2 = _swift_initStackObject(uVar1,local_220);
+  *(undefined8 *)(lVar2 + 0x10) = 0x13;
+  *(undefined8 *)(lVar2 + 0x18) = 0x26;
+  local_38 = lVar2 + 0x20;
+  *(undefined8 *)(lVar2 + 0x20) = 0x30;
+  *(undefined8 *)(lVar2 + 0x28) = 0xe100000000000000;
+  uVar1 = FUN_10002f3c0(&DAT_100882f70);
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826b30);
+  *(undefined8 *)(lVar2 + 0x30) = uVar3;
+  *(undefined8 *)(lVar2 + 0x38) = 0x3170;
+  *(undefined8 *)(lVar2 + 0x40) = 0xe200000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826b68);
+  *(undefined8 *)(lVar2 + 0x48) = uVar3;
+  *(undefined8 *)(lVar2 + 0x50) = 0x31353170;
+  *(undefined8 *)(lVar2 + 0x58) = 0xe400000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826ba0);
+  *(undefined8 *)(lVar2 + 0x60) = uVar3;
+  *(undefined8 *)(lVar2 + 0x68) = 0x32353170;
+  *(undefined8 *)(lVar2 + 0x70) = 0xe400000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826bd8);
+  *(undefined8 *)(lVar2 + 0x78) = uVar3;
+  *(undefined8 *)(lVar2 + 0x80) = 0x413270;
+  *(undefined8 *)(lVar2 + 0x88) = 0xe300000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826c10);
+  *(undefined8 *)(lVar2 + 0x90) = uVar3;
+  *(undefined8 *)(lVar2 + 0x98) = 0x423270;
+  *(undefined8 *)(lVar2 + 0xa0) = 0xe300000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826c48);
+  *(undefined8 *)(lVar2 + 0xa8) = uVar3;
+  *(undefined8 *)(lVar2 + 0xb0) = 0x413370;
+  *(undefined8 *)(lVar2 + 0xb8) = 0xe300000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826c80);
+  *(undefined8 *)(lVar2 + 0xc0) = uVar3;
+  *(undefined8 *)(lVar2 + 200) = 0x423370;
+  *(undefined8 *)(lVar2 + 0xd0) = 0xe300000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826cb8);
+  *(undefined8 *)(lVar2 + 0xd8) = uVar3;
+  *(undefined8 *)(lVar2 + 0xe0) = 0x413470;
+  *(undefined8 *)(lVar2 + 0xe8) = 0xe300000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826cf0);
+  *(undefined8 *)(lVar2 + 0xf0) = uVar3;
+  *(undefined8 *)(lVar2 + 0xf8) = 0x423470;
+  *(undefined8 *)(lVar2 + 0x100) = 0xe300000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826d28);
+  *(undefined8 *)(lVar2 + 0x108) = uVar3;
+  *(undefined8 *)(lVar2 + 0x110) = 0x31;
+  *(undefined8 *)(lVar2 + 0x118) = 0xe100000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826d60);
+  *(undefined8 *)(lVar2 + 0x120) = uVar3;
+  *(undefined8 *)(lVar2 + 0x128) = 0x313531;
+  *(undefined8 *)(lVar2 + 0x130) = 0xe300000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826d98);
+  *(undefined8 *)(lVar2 + 0x138) = uVar3;
+  *(undefined8 *)(lVar2 + 0x140) = 0x323531;
+  *(undefined8 *)(lVar2 + 0x148) = 0xe300000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826de0);
+  *(undefined8 *)(lVar2 + 0x150) = uVar3;
+  *(undefined8 *)(lVar2 + 0x158) = 0x4132;
+  *(undefined8 *)(lVar2 + 0x160) = 0xe200000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826e28);
+  *(undefined8 *)(lVar2 + 0x168) = uVar3;
+  *(undefined8 *)(lVar2 + 0x170) = 0x4232;
+  *(undefined8 *)(lVar2 + 0x178) = 0xe200000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826e60);
+  *(undefined8 *)(lVar2 + 0x180) = uVar3;
+  *(undefined8 *)(lVar2 + 0x188) = 0x4133;
+  *(undefined8 *)(lVar2 + 400) = 0xe200000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826e98);
+  *(undefined8 *)(lVar2 + 0x198) = uVar3;
+  *(undefined8 *)(lVar2 + 0x1a0) = 0x4233;
+  *(undefined8 *)(lVar2 + 0x1a8) = 0xe200000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826ed0);
+  *(undefined8 *)(lVar2 + 0x1b0) = uVar3;
+  *(undefined8 *)(lVar2 + 0x1b8) = 0x4134;
+  *(undefined8 *)(lVar2 + 0x1c0) = 0xe200000000000000;
+  uVar3 = _swift_initStaticObject(uVar1,&DAT_100826f08);
+  *(undefined8 *)(lVar2 + 0x1c8) = uVar3;
+  *(undefined8 *)(lVar2 + 0x1d0) = 0x4234;
+  *(undefined8 *)(lVar2 + 0x1d8) = 0xe200000000000000;
+  uVar1 = _swift_initStaticObject(uVar1,&DAT_100826f40);
+  *(undefined8 *)(lVar2 + 0x1e0) = uVar1;
+  uVar1 = FUN_1001a6d60(lVar2);
+  _swift_setDeallocating(lVar2);
+  uVar3 = FUN_10002f3c0(&DAT_100882f78);
+  _swift_arrayDestroy(local_38,0x13,uVar3);
+  return uVar1;
+}
+

@@ -1,0 +1,141 @@
+// iReal Pro style: Latin / Cuba: Cha Cha Cha
+// Internal class: LatinCubaChaChaCha
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4A' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families plain; 4 usable variants.
+// 8-bar plan (generic): plain:first:-:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:0 plain:middle:A:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N55ED0 1 240t 70 ; 2 240t 70 ; 3 240t 70 ; 4 240t 70
+Drum Define N62ED0 1 240t 90 ; 1.5 240t 90 ; 2.5 240t 90 ; 3 240t 90 ; 3.5 240t 90
+Drum Define N74ED0 1 480t 55 ; 3 480t 55
+Drum Define N57ED0 1 1680t 50
+Drum Define N61ED0 2 240t 120
+Drum Define N69ED0 2 240t 50
+Drum Define N73ED0 2 240t 60 ; 2.5 240t 60 ; 4 240t 60 ; 4.5 1t 60
+Drum Define N75ED0 2 240t 80 ; 3 240t 80
+Drum Define N63ED0 4 240t 100 ; 4.5 1t 100
+Drum Define N66ED0 4 240t 60
+Drum Define N55ED1 1 240t 70 ; 2 240t 70 ; 3 240t 70 ; 4 240t 70
+Drum Define N62ED1 1 240t 90 ; 1.5 240t 90 ; 2.5 240t 90 ; 3 240t 90 ; 3.5 240t 90
+Drum Define N75ED1 1 240t 80 ; 2.5 240t 80 ; 4 240t 80
+Drum Define N74ED1 1 480t 55 ; 3 480t 55
+Drum Define N61ED1 2 240t 120
+Drum Define N69ED1 2 240t 50
+Drum Define N73ED1 2 240t 60 ; 2.5 240t 60 ; 4 240t 60 ; 4.5 1t 60
+Drum Define N65ED1 3.5 240t 60
+Drum Define N63ED1 4 240t 100 ; 4.5 1t 100
+Drum Define N66ED1 4 240t 60 ; 4.5 1t 60
+Drum Define N55ED2 1 240t 70 ; 2 240t 70 ; 3 240t 70 ; 4 240t 70
+Drum Define N62ED2 1 240t 90 ; 1.5 240t 90 ; 2.5 240t 90 ; 3 240t 90 ; 3.5 240t 90
+Drum Define N74ED2 1 480t 55 ; 3 480t 55
+Drum Define N61ED2 2 240t 120
+Drum Define N69ED2 2 240t 50
+Drum Define N73ED2 2 240t 60 ; 2.5 240t 60 ; 4 240t 60
+Drum Define N75ED2 2 240t 80 ; 3 240t 80
+Drum Define N63ED2 4 240t 100 ; 4.5 1t 100
+Drum Define N66ED2 4 240t 60
+Drum Define N55ED3 1 240t 70 ; 2 240t 70 ; 3 240t 70 ; 4 240t 70
+Drum Define N62ED3 1 240t 90 ; 1.5 240t 90 ; 2.5 240t 90 ; 3 240t 90 ; 3.5 240t 90
+Drum Define N75ED3 1 240t 80 ; 2.5 240t 80 ; 4 240t 80
+Drum Define N74ED3 1 480t 55 ; 3 480t 55
+Drum Define N61ED3 2 240t 120
+Drum Define N69ED3 2 240t 50
+Drum Define N73ED3 2 240t 60 ; 2.5 240t 60 ; 4 240t 60
+Drum Define N63ED3 4 240t 100 ; 4.5 1t 100
+Drum Define N66ED3 4 240t 60
+
+Begin Drum-N55
+    Tone 55
+    Articulate 100
+    Sequence N55ED0 N55ED2 N55ED3 N55ED1 N55ED2 N55ED2 N55ED3 N55ED1
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED0 z z z z z z z
+End
+
+Begin Drum-N61
+    Tone 61
+    Articulate 100
+    Sequence N61ED0 N61ED2 N61ED3 N61ED1 N61ED2 N61ED2 N61ED3 N61ED1
+End
+
+Begin Drum-N62
+    Tone 62
+    Articulate 100
+    Sequence N62ED0 N62ED2 N62ED3 N62ED1 N62ED2 N62ED2 N62ED3 N62ED1
+End
+
+Begin Drum-N63
+    Tone 63
+    Articulate 100
+    Sequence N63ED0 N63ED2 N63ED3 N63ED1 N63ED2 N63ED2 N63ED3 N63ED1
+End
+
+Begin Drum-N65
+    Tone 65
+    Articulate 100
+    Sequence z z z N65ED1 z z z N65ED1
+End
+
+Begin Drum-N66
+    Tone 66
+    Articulate 100
+    Sequence N66ED0 N66ED2 N66ED3 N66ED1 N66ED2 N66ED2 N66ED3 N66ED1
+End
+
+Begin Drum-N69
+    Tone 69
+    Articulate 100
+    Sequence N69ED0 N69ED2 N69ED3 N69ED1 N69ED2 N69ED2 N69ED3 N69ED1
+End
+
+Begin Drum-N73
+    Tone 73
+    Articulate 100
+    Sequence N73ED0 N73ED2 N73ED3 N73ED1 N73ED2 N73ED2 N73ED3 N73ED1
+End
+
+Begin Drum-N74
+    Tone 74
+    Articulate 100
+    Sequence N74ED0 N74ED2 N74ED3 N74ED1 N74ED2 N74ED2 N74ED3 N74ED1
+End
+
+Begin Drum-N75
+    Tone 75
+    Articulate 100
+    Sequence N75ED0 N75ED2 N75ED3 N75ED1 N75ED2 N75ED2 N75ED3 N75ED1
+End
+
+Chord Define C1 1.0021 239t 110 ; 1.5 240t 110 ; 2.0021 239t 110 ; 3.0021 240t 110 ; 3.5021 240t 110 ; 4 240t 110
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 2 1t 1 100
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Latin-CubaChaChaCha  iReal Pro Latin: Cuba: Cha Cha Cha

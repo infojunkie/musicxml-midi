@@ -1,0 +1,108 @@
+// iReal Pro style: Pop / Slow Rock
+// Internal class: PopSlowRock
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p/plain; 8 usable variants.
+// 8-bar plan (generic): p:first:-:0 p:middle:A:0 p:middle:B:0 p:last:-:0 plain:first:-:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N51ED0 1 120t 30 ; 1.25 120t 33 ; 1.5 120t 30 ; 1.75 120t 33 ; 2 120t 30 ; 2.25 120t 33 ; 2.5 120t 30 ; 2.75 120t 33 ; 3 120t 30 ; 3.25 120t 33 ; 3.5 120t 30 ; 3.75 120t 33 ; 4 120t 30 ; 4.25 120t 33 ; 4.5 120t 30
+Drum Define N36ED0 1 180t 127 ; 2.75 120t 127 ; 3 180t 127
+Drum Define N57ED0 1 1800t 50
+Drum Define N40ED0 2 180t 110 ; 4 360t 110
+Drum Define N51ED1 1 120t 30 ; 1.25 120t 33 ; 1.5 120t 30 ; 1.75 120t 33 ; 2 120t 30 ; 2.25 120t 33 ; 2.5 120t 30 ; 2.75 120t 33 ; 3 120t 30 ; 3.25 120t 33 ; 3.5 120t 30 ; 3.75 120t 33 ; 4 120t 30 ; 4.25 120t 33 ; 4.5 120t 30
+Drum Define N36ED1 1 180t 127 ; 2.75 120t 127 ; 3 180t 127 ; 3.5 180t 127 ; 4.25 120t 127
+Drum Define N40ED1 2 180t 110 ; 4 120t 110
+Drum Define N51ED2 1 120t 30 ; 1.25 120t 33 ; 1.5 120t 30 ; 1.75 120t 33 ; 2 120t 30 ; 2.25 120t 33 ; 2.5 120t 30 ; 2.75 120t 33 ; 3 120t 30 ; 3.25 120t 33 ; 3.5 120t 30 ; 3.75 120t 33 ; 4 120t 30 ; 4.25 120t 33 ; 4.5 120t 30
+Drum Define N36ED2 1 180t 127 ; 2.75 120t 127 ; 3 180t 127
+Drum Define N40ED2 2 180t 110 ; 4 360t 110
+Drum Define N51ED3 1 120t 30 ; 1.25 120t 33 ; 1.5 120t 30 ; 1.75 120t 33 ; 2 120t 30 ; 2.25 120t 33 ; 2.5 120t 30 ; 2.75 120t 33 ; 3 120t 30 ; 3.25 120t 33 ; 3.5 120t 30 ; 3.75 120t 33 ; 4 120t 30 ; 4.25 120t 33 ; 4.5 1t 30
+Drum Define N36ED3 1 180t 127 ; 2.75 120t 127 ; 3 180t 127 ; 4.25 120t 127
+Drum Define N40ED3 2 180t 110 ; 4 120t 110
+Drum Define N42ED4 1 120t 20 ; 1.25 120t 23 ; 1.5 120t 20 ; 1.75 120t 23 ; 2 120t 20 ; 2.25 120t 23 ; 2.5 120t 20 ; 2.75 120t 23 ; 3 120t 20 ; 3.25 120t 23 ; 3.5 120t 20 ; 3.75 120t 23 ; 4 120t 20 ; 4.25 120t 23 ; 4.5 120t 20
+Drum Define N36ED4 1 180t 120 ; 3 180t 120
+Drum Define N57ED4 1 1800t 50
+Drum Define N37ED4 2 180t 60 ; 4 360t 60
+Drum Define N42ED5 1 120t 20 ; 1.25 120t 23 ; 1.5 120t 20 ; 1.75 120t 23 ; 2 120t 20 ; 2.25 120t 23 ; 2.5 120t 20 ; 2.75 120t 23 ; 3 120t 20 ; 3.25 120t 23 ; 3.5 120t 20 ; 3.75 120t 23 ; 4 120t 20 ; 4.25 120t 23 ; 4.5 120t 20
+Drum Define N36ED5 1 180t 120 ; 3 180t 120 ; 3.5 180t 120 ; 4.25 120t 120
+Drum Define N37ED5 2 180t 60 ; 4 120t 60
+Drum Define N42ED6 1 120t 20 ; 1.25 120t 23 ; 1.5 120t 20 ; 1.75 120t 23 ; 2 120t 20 ; 2.25 120t 23 ; 2.5 120t 20 ; 2.75 120t 23 ; 3 120t 20 ; 3.25 120t 23 ; 3.5 120t 20 ; 3.75 120t 23 ; 4 120t 20 ; 4.25 120t 23 ; 4.5 120t 20
+Drum Define N36ED6 1 180t 120 ; 3 180t 120
+Drum Define N37ED6 2 180t 60 ; 4 360t 60
+Drum Define N42ED7 1 120t 20 ; 1.25 120t 23 ; 1.5 120t 20 ; 1.75 120t 23 ; 2 120t 20 ; 2.25 120t 23 ; 2.5 120t 20 ; 2.75 120t 23 ; 3 120t 20 ; 3.25 120t 23 ; 3.5 120t 20 ; 3.75 120t 23 ; 4 120t 20 ; 4.25 120t 23 ; 4.5 1t 20
+Drum Define N36ED7 1 180t 120 ; 3 180t 120
+Drum Define N37ED7 2 180t 60 ; 4 120t 60
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED4 N36ED6 N36ED7 N36ED5 N36ED0 N36ED2 N36ED3 N36ED1
+End
+
+Begin Drum-N37
+    Tone 37
+    Articulate 100
+    Sequence N37ED4 N37ED6 N37ED7 N37ED5 z z z z
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence z z z z N40ED0 N40ED2 N40ED3 N40ED1
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED4 N42ED6 N42ED7 N42ED5 z z z z
+End
+
+Begin Drum-N51
+    Tone 51
+    Articulate 100
+    Sequence z z z z N51ED0 N51ED2 N51ED3 N51ED1
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED4 z z z N57ED0 z z z
+End
+
+Chord Define C1 1 950t 100 ; 2.9813 9t 100
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1 1920t 75
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 840t 1 127 ; 2.75 1t 1 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Pop-SlowRock  iReal Pro Pop: Slow Rock

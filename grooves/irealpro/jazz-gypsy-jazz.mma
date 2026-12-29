@@ -1,0 +1,117 @@
+// iReal Pro style: Jazz / Gypsy Jazz
+// Internal class: JazzGypsyJazz
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families plain; 10 usable variants.
+// 8-bar plan (generic): plain:middle:-:0 plain:middle:-:0 plain:middle:-:1 plain:last:-:0 plain:middle:-:0 plain:middle:-:2 plain:middle:-:3 plain:last:-:1
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 180
+
+Drum Define N39ED0 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N41ED0 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N35ED0 1 480t 50 ; 2 480t 50 ; 3 480t 50 ; 4 320t 50
+Drum Define N50ED0 1 480t 60 ; 2 480t 75 ; 3 320t 60 ; 3.6667 160t 100 ; 4 320t 60 ; 4.6667 1t 100
+Drum Define N44ED0 2 480t 49 ; 4 320t 49
+Drum Define N39ED1 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N41ED1 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N35ED1 1 480t 50 ; 2 480t 50 ; 3 480t 50 ; 4 320t 50
+Drum Define N50ED1 1 480t 60 ; 2 480t 75 ; 3 320t 60 ; 3.6667 160t 100 ; 4 320t 90
+Drum Define N44ED1 2 480t 49 ; 4 320t 49
+Drum Define N39ED2 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N41ED2 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N35ED2 1 480t 50 ; 2 480t 50 ; 3 480t 50 ; 4 320t 50
+Drum Define N50ED2 1 480t 60 ; 2 480t 75 ; 3 480t 60 ; 4 320t 75
+Drum Define N44ED2 2 480t 50 ; 4 320t 50
+Drum Define N39ED3 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N41ED3 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N35ED3 1 480t 50 ; 2 480t 50 ; 3 480t 50 ; 4 320t 50
+Drum Define N50ED3 1 480t 60 ; 2 480t 75 ; 3 480t 60 ; 4 320t 75
+Drum Define N44ED3 2 480t 50 ; 4 320t 50
+Drum Define N39ED4 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N41ED4 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N35ED4 1 480t 50 ; 2 480t 50 ; 3 480t 50 ; 4 320t 50
+Drum Define N50ED4 1 480t 60 ; 2 480t 75 ; 3 480t 60 ; 4 320t 75
+Drum Define N44ED4 2 480t 50 ; 4 320t 50
+Drum Define N39ED5 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N41ED5 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N35ED5 1 480t 50 ; 2 480t 50 ; 3 480t 50 ; 4 320t 50
+Drum Define N50ED5 1 480t 60 ; 2 480t 75 ; 3 480t 60 ; 4 320t 75
+Drum Define N44ED5 2 480t 50 ; 4 320t 50
+Drum Define N39ED6 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N41ED6 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N35ED6 1 480t 50 ; 2 480t 50 ; 3 480t 50 ; 4 320t 50
+Drum Define N50ED6 1 480t 60 ; 2 480t 75 ; 3 480t 60 ; 4 320t 75
+Drum Define N44ED6 2 480t 50 ; 4 320t 50
+Drum Define N39ED7 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N41ED7 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N35ED7 1 480t 50 ; 2 480t 50 ; 3 480t 50 ; 4 320t 50
+Drum Define N50ED7 1 480t 60 ; 2 320t 75 ; 2.6667 160t 80 ; 3 480t 60 ; 4 320t 75 ; 4.6667 1t 80
+Drum Define N44ED7 2 480t 50 ; 4 320t 50
+Drum Define N39ED8 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N41ED8 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N35ED8 1 480t 50 ; 2 480t 50 ; 3 480t 50 ; 4 320t 50
+Drum Define N50ED8 1 480t 60 ; 2 480t 75 ; 3 480t 60 ; 4 320t 75 ; 4.6667 1t 80
+Drum Define N44ED8 2 480t 50 ; 4 320t 50
+Drum Define N39ED9 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N41ED9 1 320t 27 ; 2 320t 41 ; 3 320t 27 ; 4 320t 45
+Drum Define N35ED9 1 480t 50 ; 2 480t 50 ; 3 480t 50 ; 4 320t 50
+Drum Define N50ED9 1 480t 60 ; 2 320t 75 ; 2.6667 160t 80 ; 3 480t 60 ; 4 320t 75
+Drum Define N44ED9 2 480t 50 ; 4 320t 50
+
+Begin Drum-N35
+    Tone 35
+    Articulate 100
+    Sequence N35ED2 N35ED2 N35ED3 N35ED0 N35ED2 N35ED4 N35ED5 N35ED1
+End
+
+Begin Drum-N39
+    Tone 39
+    Articulate 100
+    Sequence N39ED2 N39ED2 N39ED3 N39ED0 N39ED2 N39ED4 N39ED5 N39ED1
+End
+
+Begin Drum-N41
+    Tone 41
+    Articulate 100
+    Sequence N41ED2 N41ED2 N41ED3 N41ED0 N41ED2 N41ED4 N41ED5 N41ED1
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence N44ED2 N44ED2 N44ED3 N44ED0 N44ED2 N44ED4 N44ED5 N44ED1
+End
+
+Begin Drum-N50
+    Tone 50
+    Articulate 100
+    Sequence N50ED2 N50ED2 N50ED3 N50ED0 N50ED2 N50ED4 N50ED5 N50ED1
+End
+
+Chord Define C1 1.2917 271t 80 ; 2.2917 1060t 89 ; 3.2917 580t 80 ; 4.2917 100t 89
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 320t 1+ 100 ; 2 320t 1+ 112 ; 3 320t 1++ 101 ; 4 1t 1++ 112
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Jazz-GypsyJazz  iReal Pro Jazz: Gypsy Jazz

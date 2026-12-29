@@ -1,0 +1,140 @@
+// iReal Pro style: Pop / Country
+// Internal class: PopCountry
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p/plain; 8 usable variants.
+// 8-bar plan (generic): p:first:-:0 p:middle:-:0 p:middle:-:0 p:last:-:0 plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:1
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N49ED0 1 240t 55 ; 1.5 240t 35 ; 2 240t 55 ; 2.5 240t 35 ; 3 240t 55 ; 3.5 240t 35 ; 4 240t 55 ; 4.5 240t 35
+Drum Define N36ED0 1 480t 119 ; 3 480t 119
+Drum Define N39ED0 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 480t 40
+Drum Define N41ED0 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 480t 40
+Drum Define N57ED0 1 1920t 60
+Drum Define N40ED0 2 240t 110 ; 4 240t 110
+Drum Define N44ED0 2 480t 80 ; 4 480t 80
+Drum Define N49ED1 1 240t 55 ; 1.5 240t 35 ; 2 240t 55 ; 2.5 240t 35 ; 3 240t 55 ; 3.5 240t 35 ; 4 240t 55 ; 4.5 240t 35
+Drum Define N36ED1 1 480t 119 ; 3 480t 119
+Drum Define N39ED1 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 480t 40
+Drum Define N41ED1 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 480t 40
+Drum Define N40ED1 2 240t 110 ; 3.5 240t 100 ; 4 240t 114 ; 4.5 240t 127
+Drum Define N44ED1 2 480t 80 ; 4 480t 80
+Drum Define N49ED2 1 240t 55 ; 1.5 240t 35 ; 2 240t 55 ; 2.5 240t 35 ; 3 240t 55 ; 3.5 240t 35 ; 4 240t 55 ; 4.5 240t 35
+Drum Define N36ED2 1 480t 119 ; 3 480t 119
+Drum Define N39ED2 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 480t 40
+Drum Define N41ED2 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 480t 40
+Drum Define N40ED2 2 240t 110 ; 3 240t 110 ; 3.5 240t 110 ; 4.5 240t 110
+Drum Define N44ED2 2 480t 80 ; 4 480t 80
+Drum Define N49ED3 1 240t 55 ; 1.5 240t 35 ; 2 240t 55 ; 2.5 240t 35 ; 3 240t 55 ; 3.5 240t 35 ; 4 240t 55 ; 4.5 1t 35
+Drum Define N36ED3 1 480t 119 ; 3 480t 119
+Drum Define N39ED3 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 240t 40
+Drum Define N41ED3 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 240t 40
+Drum Define N40ED3 2 240t 110 ; 4 240t 110
+Drum Define N44ED3 2 480t 80 ; 4 240t 80
+Drum Define N50ED4 1 240t 50 ; 1.5 240t 50 ; 2 240t 127 ; 2.5 240t 50 ; 3 240t 50 ; 3.5 240t 50 ; 4 240t 127 ; 4.5 240t 50
+Drum Define N36ED4 1 480t 110 ; 3 480t 110
+Drum Define N39ED4 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 480t 40
+Drum Define N41ED4 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 480t 40
+Drum Define N57ED4 1 1920t 60
+Drum Define N44ED4 2 480t 80 ; 4 480t 80
+Drum Define N50ED5 1 240t 50 ; 1.5 240t 50 ; 2 240t 127 ; 2.5 240t 50 ; 3 240t 50 ; 3.5 240t 100 ; 4 240t 114 ; 4.5 1t 127
+Drum Define N36ED5 1 480t 110 ; 3 480t 110
+Drum Define N39ED5 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 240t 40
+Drum Define N41ED5 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 240t 40
+Drum Define N44ED5 2 480t 80 ; 4 240t 80
+Drum Define N50ED6 1 240t 50 ; 1.5 240t 50 ; 2 240t 127 ; 2.5 240t 50 ; 3 240t 127 ; 3.5 240t 127 ; 4 240t 50 ; 4.5 1t 127
+Drum Define N36ED6 1 480t 110 ; 3 480t 110
+Drum Define N39ED6 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 240t 40
+Drum Define N41ED6 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 240t 40
+Drum Define N44ED6 2 480t 80 ; 4 240t 80
+Drum Define N50ED7 1 240t 50 ; 1.5 240t 50 ; 2 240t 127 ; 2.5 240t 50 ; 3 240t 50 ; 3.5 240t 50 ; 4 240t 127 ; 4.5 1t 50
+Drum Define N36ED7 1 480t 110 ; 3 480t 110
+Drum Define N39ED7 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 240t 40
+Drum Define N41ED7 1 480t 40 ; 2 480t 40 ; 3 480t 40 ; 4 240t 40
+Drum Define N44ED7 2 480t 80 ; 4 240t 80
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED4 N36ED7 N36ED7 N36ED5 N36ED0 N36ED3 N36ED3 N36ED2
+End
+
+Begin Drum-N39
+    Tone 39
+    Articulate 100
+    Sequence N39ED4 N39ED7 N39ED7 N39ED5 N39ED0 N39ED3 N39ED3 N39ED2
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence z z z z N40ED0 N40ED3 N40ED3 N40ED2
+End
+
+Begin Drum-N41
+    Tone 41
+    Articulate 100
+    Sequence N41ED4 N41ED7 N41ED7 N41ED5 N41ED0 N41ED3 N41ED3 N41ED2
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence N44ED4 N44ED7 N44ED7 N44ED5 N44ED0 N44ED3 N44ED3 N44ED2
+End
+
+Begin Drum-N49
+    Tone 49
+    Articulate 100
+    Sequence z z z z N49ED0 N49ED3 N49ED3 N49ED2
+End
+
+Begin Drum-N50
+    Tone 50
+    Articulate 100
+    Sequence N50ED4 N50ED7 N50ED7 N50ED5 z z z z
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED4 z z z N57ED0 z z z
+End
+
+Chord Define C1 1 960t 90 ; 2 720t 90 ; 2.5 720t 90 ; 3 720t 90 ; 3.5 480t 90 ; 4 240t 90 ; 4.5 1t 90
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1.9271 635t 90 ; 2 600t 90 ; 3.9312 32t 90 ; 3.9979 1t 90
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 1t 1 100
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Pop-Country  iReal Pro Pop: Country

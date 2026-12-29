@@ -1,0 +1,5443 @@
+{
+  "source": "demo-derived best_seq",
+  "pack": "Blues",
+  "styles": {
+    "BluesChicagoShuffle": {
+      "name": "Chicago Shuffle",
+      "demoFile": "Blues-Chicago Shuffle.mid",
+      "pack": "Blues",
+      "bars": 12,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        }
+      ]
+    },
+    "BluesFlatTire": {
+      "name": "Flat Tire",
+      "demoFile": "Blues-Flat Tire.mid",
+      "pack": "Blues",
+      "bars": 12,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "BluesFunky": {
+      "name": "Funky",
+      "demoFile": "Blues-Funky.mid",
+      "pack": "Blues",
+      "bars": 12,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        }
+      ]
+    },
+    "BluesGospel": {
+      "name": "Gospel",
+      "demoFile": "Blues-Gospel.mid",
+      "pack": "Blues",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "BluesLucille": {
+      "name": "Lucille",
+      "demoFile": "Blues-Lucille.mid",
+      "pack": "Blues",
+      "bars": 12,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "BluesMoSlo": {
+      "name": "Mo-Slo",
+      "demoFile": "Blues-Mo-Slo.mid",
+      "pack": "Blues",
+      "bars": 12,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "BluesMuddy": {
+      "name": "Muddy",
+      "demoFile": "Blues-Muddy.mid",
+      "pack": "Blues",
+      "bars": 12,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 2
+        }
+      ]
+    },
+    "BluesNola": {
+      "name": "Nola",
+      "demoFile": "Blues-Nola.mid",
+      "pack": "Blues",
+      "bars": 12,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "BluesShout": {
+      "name": "Shout",
+      "demoFile": "Blues-Shout.mid",
+      "pack": "Blues",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        }
+      ]
+    },
+    "BluesSloMo": {
+      "name": "Slo-Mo",
+      "demoFile": "Blues-Slo-Mo.mid",
+      "pack": "Blues",
+      "bars": 12,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 8
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 8
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "BluesStax": {
+      "name": "Stax",
+      "demoFile": "Blues-Stax.mid",
+      "pack": "Blues",
+      "bars": 12,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        }
+      ]
+    },
+    "BluesTexasRock": {
+      "name": "Texas Rock",
+      "demoFile": "Blues-Texas Rock.mid",
+      "pack": "Blues",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "BrazilianAfoxe": {
+      "name": "Afoxe",
+      "demoFile": "Brazilian-Afoxe.mid",
+      "pack": "Brazilian",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 2
+        }
+      ]
+    },
+    "BrazilianBaiao": {
+      "name": "Baiao",
+      "demoFile": "Brazilian-Baiao.mid",
+      "pack": "Brazilian",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        }
+      ]
+    },
+    "BrazilianBossaBallad": {
+      "name": "Bossa Ballad",
+      "demoFile": "Brazilian-Bossa Ballad.mid",
+      "pack": "Brazilian",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "BrazilianBossaCha": {
+      "name": "Bossa Cha",
+      "demoFile": "Brazilian-Bossa Cha.mid",
+      "pack": "Brazilian",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "BrazilianBossaNova": {
+      "name": "Bossa Nova",
+      "demoFile": "Brazilian-Bossa Nova.mid",
+      "pack": "Brazilian",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        }
+      ]
+    },
+    "BrazilianMaracatu": {
+      "name": "Maracatu",
+      "demoFile": "Brazilian-Maracatu.mid",
+      "pack": "Brazilian",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "BrazilianPartidoAlto": {
+      "name": "Partido Alto",
+      "demoFile": "Brazilian-Partido Alto.mid",
+      "pack": "Brazilian",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        }
+      ]
+    },
+    "BrazilianSamba": {
+      "name": "Samba",
+      "demoFile": "Brazilian-Samba.mid",
+      "pack": "Brazilian",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "BrazilianSambaBrush": {
+      "name": "Samba Brush",
+      "demoFile": "Brazilian-Samba Brush.mid",
+      "pack": "Brazilian",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 5
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 2
+        }
+      ]
+    },
+    "BrazilianSambaFast": {
+      "name": "Samba Fast",
+      "demoFile": "Brazilian-Samba Fast.mid",
+      "pack": "Brazilian",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "first",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        }
+      ]
+    },
+    "BrazilianSambaPercussion": {
+      "name": "Samba Percussion",
+      "demoFile": "Brazilian-Samba Percussion.mid",
+      "pack": "Brazilian",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 10
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 10
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 10
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 9
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 9
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 9
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        }
+      ]
+    },
+    "SalsaCubaAfro68": {
+      "name": "Cuba: Afro 6/8",
+      "demoFile": "Salsa-Cuba-Afro 6-8.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 10
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 10
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 10
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 9
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 9
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 9
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 9
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 10
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 10
+        }
+      ]
+    },
+    "SalsaCubaBolero": {
+      "name": "Cuba: Bolero",
+      "demoFile": "Salsa-Cuba-Bolero.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 8
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 10
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 11
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 8
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 11
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 11
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "",
+          "idx": 1
+        }
+      ]
+    },
+    "SalsaCubaChaChaCha": {
+      "name": "Cuba: Cha Cha Cha",
+      "demoFile": "Salsa-Cuba-Cha Cha Cha.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        }
+      ]
+    },
+    "SalsaCubaComparsa": {
+      "name": "Cuba: Comparsa",
+      "demoFile": "Salsa-Cuba-Comparsa.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 13
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 13
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 9
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 13
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 13
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 9
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 9
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 10
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 10
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 12
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 12
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 8
+        }
+      ]
+    },
+    "SalsaCubaDanzon": {
+      "name": "Cuba: Danzon",
+      "demoFile": "Salsa-Cuba-Danzon.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        }
+      ]
+    },
+    "SalsaCubaGuajira": {
+      "name": "Cuba: Guajira",
+      "demoFile": "Salsa-Cuba-Guajira.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        }
+      ]
+    },
+    "SalsaCubaGuaracha": {
+      "name": "Cuba: Guaracha",
+      "demoFile": "Salsa-Cuba-Guaracha.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        }
+      ]
+    },
+    "SalsaCubaMambo": {
+      "name": "Cuba: Mambo",
+      "demoFile": "Salsa-Cuba-Mambo.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        }
+      ]
+    },
+    "SalsaCubaMozambique": {
+      "name": "Cuba: Mozambique",
+      "demoFile": "Salsa-Cuba-Mozambique.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        }
+      ]
+    },
+    "SalsaCubaRumbaGuaguanco": {
+      "name": "Cuba: Rumba Guaguanco",
+      "demoFile": "Salsa-Cuba-Rumba Guaguanco.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 13
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 14
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 14
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 14
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 14
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 11
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 11
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        }
+      ]
+    },
+    "SalsaCubaSonMontuno23": {
+      "name": "Cuba: Son Montuno 2\u20133",
+      "demoFile": "Salsa-Cuba-Son Montuno 2-3.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        }
+      ]
+    },
+    "SalsaCubaSonMontuno32": {
+      "name": "Cuba: Son Montuno 3\u20132",
+      "demoFile": "Salsa-Cuba-Son Montuno 3-2.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        }
+      ]
+    },
+    "SalsaCubaSongo": {
+      "name": "Cuba: Songo",
+      "demoFile": "Salsa-Cuba-Songo.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 3
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "last",
+          "var": "",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        }
+      ]
+    },
+    "SalsaCubaTimba": {
+      "name": "Cuba: Timba",
+      "demoFile": "Salsa-Cuba-Timba.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 7
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        }
+      ]
+    },
+    "SalsaDominicanRepublicMerengue": {
+      "name": "Dominican Republic: Merengue",
+      "demoFile": "Salsa-Dominican Republic-Merengue.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 7
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 8
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 9
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 9
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 11
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 11
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 8
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 8
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 8
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 8
+        }
+      ]
+    },
+    "SalsaPuertoRicoBomba": {
+      "name": "Puerto Rico: Bomba",
+      "demoFile": "Salsa-Puerto Rico-Bomba.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 0
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 6
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 4
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 7
+        }
+      ]
+    },
+    "SalsaPuertoRicoPlena": {
+      "name": "Puerto Rico: Plena",
+      "demoFile": "Salsa-Puerto Rico-Plena.mid",
+      "pack": "Salsa",
+      "bars": 24,
+      "plan": [
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 9
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 9
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 2
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 4
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 5
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 10
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 10
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 11
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 11
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 7
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "A",
+          "idx": 10
+        },
+        {
+          "fam": "plain",
+          "pos": "middle",
+          "var": "B",
+          "idx": 8
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 10
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 10
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 5
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 5
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "A",
+          "idx": 1
+        },
+        {
+          "fam": "p",
+          "pos": "middle",
+          "var": "B",
+          "idx": 1
+        }
+      ]
+    }
+  },
+  "packs": [
+    "Blues",
+    "Brazilian",
+    "Salsa"
+  ]
+}
