@@ -39,3 +39,22 @@ teardown() {
   run $(echo "$unroll" | xmllint --xpath "count(//measure[@number='1'])" -)
   assert_output --partial '2'
 }
+
+@test "unroll can identify repeat passes even when source numbers repeat" {
+  local score="$BATS_TEST_TMPDIR/ids.musicxml"
+  cat > "$score" <<'XML'
+<score-partwise version="4.0">
+  <part-list><score-part id="P1"><part-name>Test</part-name></score-part></part-list>
+  <part id="P1">
+    <measure number="3" id="first"><barline location="left"><repeat direction="forward"/></barline></measure>
+    <measure number="3"><barline location="right"><repeat direction="backward"/></barline></measure>
+  </part>
+</score-partwise>
+XML
+  unroll=$(xslt3 -xsl:src/xsl/unroll.xsl -s:"$score" generateMeasureIds=1 renumberMeasures=1)
+  echo "$unroll" | xmllint --schema src/xsd/musicxml.xsd --nonet --noout -
+  [ "$(echo "$unroll" | xmllint --xpath 'string(//measure[1]/@id)' -)" = 'm-P1-s1-n3-rend3' ]
+  [ "$(echo "$unroll" | xmllint --xpath 'string(//measure[2]/@id)' -)" = 'm-P1-s2-n3-rend4' ]
+  [ "$(echo "$unroll" | xmllint --xpath 'string(//measure[3]/@id)' -)" = 'm-P1-s1-n3-rend5' ]
+  [ "$(echo "$unroll" | xmllint --xpath 'string(//measure[4]/@id)' -)" = 'm-P1-s2-n3-rend6' ]
+}

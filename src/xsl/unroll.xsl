@@ -23,6 +23,7 @@
     User-defined arguments.
   -->
   <xsl:param name="renumberMeasures" as="xs:boolean" select="false()"/>
+  <xsl:param name="generateMeasureIds" as="xs:boolean" select="false()"/>
 
   <!--
     Start here.
@@ -103,12 +104,15 @@
     -->
     <xsl:copy>
       <xsl:if test="$renumberMeasures">
-        <xsl:attribute name="number"><xsl:value-of select="$measureNumber"/></xsl:attribute>
-        <xsl:apply-templates select="@*[local-name() != 'number']"/>
+        <xsl:attribute name="number" select="$measureNumber"/>
       </xsl:if>
-      <xsl:if test="not($renumberMeasures)">
-        <xsl:apply-templates select="@*"/>
+      <xsl:if test="$generateMeasureIds">
+        <!-- Source position disambiguates repeated labels. The output serial distinguishes repeat passes. -->
+        <xsl:attribute name="id" select="concat('m-', ../@id, '-s', count(preceding-sibling::measure) + 1,
+          '-n', replace(@number, '[^A-Za-z0-9._-]', '_'), '-rend', $measureNumber)"/>
       </xsl:if>
+      <xsl:apply-templates select="@* except (if ($renumberMeasures) then @number else (),
+        if ($generateMeasureIds) then @id else ())"/>
 
       <!--
         Generate new attributes if they're different than previous attributes and are not explicitly declared in this measure.
