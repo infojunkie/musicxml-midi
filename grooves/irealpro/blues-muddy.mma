@@ -1,0 +1,102 @@
+// iReal Pro style: Blues / Muddy
+// Internal class: BluesMuddy
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p/plain; 8 usable variants.
+// 12-bar plan (demo-derived): p:first:-:0 p:first:-:0 p:first:-:0 p:last:-:0 plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:2
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 12
+Tempo 120
+
+Drum Define N35ED0 1 240t 127 ; 1.6667 880t 51 ; 2 1280t 127 ; 2.6667 960t 51 ; 3 800t 127 ; 3.6667 480t 51 ; 4 320t 127 ; 4.6667 1t 51
+Drum Define N57ED0 1 1760t 80
+Drum Define N40ED0 2 160t 102 ; 4 320t 102
+Drum Define N46ED0 2 480t 60 ; 3 480t 49 ; 4 320t 60
+Drum Define N35ED1 1 240t 127 ; 1.6667 880t 51 ; 2 1280t 127 ; 2.6667 960t 51 ; 3 800t 127 ; 3.6667 480t 51 ; 4 320t 127 ; 4.6667 1t 51
+Drum Define N46ED1 1 480t 50 ; 2 480t 60 ; 3 480t 49 ; 4 320t 60
+Drum Define N40ED1 2 160t 102 ; 3.6667 480t 80 ; 4 320t 85 ; 4.3333 160t 90 ; 4.6667 1t 95
+Drum Define N35ED2 1 160t 96 ; 1.3333 1600t 99 ; 1.6667 1440t 103 ; 2 1280t 105 ; 2.3333 1120t 107 ; 2.6667 960t 110 ; 3 800t 113 ; 3.3333 640t 115 ; 3.6667 480t 121 ; 4 320t 123 ; 4.3333 160t 125 ; 4.6667 1t 126
+Drum Define N40ED2 1 640t 78 ; 1.3333 1600t 83 ; 1.6667 1440t 83 ; 2 1280t 85 ; 2.3333 1120t 89 ; 2.6667 960t 89 ; 3 800t 93 ; 3.3333 640t 95 ; 3.6667 480t 95 ; 4 320t 98 ; 4.3333 160t 100 ; 4.6667 1t 106
+Drum Define N46ED2 1 960t 71 ; 2 1280t 70 ; 3 800t 60 ; 3.3333 640t 65 ; 3.6667 480t 69 ; 4 320t 75 ; 4.3333 160t 80 ; 4.6667 1t 85
+Drum Define N35ED3 1 240t 127 ; 1.6667 880t 51 ; 2 1280t 127 ; 2.6667 960t 51 ; 3 800t 127 ; 3.6667 480t 70 ; 4 320t 84 ; 4.3333 160t 87 ; 4.6667 1t 90
+Drum Define N46ED3 1 480t 50 ; 2 480t 60 ; 3 240t 49 ; 3.6667 480t 55 ; 4 320t 59 ; 4.3333 160t 62 ; 4.6667 1t 65
+Drum Define N40ED3 2 240t 102 ; 3.6667 480t 80 ; 4 320t 94 ; 4.3333 160t 97 ; 4.6667 1t 100
+Drum Define N35ED4 1 240t 127 ; 1.6667 880t 51 ; 2 1200t 127 ; 2.6667 880t 51 ; 3 720t 127 ; 3.6667 400t 51 ; 4 240t 127
+Drum Define N46ED4 1 480t 50 ; 2 480t 60 ; 3 480t 49 ; 4 240t 60
+Drum Define N40ED4 2 160t 102 ; 4 240t 102
+Drum Define N35ED5 1 320t 127 ; 3.6667 480t 101 ; 4 320t 127
+Drum Define N40ED5 1 1760t 49 ; 3.6667 480t 55 ; 4 320t 62 ; 4.6667 1t 20
+Drum Define N42ED5 1 1760t 67 ; 2 1280t 20 ; 3 800t 20 ; 3.6667 480t 62 ; 4 320t 62
+Drum Define N42ED6 1 160t 67 ; 2 1360t 30
+Drum Define N35ED6 1 320t 127 ; 2.6667 400t 51 ; 3 880t 100 ; 3.6667 560t 51 ; 4 400t 127 ; 4.6667 80t 51
+Drum Define N40ED6 1 1840t 49 ; 4 400t 92 ; 4.6667 80t 36
+Drum Define N46ED6 2.6667 480t 40 ; 3 880t 39 ; 3.6667 560t 39 ; 4 400t 39 ; 4.6667 80t 39
+Drum Define N35ED7 1 320t 127 ; 3.6667 480t 101 ; 4 320t 127
+Drum Define N40ED7 1 1760t 49 ; 3.6667 480t 55 ; 4 320t 62 ; 4.6667 1t 20
+Drum Define N42ED7 1 1760t 67 ; 2 1280t 20 ; 3 800t 20 ; 3.6667 480t 62 ; 4 320t 62
+
+Begin Drum-N35
+    Tone 35
+    Articulate 100
+    Sequence N35ED5 N35ED5 N35ED5 N35ED6 N35ED0 N35ED4 N35ED4 N35ED4 N35ED4 N35ED4 N35ED4 N35ED3
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence N40ED5 N40ED5 N40ED5 N40ED6 N40ED0 N40ED4 N40ED4 N40ED4 N40ED4 N40ED4 N40ED4 N40ED3
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED5 N42ED5 N42ED5 N42ED6 z z z z z z z z
+End
+
+Begin Drum-N46
+    Tone 46
+    Articulate 100
+    Sequence z z z N46ED6 N46ED0 N46ED4 N46ED4 N46ED4 N46ED4 N46ED4 N46ED4 N46ED3
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence z z z z N57ED0 z z z z z z z
+End
+
+Chord Define C1 1 465t 65 ; 2 465t 65 ; 3 465t 65 ; 4 480t 65
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1 1440t 90 ; 1.6667 160t 61 ; 2 160t 61 ; 2.6667 640t 90 ; 3.6667 160t 90
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 320t 1 127 ; 1.6667 160t 1 127 ; 2 320t 1+ 127 ; 2.6667 640t 1 127 ; 3 480t 1+ 127 ; 4 1t 1+ 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Blues-Muddy  iReal Pro Blues: Muddy

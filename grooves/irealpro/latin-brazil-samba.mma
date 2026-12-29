@@ -1,0 +1,107 @@
+// iReal Pro style: Latin / Brazil: Samba
+// Internal class: LatinBrazilSamba
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4A' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p/plain; 8 usable variants.
+// 8-bar plan (generic): p:first:-:0 p:middle:A:0 p:middle:B:0 p:last:-:0 plain:first:-:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N36ED0 1 240t 106 ; 2.5 240t 116 ; 3 240t 127 ; 4.5 1t 87
+Drum Define N49ED0 1 1680t 60
+Drum Define N38ED0 1.5 240t 105 ; 3 240t 85 ; 4 240t 85
+Drum Define N51ED0 1.5 240t 55 ; 2 240t 55 ; 2.5 240t 65 ; 3 240t 65 ; 3.5 240t 55 ; 4 240t 55 ; 4.5 1t 65
+Drum Define N44ED0 2 240t 65 ; 4 240t 65
+Drum Define N36ED1 1 240t 106 ; 2.5 240t 116 ; 3 240t 127 ; 4.5 1t 87
+Drum Define N38ED1 1 240t 85 ; 2 240t 105 ; 3.5 240t 85 ; 4.5 1t 85
+Drum Define N51ED1 1 240t 65 ; 1.5 240t 55 ; 2 240t 55 ; 2.5 240t 65 ; 3 240t 65 ; 3.5 240t 55 ; 4 240t 55 ; 4.5 1t 65
+Drum Define N44ED1 2 240t 65 ; 4 240t 65
+Drum Define N36ED2 1 240t 106 ; 2.5 240t 116 ; 3 240t 127 ; 4.5 1t 87
+Drum Define N38ED2 1 240t 85 ; 2 240t 105 ; 3.5 240t 85 ; 4.5 1t 85
+Drum Define N51ED2 1 240t 65 ; 1.5 240t 55 ; 2 240t 55 ; 2.5 240t 65 ; 3 240t 65 ; 3.5 240t 55 ; 4 240t 55 ; 4.5 1t 65
+Drum Define N44ED2 2 240t 65 ; 4 240t 65
+Drum Define N36ED3 1 240t 106 ; 2.5 240t 116 ; 3 240t 127 ; 4.5 1t 87
+Drum Define N51ED3 1 240t 65 ; 1.5 240t 55 ; 2 240t 55 ; 2.5 240t 65 ; 3 240t 65 ; 3.5 240t 55 ; 4 240t 55
+Drum Define N38ED3 1.5 240t 105 ; 3 240t 85 ; 4 240t 85
+Drum Define N44ED3 2 240t 65 ; 4 240t 65
+Drum Define N36ED4 1 240t 106 ; 2.5 240t 116 ; 3 240t 127 ; 4.5 1t 87
+Drum Define N38ED4 1 240t 85 ; 2 240t 95 ; 3.5 240t 85 ; 4.5 1t 95
+Drum Define N42ED4 1 240t 45 ; 1.5 240t 35 ; 2 240t 35 ; 2.5 240t 45 ; 3 240t 45 ; 3.5 240t 35 ; 4 240t 35 ; 4.5 1t 45
+Drum Define N49ED4 1 1680t 60
+Drum Define N44ED4 2 240t 65 ; 4 240t 65
+Drum Define N36ED5 1 240t 106 ; 2.5 240t 116 ; 3 240t 127 ; 4.5 1t 87
+Drum Define N42ED5 1 240t 45 ; 1.5 240t 35 ; 2 240t 35 ; 2.5 240t 45 ; 3 240t 45 ; 3.5 240t 35 ; 4 240t 35
+Drum Define N44ED5 2 240t 65 ; 4 240t 65
+Drum Define N38ED5 2.5 240t 85 ; 3.5 240t 95
+Drum Define N36ED6 1 240t 106 ; 2.5 240t 116 ; 3 240t 127 ; 4.5 1t 87
+Drum Define N38ED6 1 240t 85 ; 2 240t 95 ; 3.5 240t 85 ; 4.5 1t 95
+Drum Define N42ED6 1 240t 45 ; 1.5 240t 35 ; 2 240t 35 ; 2.5 240t 45 ; 3 240t 45 ; 3.5 240t 35 ; 4 240t 35 ; 4.5 1t 45
+Drum Define N44ED6 2 240t 65 ; 4 240t 65
+Drum Define N36ED7 1 240t 106 ; 2.5 240t 116 ; 3 240t 127 ; 4.5 1t 87
+Drum Define N42ED7 1 240t 45 ; 1.5 240t 35 ; 2 240t 35 ; 2.5 240t 45 ; 3 240t 45 ; 3.5 240t 35 ; 4 240t 35
+Drum Define N44ED7 2 240t 65 ; 4 240t 65
+Drum Define N38ED7 2.5 240t 85 ; 3.5 240t 95
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED4 N36ED6 N36ED7 N36ED5 N36ED0 N36ED2 N36ED3 N36ED1
+End
+
+Begin Drum-N38
+    Tone 38
+    Articulate 100
+    Sequence N38ED4 N38ED6 N38ED7 N38ED5 N38ED0 N38ED2 N38ED3 N38ED1
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED4 N42ED6 N42ED7 N42ED5 z z z z
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence N44ED4 N44ED6 N44ED7 N44ED5 N44ED0 N44ED2 N44ED3 N44ED1
+End
+
+Begin Drum-N49
+    Tone 49
+    Articulate 100
+    Sequence N49ED4 z z z N49ED0 z z z
+End
+
+Begin Drum-N51
+    Tone 51
+    Articulate 100
+    Sequence z z z z N51ED0 N51ED2 N51ED3 N51ED1
+End
+
+Chord Define C1 1.9896 645t 100 ; 3.4896 245t 100 ; 4.4896 245t 100
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 720t 1 114 ; 2.5 240t 1 114 ; 3 1t 1+ 114
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Latin-BrazilSamba  iReal Pro Latin: Brazil: Samba

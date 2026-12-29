@@ -1,0 +1,32 @@
+// Crossroads (a.k.a. Cross Road Blues)
+// Traditional 12-bar blues, as used by iReal Pro's bundled Blues demos.
+//
+// The bundled Blues demo records this form (12 bars + a final A7 ending):
+//   A7 | D7 | A7 | A7 | D7 | D7 | A7 | A7 | E7 | D7 | A7 | A7 || A7
+//
+// Note: the Crossroads chart in ireal-musicxml's blues50.txt URL has A7
+// in bar 10 instead of D7.  The bundled demo, which is the reference for
+// the style comparison, uses the classic Crossroads form with D7 there.
+
+Include blues-chicago-shuffle.mma
+
+Groove Blues-ChicagoShuffle
+KeySig A
+Tempo 90
+Time 4/4
+
+1   A7
+2   D7
+3   A7
+4   A7
+5   D7
+6   D7
+7   A7
+8   A7
+9   E7
+10  D7
+11  A7
+12  A7
+
+Groove Blues-ChicagoShuffleEnd
+13  A7

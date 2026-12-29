@@ -1,0 +1,111 @@
+// iReal Pro style: Blues / Texas Rock
+// Internal class: BluesTexasRock
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p/plain; 10 usable variants.
+// 24-bar plan (demo-derived): p:first:-:0 p:middle:-:1 p:middle:-:1 p:middle:-:0 p:middle:-:0 p:middle:-:1 p:middle:-:0 p:middle:-:0 p:middle:-:1 p:middle:-:1 p:middle:-:1 p:last:-:0 p:first:-:0 p:middle:-:0 p:middle:-:1 p:middle:-:0 p:middle:-:0 p:middle:-:1 p:middle:-:1 p:middle:-:1 p:middle:-:0 p:middle:-:1 p:middle:-:0 p:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 24
+Tempo 120
+
+Drum Define N36ED0 1 480t 127 ; 3 480t 127
+Drum Define N57ED0 1 1440t 80
+Drum Define N38ED0 2 240t 125 ; 4 1t 125
+Drum Define N46ED0 2 480t 66 ; 3 480t 56
+Drum Define N36ED1 1 480t 127 ; 3 480t 127 ; 4.5 120t 80
+Drum Define N46ED1 1 480t 56 ; 2 480t 66 ; 3 480t 56
+Drum Define N38ED1 2 240t 125 ; 3.5 600t 86 ; 4 360t 125 ; 4.5 120t 86
+Drum Define N38ED2 1 240t 105 ; 2 1200t 95 ; 2.75 840t 100 ; 3 720t 105 ; 4 240t 105
+Drum Define N36ED2 1 480t 127 ; 3.5 240t 127
+Drum Define N46ED2 1 480t 56 ; 2 480t 66
+Drum Define N47ED2 3 720t 124 ; 4 240t 124
+Drum Define N36ED3 1 480t 127 ; 3 480t 127
+Drum Define N46ED3 1 480t 56 ; 2 480t 66 ; 3 480t 56
+Drum Define N38ED3 2 240t 125 ; 4 1t 125
+Drum Define N36ED4 1 480t 127 ; 3 480t 127
+Drum Define N46ED4 1 480t 56 ; 2 480t 66 ; 3 480t 56 ; 4 240t 66
+Drum Define N38ED4 2 240t 125 ; 4 240t 125
+Drum Define N36ED5 1 480t 127 ; 3 480t 127
+Drum Define N57ED5 1 1680t 80
+Drum Define N49ED5 1.5 480t 36 ; 2 720t 75 ; 2.5 960t 36 ; 3 720t 75 ; 3.5 480t 36 ; 4 240t 75
+Drum Define N38ED5 2 240t 125 ; 4 240t 125
+Drum Define N49ED6 1 240t 75 ; 1.5 480t 36 ; 2 720t 75 ; 2.5 1080t 36 ; 3 840t 75 ; 3.5 600t 36
+Drum Define N36ED6 1 480t 127 ; 3 480t 127 ; 4.5 120t 80
+Drum Define N38ED6 2 240t 125 ; 4 360t 125 ; 4.5 120t 125
+Drum Define N46ED6 4 360t 105
+Drum Define N49ED7 1 240t 75 ; 1.5 480t 36 ; 2 720t 75 ; 2.5 960t 36 ; 3 720t 75 ; 3.5 480t 45
+Drum Define N36ED7 1 480t 127 ; 3 480t 127 ; 4 240t 127
+Drum Define N38ED7 2 240t 105 ; 3 720t 104 ; 3.5 480t 45 ; 3.75 360t 84 ; 4 240t 110
+Drum Define N46ED7 4 240t 105
+Drum Define N49ED8 1 240t 75 ; 1.5 480t 36 ; 2 720t 75 ; 2.5 960t 36 ; 3 720t 75 ; 3.5 480t 36 ; 4 240t 75
+Drum Define N36ED8 1 480t 127 ; 3 480t 127
+Drum Define N38ED8 2 240t 125 ; 4 240t 125
+Drum Define N49ED9 1 240t 75 ; 1.5 480t 36 ; 2 720t 75 ; 2.5 960t 36 ; 3 720t 75 ; 3.5 480t 36 ; 4 240t 75
+Drum Define N36ED9 1 480t 127 ; 3 480t 127 ; 4.5 1t 80
+Drum Define N38ED9 2 240t 125 ; 4 240t 125
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED5 N36ED9 N36ED9 N36ED8 N36ED8 N36ED9 N36ED8 N36ED8 N36ED9 N36ED9 N36ED9 N36ED6 N36ED5 N36ED8 N36ED9 N36ED8 N36ED8 N36ED9 N36ED9 N36ED9 N36ED8 N36ED9 N36ED8 N36ED6
+End
+
+Begin Drum-N38
+    Tone 38
+    Articulate 100
+    Sequence N38ED5 N38ED9 N38ED9 N38ED8 N38ED8 N38ED9 N38ED8 N38ED8 N38ED9 N38ED9 N38ED9 N38ED6 N38ED5 N38ED8 N38ED9 N38ED8 N38ED8 N38ED9 N38ED9 N38ED9 N38ED8 N38ED9 N38ED8 N38ED6
+End
+
+Begin Drum-N46
+    Tone 46
+    Articulate 100
+    Sequence z z z z z z z z z z z N46ED6 z z z z z z z z z z z N46ED6
+End
+
+Begin Drum-N49
+    Tone 49
+    Articulate 100
+    Sequence N49ED5 N49ED9 N49ED9 N49ED8 N49ED8 N49ED9 N49ED8 N49ED8 N49ED9 N49ED9 N49ED9 N49ED6 N49ED5 N49ED8 N49ED9 N49ED8 N49ED8 N49ED9 N49ED9 N49ED9 N49ED8 N49ED9 N49ED8 N49ED6
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED5 z z z z z z z z z z z N57ED5 z z z z z z z z z z z
+End
+
+Chord Define C1 1 1920t 85
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1.9812 349t 94 ; 2.7313 969t 58 ; 3.4813 609t 75 ; 4.4813 129t 75
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 680t 1 127 ; 2.5 240t 1 127 ; 3 1t 1+ 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Blues-TexasRock  iReal Pro Blues: Texas Rock

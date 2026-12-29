@@ -1,0 +1,156 @@
+// iReal Pro style: Salsa / Cuba: Mambo
+// Internal class: SalsaCubaMambo
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4A' variant 0.
+// Bass: '4rootA' variant 0.
+// Drums: families plain; 3 usable variants.
+// 24-bar plan (demo-derived): plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:last:-:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:last:-:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 24
+Tempo 120
+
+Drum Define N19ED0 1 207t 95 ; 2.9937 215t 90
+Drum Define N74ED0 1 262t 82 ; 3 256t 79
+Drum Define N17ED0 1.0146 289t 82 ; 2.0125 268t 82 ; 3 278t 85 ; 3.9979 241t 96
+Drum Define N111ED0 1.0229 154t 98 ; 1.9958 107t 105 ; 2.5083 151t 93
+Drum Define N20ED0 1.4958 416t 105 ; 3.4896 313t 104
+Drum Define N24ED0 2.0042 141t 99
+Drum Define N117ED0 2.0042 478t 102
+Drum Define N73ED0 2.0125 125t 75 ; 2.5104 82t 77 ; 3.9979 124t 68 ; 4.5 1t 75
+Drum Define N26ED0 2.4979 288t 114
+Drum Define N114ED0 3.0979 75t 127 ; 3.4896 85t 99
+Drum Define N113ED0 3.2479 106t 102 ; 3.675 110t 104
+Drum Define N28ED0 3.9917 244t 127
+Drum Define N115ED0 3.9958 215t 127
+Drum Define N111ED1 1 169t 99 ; 1.9854 183t 108 ; 3.0125 84t 105 ; 3.5021 198t 98 ; 4.5125 73t 108
+Drum Define N74ED1 1 240t 80 ; 3 249t 79
+Drum Define N17ED1 1.0042 282t 81 ; 2.0063 283t 76 ; 3.0146 290t 85 ; 4.0187 291t 81
+Drum Define N19ED1 1.0167 221t 102 ; 3.0083 220t 95
+Drum Define N73ED1 1.9854 104t 70 ; 2.4854 85t 79 ; 4.0187 98t 71 ; 4.4979 80t 74
+Drum Define N117ED1 1.9896 824t 104
+Drum Define N24ED1 2.0104 151t 101
+Drum Define N26ED1 2.5125 281t 114
+Drum Define N20ED1 3.5042 298t 108
+Drum Define N28ED1 3.9937 118t 111 ; 4.5 79t 101
+Drum Define N118ED1 4.0146 312t 107
+Drum Define N19ED2 1 207t 95 ; 2.9937 215t 90
+Drum Define N74ED2 1 262t 82 ; 3 256t 79
+Drum Define N17ED2 1.0146 289t 82 ; 2.0125 268t 82 ; 3 278t 85 ; 4 282t 96
+Drum Define N111ED2 1.0229 154t 98 ; 1.9958 107t 105 ; 2.5083 151t 93 ; 3.4833 198t 108 ; 4.4771 93t 104
+Drum Define N20ED2 1.4958 416t 105 ; 3.4896 312t 104
+Drum Define N24ED2 2.0042 141t 99
+Drum Define N117ED2 2.0042 829t 102
+Drum Define N73ED2 2.0125 125t 75 ; 2.5104 82t 77 ; 4 123t 68 ; 4.5 82t 75
+Drum Define N26ED2 2.4979 288t 114
+Drum Define N28ED2 3.9917 326t 127
+Drum Define N118ED2 4 322t 116
+
+Begin Drum-N17
+    Tone 17
+    Articulate 100
+    Sequence N17ED1 N17ED2 N17ED1 N17ED2 N17ED1 N17ED2 N17ED1 N17ED0 N17ED1 N17ED2 N17ED1 N17ED2 N17ED1 N17ED2 N17ED1 N17ED0 N17ED1 N17ED2 N17ED1 N17ED2 N17ED1 N17ED2 N17ED1 N17ED2
+End
+
+Begin Drum-N19
+    Tone 19
+    Articulate 100
+    Sequence N19ED1 N19ED2 N19ED1 N19ED2 N19ED1 N19ED2 N19ED1 N19ED0 N19ED1 N19ED2 N19ED1 N19ED2 N19ED1 N19ED2 N19ED1 N19ED0 N19ED1 N19ED2 N19ED1 N19ED2 N19ED1 N19ED2 N19ED1 N19ED2
+End
+
+Begin Drum-N20
+    Tone 20
+    Articulate 100
+    Sequence N20ED1 N20ED2 N20ED1 N20ED2 N20ED1 N20ED2 N20ED1 N20ED0 N20ED1 N20ED2 N20ED1 N20ED2 N20ED1 N20ED2 N20ED1 N20ED0 N20ED1 N20ED2 N20ED1 N20ED2 N20ED1 N20ED2 N20ED1 N20ED2
+End
+
+Begin Drum-N24
+    Tone 24
+    Articulate 100
+    Sequence N24ED1 N24ED2 N24ED1 N24ED2 N24ED1 N24ED2 N24ED1 N24ED0 N24ED1 N24ED2 N24ED1 N24ED2 N24ED1 N24ED2 N24ED1 N24ED0 N24ED1 N24ED2 N24ED1 N24ED2 N24ED1 N24ED2 N24ED1 N24ED2
+End
+
+Begin Drum-N26
+    Tone 26
+    Articulate 100
+    Sequence N26ED1 N26ED2 N26ED1 N26ED2 N26ED1 N26ED2 N26ED1 N26ED0 N26ED1 N26ED2 N26ED1 N26ED2 N26ED1 N26ED2 N26ED1 N26ED0 N26ED1 N26ED2 N26ED1 N26ED2 N26ED1 N26ED2 N26ED1 N26ED2
+End
+
+Begin Drum-N28
+    Tone 28
+    Articulate 100
+    Sequence N28ED1 N28ED2 N28ED1 N28ED2 N28ED1 N28ED2 N28ED1 N28ED0 N28ED1 N28ED2 N28ED1 N28ED2 N28ED1 N28ED2 N28ED1 N28ED0 N28ED1 N28ED2 N28ED1 N28ED2 N28ED1 N28ED2 N28ED1 N28ED2
+End
+
+Begin Drum-N73
+    Tone 73
+    Articulate 100
+    Sequence N73ED1 N73ED2 N73ED1 N73ED2 N73ED1 N73ED2 N73ED1 N73ED0 N73ED1 N73ED2 N73ED1 N73ED2 N73ED1 N73ED2 N73ED1 N73ED0 N73ED1 N73ED2 N73ED1 N73ED2 N73ED1 N73ED2 N73ED1 N73ED2
+End
+
+Begin Drum-N74
+    Tone 74
+    Articulate 100
+    Sequence N74ED1 N74ED2 N74ED1 N74ED2 N74ED1 N74ED2 N74ED1 N74ED0 N74ED1 N74ED2 N74ED1 N74ED2 N74ED1 N74ED2 N74ED1 N74ED0 N74ED1 N74ED2 N74ED1 N74ED2 N74ED1 N74ED2 N74ED1 N74ED2
+End
+
+Begin Drum-N111
+    Tone 111
+    Articulate 100
+    Sequence N111ED1 N111ED2 N111ED1 N111ED2 N111ED1 N111ED2 N111ED1 N111ED0 N111ED1 N111ED2 N111ED1 N111ED2 N111ED1 N111ED2 N111ED1 N111ED0 N111ED1 N111ED2 N111ED1 N111ED2 N111ED1 N111ED2 N111ED1 N111ED2
+End
+
+Begin Drum-N113
+    Tone 113
+    Articulate 100
+    Sequence z z z z z z z N113ED0 z z z z z z z N113ED0 z z z z z z z z
+End
+
+Begin Drum-N114
+    Tone 114
+    Articulate 100
+    Sequence z z z z z z z N114ED0 z z z z z z z N114ED0 z z z z z z z z
+End
+
+Begin Drum-N115
+    Tone 115
+    Articulate 100
+    Sequence z z z z z z z N115ED0 z z z z z z z N115ED0 z z z z z z z z
+End
+
+Begin Drum-N117
+    Tone 117
+    Articulate 100
+    Sequence N117ED1 N117ED2 N117ED1 N117ED2 N117ED1 N117ED2 N117ED1 N117ED0 N117ED1 N117ED2 N117ED1 N117ED2 N117ED1 N117ED2 N117ED1 N117ED0 N117ED1 N117ED2 N117ED1 N117ED2 N117ED1 N117ED2 N117ED1 N117ED2
+End
+
+Begin Drum-N118
+    Tone 118
+    Articulate 100
+    Sequence N118ED1 N118ED2 N118ED1 N118ED2 N118ED1 N118ED2 N118ED1 z N118ED1 N118ED2 N118ED1 N118ED2 N118ED1 N118ED2 N118ED1 z N118ED1 N118ED2 N118ED1 N118ED2 N118ED1 N118ED2 N118ED1 N118ED2
+End
+
+Chord Define C1 1 160t 96 ; 1.5 380t 110 ; 2.5 180t 110 ; 3 380t 110 ; 4 240t 110
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 480t 1 110 ; 2 480t 1+ 110 ; 4 1t 1+ 110
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Salsa-CubaMambo  iReal Pro Salsa: Cuba: Mambo

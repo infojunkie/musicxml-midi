@@ -1,0 +1,113 @@
+// iReal Pro style: Pop / Rock 12/8
+// Internal class: PopRock128
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p/plain; 9 usable variants.
+// 8-bar plan (generic): p:first:-:0 p:middle:A:0 p:middle:B:0 p:last:-:0 plain:first:-:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:1
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N35ED0 1 160t 120 ; 2.6667 160t 120 ; 3 160t 120
+Drum Define N57ED0 1 1760t 60
+Drum Define N51ED0 1.3333 160t 40 ; 1.6667 160t 40 ; 2 160t 40 ; 2.3333 160t 40 ; 2.6667 160t 40 ; 3 160t 40 ; 3.3333 160t 40 ; 3.6667 160t 40 ; 4 160t 40 ; 4.3333 160t 40
+Drum Define N40ED0 2 160t 120 ; 4 160t 120
+Drum Define N35ED1 1 160t 120 ; 2.6667 160t 120 ; 3 160t 120
+Drum Define N51ED1 1 160t 40 ; 1.3333 160t 40 ; 1.6667 160t 40 ; 2 160t 40 ; 2.3333 160t 40 ; 2.6667 160t 40 ; 3 160t 40 ; 3.3333 160t 40 ; 3.6667 160t 40 ; 4 160t 40 ; 4.3333 160t 40
+Drum Define N40ED1 2 160t 120 ; 4 160t 100 ; 4.3333 160t 110 ; 4.6667 1t 120
+Drum Define N35ED2 1 160t 120 ; 2.6667 160t 120 ; 3 160t 120 ; 3.6667 160t 120 ; 4.3333 160t 120
+Drum Define N51ED2 1 160t 40 ; 1.3333 160t 40 ; 1.6667 160t 40 ; 2 160t 40 ; 2.3333 160t 40 ; 2.6667 160t 40 ; 3 160t 40 ; 3.3333 160t 40 ; 3.6667 160t 40 ; 4 160t 40 ; 4.3333 160t 40
+Drum Define N40ED2 2 160t 120 ; 4 160t 120 ; 4.6667 1t 120
+Drum Define N35ED3 1 160t 120 ; 2.6667 160t 120 ; 3 160t 120
+Drum Define N51ED3 1 160t 40 ; 1.3333 160t 40 ; 1.6667 160t 40 ; 2 160t 40 ; 2.3333 160t 40 ; 2.6667 160t 40 ; 3 160t 40 ; 3.3333 160t 40 ; 3.6667 160t 40 ; 4 160t 40 ; 4.3333 1t 40
+Drum Define N40ED3 2 160t 120 ; 4 160t 120
+Drum Define N35ED4 1 160t 120 ; 2.6667 160t 120 ; 3 160t 120
+Drum Define N51ED4 1 160t 40 ; 1.3333 160t 40 ; 1.6667 160t 40 ; 2 160t 40 ; 2.3333 160t 40 ; 2.6667 160t 40 ; 3 160t 40 ; 3.3333 160t 40 ; 3.6667 160t 40 ; 4 160t 40 ; 4.3333 160t 40
+Drum Define N40ED4 2 160t 120 ; 4 160t 120
+Drum Define N46ED4 4.6667 1t 50
+Drum Define N35ED5 1 160t 120 ; 2.6667 160t 120 ; 3 160t 120
+Drum Define N57ED5 1 1760t 60
+Drum Define N49ED5 1.3333 160t 40 ; 1.6667 160t 40 ; 2 160t 40 ; 2.3333 160t 40 ; 2.6667 160t 40 ; 3 160t 40 ; 3.3333 160t 40 ; 3.6667 160t 40 ; 4 160t 40 ; 4.3333 160t 40
+Drum Define N40ED5 2 160t 120 ; 4 160t 120
+Drum Define N35ED6 1 160t 120 ; 2.6667 160t 120 ; 3 160t 120
+Drum Define N49ED6 1 160t 40 ; 1.3333 160t 40 ; 1.6667 160t 40 ; 2 160t 40 ; 2.3333 160t 40 ; 2.6667 160t 40 ; 3 160t 40 ; 3.3333 160t 40 ; 3.6667 160t 40 ; 4 160t 40 ; 4.3333 160t 40
+Drum Define N40ED6 2 160t 120 ; 4 160t 100 ; 4.3333 160t 110 ; 4.6667 1t 120
+Drum Define N35ED7 1 160t 120 ; 2.6667 160t 120 ; 3 160t 120
+Drum Define N49ED7 1 160t 40 ; 1.3333 160t 40 ; 1.6667 160t 40 ; 2 160t 40 ; 2.3333 160t 40 ; 2.6667 160t 40 ; 3 160t 40 ; 3.3333 160t 40 ; 3.6667 160t 40 ; 4 160t 40 ; 4.3333 1t 40
+Drum Define N40ED7 2 160t 120 ; 4 160t 120
+Drum Define N35ED8 1 160t 120 ; 2.6667 160t 120 ; 3 160t 120
+Drum Define N49ED8 1 160t 40 ; 1.3333 160t 40 ; 1.6667 160t 40 ; 2 160t 40 ; 2.3333 160t 40 ; 2.6667 160t 40 ; 3 160t 40 ; 3.3333 160t 40 ; 3.6667 160t 40 ; 4 160t 40 ; 4.3333 160t 40
+Drum Define N40ED8 2 160t 120 ; 4 160t 120
+Drum Define N46ED8 4.6667 1t 50
+
+Begin Drum-N35
+    Tone 35
+    Articulate 100
+    Sequence N35ED5 N35ED7 N35ED8 N35ED6 N35ED0 N35ED3 N35ED4 N35ED2
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence N40ED5 N40ED7 N40ED8 N40ED6 N40ED0 N40ED3 N40ED4 N40ED2
+End
+
+Begin Drum-N46
+    Tone 46
+    Articulate 100
+    Sequence z z N46ED8 z z z N46ED4 z
+End
+
+Begin Drum-N49
+    Tone 49
+    Articulate 100
+    Sequence N49ED5 N49ED7 N49ED8 N49ED6 z z z z
+End
+
+Begin Drum-N51
+    Tone 51
+    Articulate 100
+    Sequence z z z z N51ED0 N51ED3 N51ED4 N51ED2
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED5 z z z N57ED0 z z z
+End
+
+Chord Define C1 1 960t 110 ; 1.3333 160t 49 ; 1.6667 160t 49 ; 2 160t 80 ; 2.3333 160t 49 ; 2.6667 160t 49 ; 3 960t 110 ; 3.3333 160t 49 ; 3.6667 160t 49 ; 4 160t 80 ; 4.3333 160t 49 ; 4.6667 160t 49
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1 1600t 66 ; 1.3333 1120t 66 ; 1.6667 640t 66 ; 1.9937 1123t 66 ; 3 640t 66 ; 3.6667 320t 66 ; 4.3333 1t 66
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 1440t 1 100 ; 2.6667 640t 1 100 ; 3 480t 1+ 100 ; 4 1t 1+ 100
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Pop-Rock128  iReal Pro Pop: Rock 12/8

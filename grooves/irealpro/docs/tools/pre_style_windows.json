@@ -1,0 +1,11 @@
+{
+  "provisional": true,
+  "source": "Blues demo key inference (docs/demo-harmony-inference-blues.md)",
+  "note": "Style-level bar windows for the p (pre-style) family. This is a temporary calibration; the app-side rule is not yet recovered.",
+  "styles": {
+    "BluesChicagoShuffle": {"harmony": 4, "harmony2": 0},
+    "BluesLucille": {"harmony": 4, "harmony2": 0},
+    "BluesMuddy": {"harmony": 4, "harmony2": 4},
+    "BluesShout": {"harmony": 24, "harmony2": 0}
+  }
+}

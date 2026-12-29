@@ -1,0 +1,83 @@
+// iReal Pro style: Blues / Funky
+// Internal class: BluesFunky
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4A' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families plain; 4 usable variants.
+// 12-bar plan (demo-derived): plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:1
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 12
+Tempo 120
+
+Drum Define N42ED0 1 120t 55 ; 1.25 1560t 30 ; 1.5 1440t 55 ; 1.75 1320t 30 ; 2.25 1080t 30 ; 2.5 960t 55 ; 2.75 840t 30 ; 3 720t 55 ; 3.25 600t 30 ; 3.5 480t 55 ; 3.75 360t 30 ; 4.25 120t 41
+Drum Define N36ED0 1 189t 127 ; 1.5 1200t 127 ; 3 720t 127
+Drum Define N57ED0 1 1680t 65
+Drum Define N40ED0 2 1200t 112 ; 4 240t 112
+Drum Define N42ED1 1 120t 55 ; 1.25 1560t 30 ; 1.5 1440t 55 ; 1.75 1320t 30 ; 2.25 1080t 30 ; 2.5 960t 55 ; 2.75 840t 30 ; 3 720t 55 ; 3.25 600t 30 ; 3.5 480t 55 ; 3.75 360t 30 ; 4.25 120t 41
+Drum Define N36ED1 1 189t 127 ; 1.5 1200t 127 ; 3 720t 127
+Drum Define N40ED1 2 1200t 112 ; 4 240t 112 ; 4.25 120t 90 ; 4.5 1t 100
+Drum Define N42ED2 1 120t 55 ; 1.25 1680t 30 ; 1.5 1560t 55 ; 1.75 1440t 30 ; 2.25 1200t 30 ; 2.5 1080t 55 ; 2.75 960t 30 ; 3 840t 55 ; 3.25 720t 30 ; 3.5 600t 55 ; 3.75 480t 30 ; 4.25 240t 41
+Drum Define N36ED2 1 189t 127 ; 1.5 1200t 127 ; 3 840t 127 ; 4.5 120t 80
+Drum Define N40ED2 2 1320t 112 ; 4 360t 112 ; 4.5 120t 100
+Drum Define N42ED3 1 120t 55 ; 1.25 1560t 30 ; 1.5 1440t 55 ; 1.75 1320t 30 ; 2.25 1080t 30 ; 2.5 960t 55 ; 2.75 840t 30 ; 3 720t 55 ; 3.25 600t 30 ; 3.5 480t 55 ; 3.75 360t 30 ; 4.25 120t 41
+Drum Define N36ED3 1 189t 127 ; 1.5 1200t 127 ; 3 720t 127
+Drum Define N40ED3 2 1200t 112 ; 4 240t 112
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED0 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED2
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence N40ED0 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED2
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED0 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED3 N42ED2
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED0 z z z z z z z z z z z
+End
+
+Chord Define C1 1 1920t 80
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1 120t 108 ; 1.25 220t 68 ; 1.75 120t 68 ; 2.5 1050t 105 ; 2.7521 929t 68 ; 3.25 690t 68 ; 3.9813 339t 80 ; 4.4813 99t 65
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 1290t 1 127 ; 1.5 1050t 1 127 ; 2.25 690t 1 127 ; 2.5 570t 1+ 127 ; 2.75 450t 1 127 ; 3 330t 1+ 127 ; 3.5 90t 1+ 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Blues-Funky  iReal Pro Blues: Funky

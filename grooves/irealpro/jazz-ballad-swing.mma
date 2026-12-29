@@ -1,0 +1,123 @@
+// iReal Pro style: Jazz / Ballad Swing
+// Internal class: JazzBalladSwing
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families plain; 13 usable variants.
+// 8-bar plan (generic): plain:first:-:0 plain:middle:-:0 plain:middle:-:1 plain:last:-:0 plain:middle:-:0 plain:middle:-:2 plain:middle:-:3 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 60
+
+Drum Define N35ED0 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED0 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N49ED0 1 1440t 40
+Drum Define N44ED0 2 480t 50 ; 4 1t 50
+Drum Define N35ED1 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 360t 25
+Drum Define N41ED1 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 360t 69
+Drum Define N44ED1 2 480t 50
+Drum Define N46ED1 4 360t 40
+Drum Define N39ED1 4.75 1t 50
+Drum Define N35ED2 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED2 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N44ED2 2 480t 50 ; 4 1t 50
+Drum Define N35ED3 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED3 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N44ED3 2 480t 50 ; 4 1t 50
+Drum Define N35ED4 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED4 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N44ED4 2 480t 50 ; 4 1t 50
+Drum Define N35ED5 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED5 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N39ED5 1.6667 1120t 50
+Drum Define N44ED5 2 480t 50 ; 4 1t 50
+Drum Define N35ED6 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED6 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N44ED6 2 480t 50 ; 4 1t 50
+Drum Define N39ED6 2.6667 640t 50
+Drum Define N35ED7 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED7 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N44ED7 2 480t 50 ; 4 1t 50
+Drum Define N39ED7 3.6667 160t 50
+Drum Define N35ED8 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 320t 25
+Drum Define N41ED8 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 320t 69
+Drum Define N44ED8 2 480t 50 ; 4 320t 50
+Drum Define N39ED8 4.6667 1t 50
+Drum Define N35ED9 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED9 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N44ED9 2 480t 50 ; 4 1t 50
+Drum Define N39ED9 2.6667 640t 50 ; 3.6667 160t 50
+Drum Define N35ED10 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 1t 25
+Drum Define N41ED10 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 1t 69
+Drum Define N39ED10 1.6667 1120t 50 ; 2.6667 640t 50
+Drum Define N44ED10 2 480t 50 ; 4 1t 50
+Drum Define N35ED11 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 320t 25
+Drum Define N41ED11 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 320t 69
+Drum Define N44ED11 2 480t 50 ; 4 320t 50
+Drum Define N39ED11 3.6667 480t 50 ; 4.6667 1t 50
+Drum Define N35ED12 1 480t 25 ; 2 480t 25 ; 3 480t 25 ; 4 320t 25
+Drum Define N41ED12 1 480t 70 ; 2 480t 69 ; 3 480t 70 ; 4 320t 69
+Drum Define N44ED12 2 480t 50 ; 4 320t 50
+Drum Define N39ED12 2.6667 960t 50 ; 4.6667 1t 50
+
+Begin Drum-N35
+    Tone 35
+    Articulate 100
+    Sequence N35ED0 N35ED2 N35ED3 N35ED1 N35ED2 N35ED4 N35ED5 N35ED1
+End
+
+Begin Drum-N39
+    Tone 39
+    Articulate 100
+    Sequence z z z N39ED1 z z N39ED5 N39ED1
+End
+
+Begin Drum-N41
+    Tone 41
+    Articulate 100
+    Sequence N41ED0 N41ED2 N41ED3 N41ED1 N41ED2 N41ED4 N41ED5 N41ED1
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence N44ED0 N44ED2 N44ED3 N44ED1 N44ED2 N44ED4 N44ED5 N44ED1
+End
+
+Begin Drum-N46
+    Tone 46
+    Articulate 100
+    Sequence z z z N46ED1 z z z N46ED1
+End
+
+Begin Drum-N49
+    Tone 49
+    Articulate 100
+    Sequence N49ED0 z z z z z z z
+End
+
+Chord Define C1 1 1920t 102
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 1t 1 100
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Jazz-BalladSwing  iReal Pro Jazz: Ballad Swing

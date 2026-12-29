@@ -1,0 +1,217 @@
+// iReal Pro style: Brazilian / Samba Fast
+// Internal class: BrazilianSambaFast
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4A' variant 0.
+// Bass: '4rootA' variant 0.
+// Drums: families p/plain; 39 usable variants.
+// 24-bar plan (demo-derived): p:middle:A:1 p:middle:B:3 p:middle:A:5 p:middle:B:3 p:middle:A:0 p:middle:B:6 p:middle:A:0 p:last:-:1 plain:first:-:0 plain:middle:B:0 plain:middle:A:0 plain:middle:B:0 plain:middle:A:3 plain:middle:B:3 plain:middle:A:2 plain:last:-:1 p:middle:A:0 p:middle:B:2 p:middle:A:0 p:middle:B:6 p:middle:A:0 p:middle:B:0 p:middle:A:5 p:last:-:1
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 24
+Tempo 120
+
+Drum Define N71ED0 1 120t 49 ; 1.5208 120t 40 ; 1.9792 120t 49 ; 2.4792 120t 40 ; 3 120t 50 ; 3.5208 120t 40 ; 3.9792 120t 40 ; 4.4792 120t 50
+Drum Define N36ED0 1 240t 120 ; 2.5 240t 93 ; 3 720t 120 ; 4.5 110t 90
+Drum Define N49ED0 1 1790t 49
+Drum Define N101ED0 1.9792 120t 69 ; 3 120t 69 ; 4.4792 120t 69
+Drum Define N36ED1 1 719t 110 ; 2.4979 241t 93 ; 3 720t 120 ; 4.5 1t 90
+Drum Define N71ED1 1.0042 55t 43 ; 1.5 63t 52 ; 2 63t 41 ; 2.4979 63t 51 ; 3.0063 57t 46 ; 3.5104 59t 51 ; 4.0104 57t 41
+Drum Define N101ED1 1.5 59t 88
+Drum Define N45ED1 2.4979 239t 96
+Drum Define N43ED1 3.5 240t 96
+Drum Define N36ED2 1 719t 110 ; 2.4979 241t 93 ; 3 720t 120 ; 4.5 1t 90
+Drum Define N71ED2 1.0042 55t 43 ; 1.5 63t 52 ; 2 63t 41 ; 2.4979 63t 51 ; 3.0063 57t 46 ; 3.5104 59t 51 ; 4.0104 57t 41
+Drum Define N101ED2 1.5792 63t 87
+Drum Define N45ED2 3.5104 241t 95
+Drum Define N36ED3 1 719t 110 ; 2.4979 241t 93 ; 3 720t 120 ; 4.5 1t 90
+Drum Define N71ED3 1.0042 55t 43 ; 1.5 63t 52 ; 2 63t 41 ; 2.4979 62t 51 ; 3.0063 57t 46 ; 3.5104 59t 51 ; 4.0104 57t 41
+Drum Define N45ED3 1.5 240t 99
+Drum Define N101ED3 2.4479 28t 91
+Drum Define N71ED4 1 120t 50 ; 1.5208 120t 41 ; 1.9792 120t 50 ; 2.4792 120t 41 ; 3 120t 51 ; 3.5208 120t 41 ; 3.9792 120t 41 ; 4.4792 10t 51
+Drum Define N101ED4 1 120t 70 ; 1.9792 120t 70 ; 3 120t 70 ; 4.4792 10t 70
+Drum Define N36ED4 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N71ED5 1 120t 51 ; 1.5208 120t 41 ; 1.9792 120t 51 ; 2.4792 120t 39 ; 3 120t 52 ; 3.5208 120t 41 ; 3.9792 120t 41 ; 4.4792 10t 51
+Drum Define N101ED5 1 120t 70 ; 1.9792 120t 70 ; 3 120t 70 ; 4.4792 10t 70
+Drum Define N36ED5 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N71ED6 1 120t 40 ; 1.5208 120t 51 ; 1.9792 120t 41 ; 2.4792 120t 39 ; 3 120t 41 ; 3.5208 120t 41 ; 3.9792 120t 41 ; 4.4792 10t 51
+Drum Define N36ED6 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED6 1.5208 120t 70 ; 3 120t 70 ; 4.4792 10t 70
+Drum Define N71ED7 1 120t 40 ; 1.5208 120t 50 ; 1.9792 120t 41 ; 2.4792 120t 39 ; 3 120t 51 ; 3.5208 120t 47 ; 3.9792 120t 41 ; 4.4792 10t 50
+Drum Define N36ED7 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED7 1.5208 120t 70 ; 3 120t 70 ; 3.5208 120t 70 ; 4.4792 10t 70
+Drum Define N71ED8 1 120t 40 ; 1.5208 120t 41 ; 1.9792 120t 51 ; 2.4792 120t 38 ; 3 120t 51 ; 3.5208 120t 41 ; 3.9792 120t 41 ; 4.4792 10t 41
+Drum Define N36ED8 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED8 1.9792 120t 70 ; 3 120t 70
+Drum Define N71ED9 1 120t 40 ; 1.5208 120t 50 ; 1.9792 120t 41 ; 2.4792 120t 49 ; 3 120t 40 ; 3.5208 120t 41 ; 3.9792 120t 49 ; 4.4792 10t 40
+Drum Define N36ED9 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED9 1.5208 120t 70 ; 2.4792 120t 70 ; 3.9792 120t 70
+Drum Define N71ED10 1 120t 40 ; 1.5208 120t 41 ; 1.9792 120t 50 ; 2.4792 120t 40 ; 3 120t 51 ; 3.5208 120t 41 ; 3.9792 120t 41 ; 4.4792 10t 51
+Drum Define N36ED10 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED10 1.9792 120t 70 ; 3 120t 70 ; 4.4792 10t 70
+Drum Define N71ED11 1 120t 51 ; 1.5208 120t 41 ; 1.9792 120t 49 ; 2.4792 120t 40 ; 3 120t 51 ; 3.5208 120t 41 ; 3.9792 120t 41 ; 4.4792 10t 51
+Drum Define N101ED11 1 120t 70 ; 1.9792 120t 70 ; 3 120t 70 ; 4.4792 10t 70
+Drum Define N36ED11 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N71ED12 1 120t 39 ; 1.5208 120t 41 ; 1.9792 120t 41 ; 2.4792 120t 51 ; 3 120t 41 ; 3.5208 120t 41 ; 3.9792 120t 50 ; 4.4792 10t 40
+Drum Define N36ED12 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED12 2.4792 120t 70 ; 3.9792 126t 70
+Drum Define N71ED13 1 120t 40 ; 1.5208 120t 41 ; 1.9792 120t 41 ; 2.4792 120t 50 ; 3 120t 40 ; 3.5208 120t 41 ; 3.9792 120t 50 ; 4.4792 10t 51
+Drum Define N36ED13 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED13 2.4792 120t 70 ; 3.9792 126t 70
+Drum Define N71ED14 1 120t 40 ; 1.5208 120t 49 ; 1.9792 120t 41 ; 2.4792 120t 49 ; 3 120t 39 ; 3.5208 120t 41 ; 3.9792 120t 50 ; 4.4792 10t 40
+Drum Define N36ED14 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED14 1.5208 590t 70 ; 2.4792 856t 70 ; 3.9792 250t 70
+Drum Define N71ED15 1 120t 41 ; 1.5208 120t 41 ; 1.9792 120t 41 ; 2.4792 120t 49 ; 3 120t 40 ; 3.5208 120t 41 ; 3.9792 120t 41 ; 4.4792 10t 51
+Drum Define N36ED15 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED15 2.4792 130t 70 ; 4.4792 10t 70
+Drum Define N71ED16 1 120t 50 ; 1.5208 120t 41 ; 1.9792 120t 41 ; 2.4792 120t 49 ; 3 120t 41 ; 3.5208 120t 41 ; 3.9792 120t 41 ; 4.4792 10t 51
+Drum Define N36ED16 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED16 1 830t 70 ; 2.4792 970t 70 ; 4.4792 10t 70
+Drum Define N71ED17 1 120t 41 ; 1.5208 120t 46 ; 1.9792 120t 50 ; 2.4792 120t 39 ; 3 120t 51 ; 3.5208 120t 41 ; 3.9792 120t 41 ; 4.4792 10t 51
+Drum Define N36ED17 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED17 1.5208 840t 50 ; 1.9792 1210t 70 ; 3 720t 70 ; 4.4792 10t 70
+Drum Define N71ED18 1 120t 40 ; 1.5208 120t 41 ; 1.9792 120t 50 ; 2.4792 120t 39 ; 3 120t 41 ; 3.5208 120t 51 ; 3.9792 120t 41 ; 4.4792 10t 40
+Drum Define N36ED18 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED18 1.9792 871t 70 ; 3.5208 470t 70
+Drum Define N71ED19 1 120t 40 ; 1.5208 120t 50 ; 1.9792 120t 41 ; 2.4792 120t 40 ; 3 120t 51 ; 3.5208 120t 41 ; 3.9792 120t 50 ; 4.4792 10t 39
+Drum Define N36ED19 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED19 1.5208 120t 70 ; 3 126t 70 ; 3.9792 126t 70
+Drum Define N36ED20 1 720t 110 ; 2.5 240t 93 ; 3 720t 120 ; 4.5 1t 90
+Drum Define N42ED20 1 1680t 46 ; 1.5208 1430t 46 ; 1.9792 1210t 46 ; 2.4792 970t 62 ; 3 720t 46 ; 3.5208 470t 46 ; 3.9792 250t 62
+Drum Define N101ED20 1.5 59t 70 ; 4.5 1t 70
+Drum Define N45ED20 2.5 230t 98
+Drum Define N43ED20 3.5 232t 98
+Drum Define N11ED20 4.5 1t 60
+Drum Define N36ED21 1 720t 110 ; 2.5 240t 93 ; 3 720t 120 ; 4.5 1t 90
+Drum Define N42ED21 1 1680t 46 ; 1.5208 1430t 46 ; 1.9792 1210t 46 ; 2.4792 970t 62 ; 3 720t 46 ; 3.5208 470t 46 ; 3.9792 250t 62
+Drum Define N101ED21 1.5792 63t 69 ; 4.4688 15t 69
+Drum Define N45ED21 3.5271 233t 97
+Drum Define N11ED21 4.5 1t 60
+Drum Define N36ED22 1 720t 110 ; 2.5 240t 93 ; 3 720t 120 ; 4.5 15t 90
+Drum Define N42ED22 1 1695t 46 ; 1.5208 1445t 46 ; 1.9792 1225t 46 ; 2.4792 985t 62 ; 3 735t 46 ; 3.5208 485t 46 ; 3.9792 265t 62
+Drum Define N45ED22 1.5188 231t 101
+Drum Define N101ED22 2.4479 28t 73 ; 4.5312 1t 73
+Drum Define N11ED22 4.5 15t 60
+Drum Define N42ED23 1 120t 62 ; 1.5208 120t 46 ; 1.9792 120t 62 ; 2.4792 120t 46 ; 3 120t 62 ; 3.5208 120t 46 ; 3.9792 120t 46 ; 4.4792 10t 62
+Drum Define N101ED23 1 120t 70 ; 1.9792 120t 70 ; 3 120t 70 ; 4.4792 10t 70
+Drum Define N36ED23 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N42ED24 1 120t 46 ; 1.5208 120t 62 ; 1.9792 120t 46 ; 2.4792 120t 46 ; 3 120t 63 ; 3.5208 120t 46 ; 3.9792 120t 46 ; 4.4792 10t 63
+Drum Define N36ED24 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED24 1.5208 120t 70 ; 3 120t 70 ; 4.4792 10t 70
+Drum Define N42ED25 1 120t 46 ; 1.5208 120t 62 ; 1.9792 120t 46 ; 2.4792 120t 46 ; 3 120t 63 ; 3.5208 120t 62 ; 3.9792 120t 46 ; 4.4792 10t 64
+Drum Define N36ED25 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED25 1.5208 120t 70 ; 3 120t 60 ; 3.5208 120t 80 ; 4.4792 10t 70
+Drum Define N42ED26 1 120t 46 ; 1.5208 120t 46 ; 1.9792 120t 64 ; 2.4792 120t 45 ; 3 120t 63 ; 3.5208 120t 46 ; 3.9792 120t 46 ; 4.4792 10t 45
+Drum Define N36ED26 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED26 1.9792 120t 70 ; 3 120t 70
+Drum Define N42ED27 1 120t 45 ; 1.5208 120t 62 ; 1.9792 120t 46 ; 2.4792 120t 62 ; 3 120t 46 ; 3.5208 120t 46 ; 3.9792 120t 63 ; 4.4792 10t 46
+Drum Define N36ED27 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED27 1.5208 120t 70 ; 2.4792 120t 70 ; 3.9792 120t 70
+Drum Define N42ED28 1 120t 46 ; 1.5208 120t 46 ; 1.9792 120t 63 ; 2.4792 120t 45 ; 3 120t 62 ; 3.5208 120t 46 ; 3.9792 120t 46 ; 4.4792 10t 64
+Drum Define N36ED28 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED28 1.9792 120t 70 ; 3 120t 70 ; 4.4792 10t 70
+Drum Define N42ED29 1 120t 62 ; 1.5208 120t 46 ; 1.9792 120t 62 ; 2.4792 120t 46 ; 3 120t 61 ; 3.5208 120t 46 ; 3.9792 120t 46 ; 4.4792 10t 61
+Drum Define N101ED29 1 120t 70 ; 1.9792 120t 70 ; 3 120t 70 ; 4.4792 10t 70
+Drum Define N36ED29 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N42ED30 1 120t 63 ; 1.5208 120t 46 ; 1.9792 120t 61 ; 2.4792 120t 45 ; 3 120t 63 ; 3.5208 120t 46 ; 3.9792 120t 46 ; 4.4792 10t 63
+Drum Define N101ED30 1 120t 70 ; 1.9792 120t 70 ; 3 120t 70 ; 4.4792 10t 70
+Drum Define N36ED30 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N42ED31 1 120t 45 ; 1.5208 120t 46 ; 1.9792 120t 46 ; 2.4792 120t 62 ; 3 120t 46 ; 3.5208 120t 46 ; 3.9792 120t 62 ; 4.4792 10t 46
+Drum Define N36ED31 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED31 2.4792 120t 70 ; 3.9792 126t 70
+Drum Define N42ED32 1 120t 46 ; 1.5208 120t 62 ; 1.9792 120t 46 ; 2.4792 120t 62 ; 3 120t 46 ; 3.5208 120t 46 ; 3.9792 120t 62 ; 4.4792 10t 46
+Drum Define N36ED32 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED32 1.5208 590t 70 ; 2.4792 856t 70 ; 3.9792 250t 70
+Drum Define N42ED33 1 120t 46 ; 1.5208 120t 46 ; 1.9792 120t 46 ; 2.4792 120t 64 ; 3 120t 46 ; 3.5208 120t 46 ; 3.9792 120t 46 ; 4.4792 10t 64
+Drum Define N36ED33 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED33 2.4792 130t 70 ; 4.4792 10t 70
+Drum Define N42ED34 1 120t 62 ; 1.5208 120t 46 ; 1.9792 120t 46 ; 2.4792 120t 62 ; 3 120t 46 ; 3.5208 120t 46 ; 3.9792 120t 46 ; 4.4792 10t 64
+Drum Define N36ED34 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED34 1 830t 70 ; 2.4792 970t 70 ; 4.4792 10t 70
+Drum Define N42ED35 1 120t 46 ; 1.5208 120t 55 ; 1.9792 120t 62 ; 2.4792 120t 46 ; 3 120t 63 ; 3.5208 120t 46 ; 3.9792 120t 46 ; 4.4792 10t 64
+Drum Define N36ED35 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N101ED35 1.5208 840t 50 ; 1.9792 1210t 70 ; 3 720t 70 ; 4.4792 10t 70
+Drum Define N42ED36 1 120t 45 ; 1.5208 120t 46 ; 1.9792 120t 62 ; 2.4792 120t 46 ; 3 120t 46 ; 3.5208 120t 63 ; 3.9792 120t 46 ; 4.4792 10t 46
+Drum Define N36ED36 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED36 1.9792 871t 70 ; 3.5208 470t 70
+Drum Define N42ED37 1 120t 46 ; 1.5208 120t 62 ; 1.9792 120t 46 ; 2.4792 120t 46 ; 3 120t 63 ; 3.5208 120t 46 ; 3.9792 120t 62 ; 4.4792 10t 46
+Drum Define N36ED37 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED37 1.5208 120t 70 ; 3 126t 70 ; 3.9792 126t 70
+Drum Define N42ED38 1 120t 46 ; 1.5208 120t 46 ; 1.9792 120t 46 ; 2.4792 120t 62 ; 3 120t 46 ; 3.5208 120t 46 ; 3.9792 120t 62 ; 4.4792 10t 45
+Drum Define N36ED38 1 240t 100 ; 2.5 240t 94 ; 3 720t 120
+Drum Define N101ED38 2.4792 120t 70 ; 3.9792 126t 70
+
+Begin Drum-N11
+    Tone 11
+    Articulate 100
+    Sequence z z z z z z z N11ED21 z z z z z z z z z z z z z z z N11ED21
+End
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED24 N36ED34 N36ED28 N36ED34 N36ED23 N36ED37 N36ED23 N36ED21 N36ED0 N36ED12 N36ED4 N36ED12 N36ED7 N36ED15 N36ED6 N36ED2 N36ED23 N36ED33 N36ED23 N36ED37 N36ED23 N36ED31 N36ED28 N36ED21
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED24 N42ED34 N42ED28 N42ED34 N42ED23 N42ED37 N42ED23 N42ED21 z z z z z z z z N42ED23 N42ED33 N42ED23 N42ED37 N42ED23 N42ED31 N42ED28 N42ED21
+End
+
+Begin Drum-N45
+    Tone 45
+    Articulate 100
+    Sequence z z z z z z z N45ED21 z z z z z z z N45ED2 z z z z z z z N45ED21
+End
+
+Begin Drum-N49
+    Tone 49
+    Articulate 100
+    Sequence z z z z z z z z N49ED0 z z z z z z z z z z z z z z z
+End
+
+Begin Drum-N71
+    Tone 71
+    Articulate 100
+    Sequence z z z z z z z z N71ED0 N71ED12 N71ED4 N71ED12 N71ED7 N71ED15 N71ED6 N71ED2 z z z z z z z z
+End
+
+Begin Drum-N101
+    Tone 101
+    Articulate 100
+    Sequence N101ED24 N101ED34 N101ED28 N101ED34 N101ED23 N101ED37 N101ED23 N101ED21 N101ED0 N101ED12 N101ED4 N101ED12 N101ED7 N101ED15 N101ED6 N101ED2 N101ED23 N101ED33 N101ED23 N101ED37 N101ED23 N101ED31 N101ED28 N101ED21
+End
+
+Chord Define C1 1.5 240t 85 ; 3 240t 85 ; 4.5 240t 85
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1.0104 107t 64 ; 1.5 60t 48 ; 2 100t 64 ; 3 93t 64 ; 3.4917 337t 58 ; 4 93t 64
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 480t 1+ 89 ; 1.5 750t 1+ 113 ; 3 240t 1+ 89 ; 3.5 1t 1 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Brazilian-SambaFast  iReal Pro Brazilian: Samba Fast

@@ -1,0 +1,133 @@
+// iReal Pro style: Brazilian / Samba Pop
+// Internal class: BrazilianSambaPop
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p/plain; 8 usable variants.
+// 8-bar plan (generic): p:first:-:0 p:middle:A:0 p:middle:B:0 p:last:-:0 plain:first:-:0 plain:middle:A:0 plain:middle:B:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N9ED0 1 120t 52 ; 1.5 120t 36 ; 2 120t 52 ; 2.5 120t 36 ; 3 120t 52 ; 3.5 120t 36 ; 4 120t 36 ; 4.5 1t 52
+Drum Define N36ED0 1 240t 90 ; 2.5 240t 84 ; 3 720t 110 ; 4.5 1t 81
+Drum Define N49ED0 1 1680t 40
+Drum Define N37ED0 1.9792 120t 60 ; 3 120t 60 ; 3.4792 130t 60 ; 4.4792 10t 60
+Drum Define N9ED1 1 120t 35 ; 1.5 120t 36 ; 2 120t 36 ; 2.5 120t 52 ; 3 120t 36 ; 3.5 120t 36 ; 4 120t 52 ; 4.5 6t 36
+Drum Define N36ED1 1 240t 90 ; 2.5 240t 84 ; 3 720t 110 ; 4.5 6t 81
+Drum Define N37ED1 1.4792 120t 60 ; 2.4792 120t 60
+Drum Define N43ED1 3.4792 250t 70 ; 3.9792 256t 70
+Drum Define N40ED1 4.4792 16t 60
+Drum Define N9ED2 1 120t 52 ; 1.5 120t 36 ; 2 120t 52 ; 2.5 120t 36 ; 3 120t 52 ; 3.5 120t 36 ; 4 120t 36 ; 4.5 1t 52
+Drum Define N37ED2 1 120t 60 ; 1.9792 120t 60 ; 3 120t 60 ; 3.4792 130t 60 ; 4.4792 10t 60
+Drum Define N36ED2 1 240t 90 ; 2.5 240t 84 ; 3 720t 110 ; 4.5 1t 81
+Drum Define N9ED3 1 120t 35 ; 1.5 120t 36 ; 2 120t 36 ; 2.5 120t 52 ; 3 120t 36 ; 3.5 120t 36 ; 4 120t 52 ; 4.5 1t 36
+Drum Define N36ED3 1 240t 90 ; 2.5 240t 84 ; 3 720t 110
+Drum Define N37ED3 1.4792 120t 60 ; 2.4792 120t 60 ; 3.4792 120t 60 ; 3.9792 126t 60
+Drum Define N71ED4 1 120t 51 ; 1.5 120t 42 ; 2 120t 51 ; 2.5 120t 42 ; 3 120t 52 ; 3.5 120t 42 ; 4 120t 42 ; 4.5 1t 52
+Drum Define N36ED4 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N49ED4 1 1680t 40
+Drum Define N38ED4 2 240t 80 ; 4.5 1t 80
+Drum Define N45ED4 3 240t 70 ; 3.5 240t 70
+Drum Define N71ED5 1 120t 40 ; 1.5 120t 42 ; 2 120t 42 ; 2.5 120t 52 ; 3 120t 42 ; 3.5 120t 42 ; 4 120t 51
+Drum Define N36ED5 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N38ED5 1.5 240t 80
+Drum Define N45ED5 2.5 240t 70 ; 3 240t 70
+Drum Define N43ED5 3.5 480t 70 ; 4 240t 70
+Drum Define N71ED6 1 120t 51 ; 1.5 120t 42 ; 2 120t 51 ; 2.5 120t 42 ; 3 120t 52 ; 3.5 120t 42 ; 4 120t 42 ; 4.5 1t 52
+Drum Define N36ED6 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N38ED6 1 240t 80 ; 2 240t 80 ; 4.5 1t 80
+Drum Define N45ED6 3 240t 70 ; 3.5 240t 70
+Drum Define N71ED7 1 120t 40 ; 1.5 120t 42 ; 2 120t 42 ; 2.5 120t 52 ; 3 120t 42 ; 3.5 120t 42 ; 4 120t 51
+Drum Define N36ED7 1 240t 100 ; 2.5 240t 94 ; 3 720t 120 ; 4.5 1t 91
+Drum Define N38ED7 1.5 240t 80 ; 2.5 240t 80
+Drum Define N45ED7 3.5 480t 70 ; 4 240t 70
+
+Begin Drum-N9
+    Tone 9
+    Articulate 100
+    Sequence z z z z N9ED0 N9ED2 N9ED3 N9ED1
+End
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED4 N36ED6 N36ED7 N36ED5 N36ED0 N36ED2 N36ED3 N36ED1
+End
+
+Begin Drum-N37
+    Tone 37
+    Articulate 100
+    Sequence z z z z N37ED0 N37ED2 N37ED3 N37ED1
+End
+
+Begin Drum-N38
+    Tone 38
+    Articulate 100
+    Sequence N38ED4 N38ED6 N38ED7 N38ED5 z z z z
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence z z z z z z z N40ED1
+End
+
+Begin Drum-N43
+    Tone 43
+    Articulate 100
+    Sequence z z z N43ED5 z z z N43ED1
+End
+
+Begin Drum-N45
+    Tone 45
+    Articulate 100
+    Sequence N45ED4 N45ED6 N45ED7 N45ED5 z z z z
+End
+
+Begin Drum-N49
+    Tone 49
+    Articulate 100
+    Sequence N49ED4 z z z N49ED0 z z z
+End
+
+Begin Drum-N71
+    Tone 71
+    Articulate 100
+    Sequence N71ED4 N71ED6 N71ED7 N71ED5 z z z z
+End
+
+Chord Define C1 1 1920t 80
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1.4896 465t 60 ; 2.4896 465t 60 ; 3.5 704t 60 ; 3.9937 467t 60
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 840t 1+ 90 ; 1.5 750t 1+ 114 ; 3 240t 1+ 90 ; 3.5 1t 1 114
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Brazilian-SambaPop  iReal Pro Brazilian: Samba Pop

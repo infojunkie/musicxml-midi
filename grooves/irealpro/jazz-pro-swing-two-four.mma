@@ -1,0 +1,119 @@
+// iReal Pro style: Jazz / Pro Swing Two/Four
+// Internal class: JazzProSwingTwoFour
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4A' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families p; 12 usable variants.
+// 8-bar plan (generic): p:first:-:0 p:middle:-:0 p:middle:-:1 p:last:-:0 p:middle:-:0 p:middle:-:2 p:middle:-:3 p:last:-:1
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 8
+Tempo 120
+
+Drum Define N42ED0 1 435t 55 ; 2 275t 45 ; 2.7208 115t 41 ; 3 435t 55 ; 4 275t 45 ; 4.7208 1t 41
+Drum Define N46ED0 1 435t 50 ; 2.7208 115t 35 ; 3 435t 50 ; 4.7208 1t 35
+Drum Define N35ED0 1 960t 27 ; 3 826t 27
+Drum Define N44ED0 1.9646 292t 30 ; 3.9646 292t 30
+Drum Define N38ED1 1 114t 60 ; 2.7208 114t 60 ; 3.7208 114t 75 ; 4 114t 69 ; 4.7208 114t 86
+Drum Define N42ED1 1 435t 55 ; 2 275t 45 ; 2.7208 115t 41 ; 3 435t 55 ; 4 275t 45 ; 4.7208 114t 41
+Drum Define N46ED1 1 435t 50 ; 2.7208 115t 35 ; 3 435t 50 ; 4.7208 114t 35
+Drum Define N35ED1 1 960t 27 ; 3 940t 27
+Drum Define N44ED1 1.9646 292t 30 ; 3.9646 292t 30
+Drum Define N42ED2 1 435t 55 ; 2 275t 45 ; 2.7208 115t 41 ; 3 435t 55 ; 4 275t 45 ; 4.7208 1t 41
+Drum Define N46ED2 1 435t 50 ; 2.7208 115t 35 ; 3 435t 50 ; 4.7208 1t 35
+Drum Define N35ED2 1 960t 27 ; 3 826t 27
+Drum Define N44ED2 1.9646 292t 30 ; 3.9646 292t 30
+Drum Define N42ED3 1 435t 55 ; 2 275t 45 ; 2.7208 115t 41 ; 3 275t 55 ; 3.7208 115t 41 ; 4 435t 55
+Drum Define N46ED3 1 435t 50 ; 2.7208 115t 35 ; 3 275t 50 ; 3.7208 115t 35 ; 4 435t 50
+Drum Define N35ED3 1 960t 27 ; 3 915t 27
+Drum Define N44ED3 1.9646 292t 30
+Drum Define N38ED3 2.7208 114t 70 ; 3.7208 114t 80 ; 4.7208 89t 98
+Drum Define N42ED4 1 275t 55 ; 1.7208 115t 41 ; 2 435t 55 ; 3 435t 55 ; 4 275t 45 ; 4.7208 1t 41
+Drum Define N46ED4 1 275t 50 ; 1.7208 115t 35 ; 2 435t 50 ; 3 435t 50 ; 4.7208 1t 35
+Drum Define N35ED4 1 960t 27 ; 3 826t 27
+Drum Define N44ED4 3.9646 292t 30
+Drum Define N42ED5 1 435t 55 ; 2 275t 45 ; 2.7208 115t 41 ; 3 435t 55 ; 4 275t 45 ; 4.7208 1t 41
+Drum Define N46ED5 1 435t 50 ; 2.7208 115t 35 ; 3 435t 50 ; 4.7208 1t 35
+Drum Define N35ED5 1 960t 27 ; 3 826t 27
+Drum Define N44ED5 1.9646 292t 30 ; 3.9646 292t 30
+Drum Define N42ED6 1 435t 55 ; 2 275t 45 ; 2.7208 115t 41 ; 3 435t 55 ; 4 275t 45 ; 4.7208 1t 41
+Drum Define N46ED6 1 435t 50 ; 2.7208 115t 35 ; 3 435t 50 ; 4.7208 1t 35
+Drum Define N35ED6 1 960t 27 ; 3 826t 27
+Drum Define N44ED6 1.9646 292t 30 ; 3.9646 292t 30
+Drum Define N42ED7 1 435t 55 ; 2 275t 45 ; 2.7208 115t 41 ; 3 435t 55 ; 4 275t 45 ; 4.7208 1t 41
+Drum Define N46ED7 1 435t 50 ; 2.7208 115t 35 ; 3 435t 50 ; 4.7208 1t 35
+Drum Define N35ED7 1 960t 27 ; 3 826t 27
+Drum Define N44ED7 1.9646 292t 30 ; 3.9646 292t 30
+Drum Define N42ED8 1 435t 55 ; 2 275t 45 ; 2.7208 115t 41 ; 3 435t 55 ; 4 275t 45 ; 4.7208 114t 41
+Drum Define N46ED8 1 435t 50 ; 2.7208 115t 35 ; 3 435t 50 ; 4.7208 114t 35
+Drum Define N35ED8 1 960t 27 ; 3 940t 27
+Drum Define N44ED8 1.9646 292t 30 ; 3.9646 292t 30
+Drum Define N38ED8 3.7208 114t 60 ; 4.7208 114t 60
+Drum Define N38ED9 1 114t 60 ; 2.7208 114t 60
+Drum Define N42ED9 1 435t 55 ; 2 275t 45 ; 2.7208 115t 41 ; 3 435t 55 ; 4 275t 45 ; 4.7208 1t 41
+Drum Define N46ED9 1 435t 50 ; 2.7208 115t 35 ; 3 435t 50 ; 4.7208 1t 35
+Drum Define N35ED9 1 960t 27 ; 3 826t 27
+Drum Define N44ED9 1.9646 292t 30 ; 3.9646 292t 30
+Drum Define N42ED10 1 435t 55 ; 2 275t 45 ; 2.7208 115t 41 ; 3 275t 55 ; 3.7208 115t 41 ; 4 1t 55
+Drum Define N46ED10 1 435t 50 ; 2.7208 115t 35 ; 3 275t 50 ; 3.7208 115t 35 ; 4 1t 50
+Drum Define N35ED10 1 960t 27 ; 3 480t 27
+Drum Define N44ED10 1.9646 292t 30
+Drum Define N42ED11 1 275t 55 ; 1.7208 115t 41 ; 2 435t 55 ; 3 435t 55 ; 4 275t 45 ; 4.7208 1t 41
+Drum Define N46ED11 1 275t 50 ; 1.7208 115t 35 ; 2 435t 50 ; 3 435t 50 ; 4.7208 1t 35
+Drum Define N35ED11 1 960t 27 ; 3 826t 27
+Drum Define N44ED11 3.9646 292t 30
+
+Begin Drum-N35
+    Tone 35
+    Articulate 100
+    Sequence N35ED0 N35ED5 N35ED6 N35ED1 N35ED5 N35ED7 N35ED8 N35ED2
+End
+
+Begin Drum-N38
+    Tone 38
+    Articulate 100
+    Sequence z z z N38ED1 z z N38ED8 z
+End
+
+Begin Drum-N42
+    Tone 42
+    Articulate 100
+    Sequence N42ED0 N42ED5 N42ED6 N42ED1 N42ED5 N42ED7 N42ED8 N42ED2
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence N44ED0 N44ED5 N44ED6 N44ED1 N44ED5 N44ED7 N44ED8 N44ED2
+End
+
+Begin Drum-N46
+    Tone 46
+    Articulate 100
+    Sequence N46ED0 N46ED5 N46ED6 N46ED1 N46ED5 N46ED7 N46ED8 N46ED2
+End
+
+Chord Define C1 1.3333 1646t 74
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Bass Define B1 1 480t 1 100 ; 2 480t 1 112 ; 3 1t 1+ 100
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Jazz-ProSwingTwoFour  iReal Pro Jazz: Pro Swing Two/Four

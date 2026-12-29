@@ -1,0 +1,1970 @@
+[
+  {
+    "demo": 216,
+    "mma": 216,
+    "tp": 216,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "velocity_ok": 216,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 0.0,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9787,
+    "best_fixed_f1": 0.7552,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D8",
+      "D8",
+      "D8",
+      "D7",
+      "D0",
+      "D4",
+      "D4",
+      "D4",
+      "D4",
+      "D4",
+      "D4",
+      "D2"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 1
+      }
+    ],
+    "bass": {
+      "demo": 84,
+      "mma": 84,
+      "tp": 84,
+      "fp": 0,
+      "fn": 0,
+      "f1": 1.0,
+      "onset_f1": 1.0,
+      "pc_accuracy": 1.0,
+      "velocity_ok_pct": 100.0,
+      "duration_mae": 0.0
+    },
+    "chords": {
+      "Piano": {
+        "demo": 56,
+        "mma": 24,
+        "matched": 21,
+        "onset_f1": 0.525,
+        "pc_jaccard": 0.5238,
+        "pc_exact_pct": 9.5
+      },
+      "Harmony": {
+        "demo": 47,
+        "mma": 60,
+        "matched": 43,
+        "onset_f1": 0.8037,
+        "pc_jaccard": 0.3876,
+        "pc_exact_pct": 18.6
+      }
+    },
+    "style": "Chicago Shuffle",
+    "demoFile": "Blues-Chicago Shuffle.mid",
+    "tempo": 90,
+    "bars": 12,
+    "pickup": 0,
+    "groove": "Blues-ChicagoShuffle",
+    "key": "A",
+    "transpose": 0
+  },
+  {
+    "demo": 244,
+    "mma": 233,
+    "tp": 233,
+    "fp": 0,
+    "fn": 11,
+    "precision": 1.0,
+    "recall": 0.9549,
+    "f1": 0.9769,
+    "velocity_ok": 161,
+    "velocity_ok_pct": 69.1,
+    "duration_mae": 81.0,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9769,
+    "best_fixed_f1": 0.839,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D9",
+      "D9",
+      "D9",
+      "D8",
+      "D0",
+      "D4",
+      "D4",
+      "D4",
+      "D4",
+      "D4",
+      "D4",
+      "D1"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      }
+    ],
+    "bass": {
+      "demo": 96,
+      "mma": 84,
+      "tp": 24,
+      "fp": 60,
+      "fn": 72,
+      "f1": 0.2667,
+      "onset_f1": 0.9333,
+      "pc_accuracy": 0.2857,
+      "velocity_ok_pct": 0.0,
+      "duration_mae": 300.0
+    },
+    "chords": {
+      "Piano": {
+        "demo": 26,
+        "mma": 24,
+        "matched": 20,
+        "onset_f1": 0.8,
+        "pc_jaccard": 0.95,
+        "pc_exact_pct": 80.0
+      },
+      "Harmony": {
+        "demo": 96,
+        "mma": 96,
+        "matched": 96,
+        "onset_f1": 1.0,
+        "pc_jaccard": 0.8125,
+        "pc_exact_pct": 25.0
+      }
+    },
+    "style": "Flat Tire",
+    "demoFile": "Blues-Flat Tire.mid",
+    "tempo": 120,
+    "bars": 12,
+    "pickup": 0,
+    "groove": "Blues-FlatTire",
+    "key": "B",
+    "transpose": 2
+  },
+  {
+    "demo": 219,
+    "mma": 207,
+    "tp": 207,
+    "fp": 0,
+    "fn": 12,
+    "precision": 1.0,
+    "recall": 0.9452,
+    "f1": 0.9718,
+    "velocity_ok": 207,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 102.7,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9718,
+    "best_fixed_f1": 0.9645,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D0",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D2"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 1
+      }
+    ],
+    "bass": {
+      "demo": 96,
+      "mma": 84,
+      "tp": 24,
+      "fp": 60,
+      "fn": 72,
+      "f1": 0.2667,
+      "onset_f1": 0.9333,
+      "pc_accuracy": 0.5714,
+      "velocity_ok_pct": 100.0,
+      "duration_mae": 80.0
+    },
+    "chords": {
+      "Piano": {
+        "demo": 24,
+        "mma": 12,
+        "matched": 12,
+        "onset_f1": 0.6667,
+        "pc_jaccard": 0.9792,
+        "pc_exact_pct": 91.7
+      },
+      "Harmony": {
+        "demo": 96,
+        "mma": 96,
+        "matched": 96,
+        "onset_f1": 1.0,
+        "pc_jaccard": 0.3984,
+        "pc_exact_pct": 9.4
+      }
+    },
+    "style": "Funky",
+    "demoFile": "Blues-Funky.mid",
+    "tempo": 105,
+    "bars": 12,
+    "pickup": 0,
+    "groove": "Blues-Funky",
+    "key": "E",
+    "transpose": 7
+  },
+  {
+    "demo": 456,
+    "mma": 433,
+    "tp": 433,
+    "fp": 0,
+    "fn": 23,
+    "precision": 1.0,
+    "recall": 0.9496,
+    "f1": 0.9741,
+    "velocity_ok": 433,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 108.3,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9741,
+    "best_fixed_f1": 0.9662,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D1",
+      "D0",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D1"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      }
+    ],
+    "bass": {
+      "demo": 53,
+      "mma": 48,
+      "tp": 0,
+      "fp": 48,
+      "fn": 53,
+      "f1": 0.0,
+      "onset_f1": 0.9505,
+      "pc_accuracy": 0.5,
+      "velocity_ok_pct": 0.0,
+      "duration_mae": null
+    },
+    "chords": {
+      "Piano": {
+        "demo": 72,
+        "mma": 48,
+        "matched": 36,
+        "onset_f1": 0.6,
+        "pc_jaccard": 0.7778,
+        "pc_exact_pct": 44.4
+      },
+      "Harmony": {
+        "demo": 48,
+        "mma": 72,
+        "matched": 36,
+        "onset_f1": 0.6,
+        "pc_jaccard": 0.9583,
+        "pc_exact_pct": 83.3
+      }
+    },
+    "style": "Gospel",
+    "demoFile": "Blues-Gospel.mid",
+    "tempo": 200,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Blues-Gospel",
+    "key": "F",
+    "transpose": 8
+  },
+  {
+    "demo": 232,
+    "mma": 223,
+    "tp": 223,
+    "fp": 0,
+    "fn": 9,
+    "precision": 1.0,
+    "recall": 0.9612,
+    "f1": 0.9802,
+    "velocity_ok": 214,
+    "velocity_ok_pct": 96.0,
+    "duration_mae": 33.9,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9802,
+    "best_fixed_f1": 0.6972,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D9",
+      "D9",
+      "D9",
+      "D8",
+      "D0",
+      "D5",
+      "D5",
+      "D5",
+      "D5",
+      "D5",
+      "D5",
+      "D1"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "plain",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      }
+    ],
+    "bass": {
+      "demo": 60,
+      "mma": 48,
+      "tp": 12,
+      "fp": 36,
+      "fn": 48,
+      "f1": 0.2222,
+      "onset_f1": 0.8889,
+      "pc_accuracy": 0.25,
+      "velocity_ok_pct": 100.0,
+      "duration_mae": 0.0
+    },
+    "chords": {
+      "Piano": {
+        "demo": 12,
+        "mma": 12,
+        "matched": 12,
+        "onset_f1": 1.0,
+        "pc_jaccard": 0.9792,
+        "pc_exact_pct": 91.7
+      },
+      "Harmony": {
+        "demo": 60,
+        "mma": 36,
+        "matched": 36,
+        "onset_f1": 0.75,
+        "pc_jaccard": 0.5347,
+        "pc_exact_pct": 13.9
+      }
+    },
+    "style": "Lucille",
+    "demoFile": "Blues-Lucille.mid",
+    "tempo": 75,
+    "bars": 12,
+    "pickup": 0,
+    "groove": "Blues-Lucille",
+    "key": "Bb",
+    "transpose": 1
+  },
+  {
+    "demo": 198,
+    "mma": 187,
+    "tp": 187,
+    "fp": 0,
+    "fn": 11,
+    "precision": 1.0,
+    "recall": 0.9444,
+    "f1": 0.9714,
+    "velocity_ok": 187,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 9.4,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9714,
+    "best_fixed_f1": 0.7143,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D5",
+      "D5",
+      "D5",
+      "D4",
+      "D0",
+      "D2",
+      "D2",
+      "D2",
+      "D2",
+      "D2",
+      "D2",
+      "D1"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      }
+    ],
+    "bass": {
+      "demo": 66,
+      "mma": 48,
+      "tp": 48,
+      "fp": 0,
+      "fn": 18,
+      "f1": 0.8421,
+      "onset_f1": 0.8421,
+      "pc_accuracy": 1.0,
+      "velocity_ok_pct": 100.0,
+      "duration_mae": 25.7
+    },
+    "chords": {
+      "Piano": {
+        "demo": 12,
+        "mma": 12,
+        "matched": 12,
+        "onset_f1": 1.0,
+        "pc_jaccard": 0.9792,
+        "pc_exact_pct": 91.7
+      },
+      "Harmony": {
+        "demo": 42,
+        "mma": 24,
+        "matched": 24,
+        "onset_f1": 0.7273,
+        "pc_jaccard": 0.8958,
+        "pc_exact_pct": 58.3
+      }
+    },
+    "style": "Mo-Slo",
+    "demoFile": "Blues-Mo-Slo.mid",
+    "tempo": 40,
+    "bars": 12,
+    "pickup": 0,
+    "groove": "Blues-MoSlo",
+    "key": "B",
+    "transpose": 2
+  },
+  {
+    "demo": 175,
+    "mma": 165,
+    "tp": 165,
+    "fp": 0,
+    "fn": 10,
+    "precision": 1.0,
+    "recall": 0.9429,
+    "f1": 0.9706,
+    "velocity_ok": 165,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 89.5,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9706,
+    "best_fixed_f1": 0.7493,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D5",
+      "D5",
+      "D5",
+      "D6",
+      "D0",
+      "D4",
+      "D4",
+      "D4",
+      "D4",
+      "D4",
+      "D4",
+      "D3"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 2
+      }
+    ],
+    "bass": {
+      "demo": 80,
+      "mma": 72,
+      "tp": 20,
+      "fp": 52,
+      "fn": 60,
+      "f1": 0.2632,
+      "onset_f1": 0.7368,
+      "pc_accuracy": 0.3571,
+      "velocity_ok_pct": 80.0,
+      "duration_mae": 40.0
+    },
+    "chords": {
+      "Piano": {
+        "demo": 53,
+        "mma": 48,
+        "matched": 30,
+        "onset_f1": 0.5941,
+        "pc_jaccard": 0.6762,
+        "pc_exact_pct": 53.3
+      },
+      "Harmony": {
+        "demo": 53,
+        "mma": 60,
+        "matched": 38,
+        "onset_f1": 0.6726,
+        "pc_jaccard": 0.4314,
+        "pc_exact_pct": 5.3
+      }
+    },
+    "style": "Muddy",
+    "demoFile": "Blues-Muddy.mid",
+    "tempo": 75,
+    "bars": 12,
+    "pickup": 0,
+    "groove": "Blues-Muddy",
+    "key": "D",
+    "transpose": 5
+  },
+  {
+    "demo": 236,
+    "mma": 225,
+    "tp": 225,
+    "fp": 0,
+    "fn": 11,
+    "precision": 1.0,
+    "recall": 0.9534,
+    "f1": 0.9761,
+    "velocity_ok": 225,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 228.7,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9761,
+    "best_fixed_f1": 0.9115,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D0",
+      "D2",
+      "D2",
+      "D2",
+      "D2",
+      "D2",
+      "D2",
+      "D2",
+      "D2",
+      "D2",
+      "D2",
+      "D1"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      }
+    ],
+    "bass": {
+      "demo": 60,
+      "mma": 48,
+      "tp": 11,
+      "fp": 37,
+      "fn": 49,
+      "f1": 0.2037,
+      "onset_f1": 0.8889,
+      "pc_accuracy": 0.2292,
+      "velocity_ok_pct": 100.0,
+      "duration_mae": 600.0
+    },
+    "chords": {
+      "Piano": {
+        "demo": 72,
+        "mma": 72,
+        "matched": 72,
+        "onset_f1": 1.0,
+        "pc_jaccard": 0.8289,
+        "pc_exact_pct": 54.2
+      },
+      "Harmony": {
+        "demo": 48,
+        "mma": 48,
+        "matched": 12,
+        "onset_f1": 0.25,
+        "pc_jaccard": 0.8472,
+        "pc_exact_pct": 58.3
+      }
+    },
+    "style": "Nola",
+    "demoFile": "Blues-Nola.mid",
+    "tempo": 120,
+    "bars": 12,
+    "pickup": 0,
+    "groove": "Blues-Nola",
+    "key": "G",
+    "transpose": 10
+  },
+  {
+    "demo": 218,
+    "mma": 217,
+    "tp": 217,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9954,
+    "f1": 0.9977,
+    "velocity_ok": 217,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 124.7,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9977,
+    "best_fixed_f1": 0.9862,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D5",
+      "D4",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D7",
+      "D6"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 1
+      }
+    ],
+    "bass": {
+      "demo": 72,
+      "mma": 72,
+      "tp": 0,
+      "fp": 72,
+      "fn": 72,
+      "f1": 0.0,
+      "onset_f1": 0.3333,
+      "pc_accuracy": 0.9167,
+      "velocity_ok_pct": 0.0,
+      "duration_mae": null
+    },
+    "chords": {
+      "Piano": {
+        "demo": 60,
+        "mma": 24,
+        "matched": 12,
+        "onset_f1": 0.2857,
+        "pc_jaccard": 0.7946,
+        "pc_exact_pct": 58.3
+      },
+      "Harmony": {
+        "demo": 168,
+        "mma": 144,
+        "matched": 144,
+        "onset_f1": 0.9231,
+        "pc_jaccard": 0.815,
+        "pc_exact_pct": 45.8
+      }
+    },
+    "style": "Shout",
+    "demoFile": "Blues-Shout.mid",
+    "tempo": 260,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Blues-Shout",
+    "key": "Bb",
+    "transpose": 1
+  },
+  {
+    "demo": 260,
+    "mma": 257,
+    "tp": 253,
+    "fp": 4,
+    "fn": 7,
+    "precision": 0.9844,
+    "recall": 0.9731,
+    "f1": 0.9787,
+    "velocity_ok": 253,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 109.9,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9787,
+    "best_fixed_f1": 0.957,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D9",
+      "D9",
+      "D9",
+      "D10",
+      "D4",
+      "D9",
+      "D10",
+      "D7",
+      "D9",
+      "D9",
+      "D9",
+      "D1"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 8
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 2
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 8
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 5
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 7
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      }
+    ],
+    "bass": {
+      "demo": 52,
+      "mma": 24,
+      "tp": 12,
+      "fp": 12,
+      "fn": 40,
+      "f1": 0.3158,
+      "onset_f1": 0.3684,
+      "pc_accuracy": 0.8571,
+      "velocity_ok_pct": 100.0,
+      "duration_mae": 306.7
+    },
+    "chords": {
+      "Piano": {
+        "demo": 24,
+        "mma": 12,
+        "matched": 12,
+        "onset_f1": 0.6667,
+        "pc_jaccard": 0.9792,
+        "pc_exact_pct": 91.7
+      },
+      "Harmony": {
+        "demo": 49,
+        "mma": 48,
+        "matched": 22,
+        "onset_f1": 0.4536,
+        "pc_jaccard": 0.8295,
+        "pc_exact_pct": 63.6
+      }
+    },
+    "style": "Slo-Mo",
+    "demoFile": "Blues-Slo-Mo.mid",
+    "tempo": 40,
+    "bars": 12,
+    "pickup": 0,
+    "groove": "Blues-SloMo",
+    "key": "A",
+    "transpose": 0
+  },
+  {
+    "demo": 180,
+    "mma": 168,
+    "tp": 168,
+    "fp": 0,
+    "fn": 12,
+    "precision": 1.0,
+    "recall": 0.9333,
+    "f1": 0.9655,
+    "velocity_ok": 168,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 104.3,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9655,
+    "best_fixed_f1": 0.9368,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D0",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D3",
+      "D2"
+    ],
+    "best_plan": [
+      {
+        "fam": "plain",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "plain",
+        "pos": "last",
+        "var": "",
+        "idx": 1
+      }
+    ],
+    "bass": {
+      "demo": 66,
+      "mma": 48,
+      "tp": 10,
+      "fp": 38,
+      "fn": 56,
+      "f1": 0.1754,
+      "onset_f1": 0.8421,
+      "pc_accuracy": 0.25,
+      "velocity_ok_pct": 100.0,
+      "duration_mae": 51.0
+    },
+    "chords": {
+      "Piano": {
+        "demo": 96,
+        "mma": 96,
+        "matched": 96,
+        "onset_f1": 1.0,
+        "pc_jaccard": 0.8869,
+        "pc_exact_pct": 75.0
+      },
+      "Harmony": {
+        "demo": 24,
+        "mma": 24,
+        "matched": 24,
+        "onset_f1": 1.0,
+        "pc_jaccard": 0.8036,
+        "pc_exact_pct": 41.7
+      }
+    },
+    "style": "Stax",
+    "demoFile": "Blues-Stax.mid",
+    "tempo": 90,
+    "bars": 12,
+    "pickup": 0,
+    "groove": "Blues-Stax",
+    "key": "Db",
+    "transpose": 4
+  },
+  {
+    "demo": 303,
+    "mma": 279,
+    "tp": 279,
+    "fp": 0,
+    "fn": 24,
+    "precision": 1.0,
+    "recall": 0.9208,
+    "f1": 0.9588,
+    "velocity_ok": 279,
+    "velocity_ok_pct": 100.0,
+    "duration_mae": 15.4,
+    "demo_plan_used": true,
+    "oracle_f1": 0.9588,
+    "best_fixed_f1": 0.9239,
+    "plan_match": 1.0,
+    "best_seq": [
+      "D5",
+      "D9",
+      "D9",
+      "D8",
+      "D8",
+      "D9",
+      "D8",
+      "D8",
+      "D9",
+      "D9",
+      "D9",
+      "D6",
+      "D5",
+      "D8",
+      "D9",
+      "D8",
+      "D8",
+      "D9",
+      "D9",
+      "D9",
+      "D8",
+      "D9",
+      "D8",
+      "D6"
+    ],
+    "best_plan": [
+      {
+        "fam": "p",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "first",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 1
+      },
+      {
+        "fam": "p",
+        "pos": "middle",
+        "var": "",
+        "idx": 0
+      },
+      {
+        "fam": "p",
+        "pos": "last",
+        "var": "",
+        "idx": 0
+      }
+    ],
+    "bass": {
+      "demo": 96,
+      "mma": 72,
+      "tp": 22,
+      "fp": 50,
+      "fn": 74,
+      "f1": 0.2619,
+      "onset_f1": 0.8571,
+      "pc_accuracy": 0.3056,
+      "velocity_ok_pct": 100.0,
+      "duration_mae": 40.0
+    },
+    "chords": {
+      "Piano": {
+        "demo": 24,
+        "mma": 24,
+        "matched": 24,
+        "onset_f1": 1.0,
+        "pc_jaccard": 0.9077,
+        "pc_exact_pct": 83.3
+      },
+      "Harmony": {
+        "demo": 96,
+        "mma": 96,
+        "matched": 84,
+        "onset_f1": 0.875,
+        "pc_jaccard": 0.8048,
+        "pc_exact_pct": 39.3
+      }
+    },
+    "style": "Texas Rock",
+    "demoFile": "Blues-Texas Rock.mid",
+    "tempo": 120,
+    "bars": 24,
+    "pickup": 0,
+    "groove": "Blues-TexasRock",
+    "key": "A",
+    "transpose": 0
+  }
+]

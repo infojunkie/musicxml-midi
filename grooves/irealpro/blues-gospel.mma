@@ -1,0 +1,103 @@
+// iReal Pro style: Blues / Gospel
+// Internal class: BluesGospel
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4A' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families plain; 4 usable variants.
+// 24-bar plan (demo-derived): plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0 plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 24
+Tempo 120
+
+Drum Define N36ED0 1 480t 127 ; 3 800t 127
+Drum Define N57ED0 1 1760t 96
+Drum Define N40ED0 2 1280t 80 ; 2.6667 960t 33 ; 3.6667 480t 24 ; 4 320t 70 ; 4.6667 1t 80
+Drum Define N44ED0 2 1280t 80 ; 4 320t 80
+Drum Define N53ED0 2 1280t 76 ; 2.6667 960t 46 ; 3 800t 36 ; 3.6667 480t 36 ; 4 320t 82
+Drum Define N54ED0 2 1280t 80 ; 4 320t 80
+Drum Define N36ED1 1 480t 127 ; 3 800t 127
+Drum Define N53ED1 1 1760t 36 ; 2 1280t 76 ; 2.6667 960t 46 ; 3 800t 36 ; 3.6667 480t 36 ; 4 320t 82
+Drum Define N54ED1 1 1760t 6 ; 2 1280t 80 ; 3 800t 6 ; 4 320t 80
+Drum Define N40ED1 2 1120t 80 ; 2.6667 960t 46 ; 3.6667 480t 45 ; 4 320t 63 ; 4.3333 160t 91
+Drum Define N44ED1 2 1280t 80 ; 4 320t 80
+Drum Define N36ED2 1 480t 127 ; 3 800t 127
+Drum Define N53ED2 1 1760t 36 ; 2 1280t 76 ; 2.6667 960t 46 ; 3 800t 36 ; 3.6667 480t 36 ; 4 320t 82
+Drum Define N54ED2 1 1760t 6 ; 2 1280t 80 ; 3 800t 6 ; 4 320t 80
+Drum Define N40ED2 1.6667 1440t 58 ; 2 1280t 92 ; 2.6667 960t 68 ; 3 800t 102 ; 3.6667 480t 78 ; 4 320t 112
+Drum Define N44ED2 2 1280t 80 ; 4 320t 80
+Drum Define N36ED3 1 480t 127 ; 3 800t 127
+Drum Define N53ED3 1 1760t 36 ; 2 1280t 76 ; 2.6667 960t 46 ; 3 800t 36 ; 3.6667 480t 36 ; 4 320t 82
+Drum Define N54ED3 1 1760t 6 ; 2 1280t 80 ; 3 800t 6 ; 4 320t 80
+Drum Define N40ED3 2 1280t 80 ; 2.6667 960t 46 ; 3.6667 480t 10 ; 4 320t 70
+Drum Define N44ED3 2 1280t 80 ; 4 320t 80
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED1 N36ED0 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED3 N36ED1
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED1 N40ED0 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED3 N40ED1
+End
+
+Begin Drum-N44
+    Tone 44
+    Articulate 100
+    Sequence N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED1 N44ED0 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED3 N44ED1
+End
+
+Begin Drum-N53
+    Tone 53
+    Articulate 100
+    Sequence N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED1 N53ED0 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED3 N53ED1
+End
+
+Begin Drum-N54
+    Tone 54
+    Articulate 100
+    Sequence N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED1 N54ED0 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED3 N54ED1
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence z z z z z z z z z z z z N57ED0 z z z z z z z z z z z
+End
+
+Chord Define C1 1.9917 484t 100 ; 3.6542 486t 90
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1 800t 103 ; 3 640t 103 ; 4.6667 160t 103
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 640t 1+ 117 ; 3 640t 1+ 117
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Blues-Gospel  iReal Pro Blues: Gospel

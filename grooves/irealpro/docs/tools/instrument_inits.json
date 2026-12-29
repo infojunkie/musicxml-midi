@@ -1,0 +1,1019 @@
+{
+  "JazzAfro128Bass": [
+    "FUN_10009e480"
+  ],
+  "JazzAfro128Harmony": [
+    "FUN_1000c9420"
+  ],
+  "JazzAfro128Drums": [
+    "FUN_1000b3720"
+  ],
+  "JazzBalladDoubleTimeFeelBass": [
+    "FUN_100098e70"
+  ],
+  "JazzBalladDoubleTimeFeelHarmony": [
+    "FUN_1000c3c90"
+  ],
+  "JazzBalladDoubleTimeFeelDrums": [
+    "FUN_1000ae530"
+  ],
+  "JazzBalladEvenBass": [
+    "FUN_1000a3b40"
+  ],
+  "JazzBalladEvenHarmony": [
+    "FUN_1000cfd70"
+  ],
+  "JazzBalladEvenDrums": [
+    "FUN_1000b90d0"
+  ],
+  "JazzBalladMelodicBass": [
+    "FUN_1000a3b40"
+  ],
+  "JazzBalladMelodicHarmony": [
+    "FUN_10009f880"
+  ],
+  "JazzBalladMelodicDrums": [
+    "FUN_1000b90d0"
+  ],
+  "JazzBalladSwingBass": [
+    "FUN_100082ed0"
+  ],
+  "JazzBalladSwingHarmony": [
+    "FUN_1000affd0"
+  ],
+  "JazzBalladSwingDrums": [
+    "FUN_10009bbc0"
+  ],
+  "JazzBlueNoteBass": [
+    "FUN_1000ee460"
+  ],
+  "JazzBlueNoteHarmony": [
+    "FUN_1000ab8e0"
+  ],
+  "JazzBlueNoteDrums": [
+    "FUN_100095de0"
+  ],
+  "JazzBossaNovaBass": [
+    "FUN_1000d4820"
+  ],
+  "JazzBossaNovaHarmony": [
+    "FUN_10008feb0"
+  ],
+  "JazzBossaNovaDrums": [
+    "FUN_1000e9fb0"
+  ],
+  "JazzBossaSwingBass": [
+    "FUN_1000d0bd0"
+  ],
+  "JazzBossaSwingHarmony": [
+    "FUN_100089ad0"
+  ],
+  "JazzBossaSwingDrums": [
+    "FUN_1000e4bd0"
+  ],
+  "JazzDooDooCatsBass": [
+    "FUN_1000ad960"
+  ],
+  "JazzDooDooCatsHarmony": [
+    "FUN_1000e02f0"
+  ],
+  "JazzDooDooCatsDrums": [
+    "FUN_1000cd260"
+  ],
+  "JazzEven16thsBass": [
+    "FUN_1000a7b40"
+  ],
+  "JazzEven16thsHarmony": [
+    "FUN_1000d2500"
+  ],
+  "JazzEven16thsDrums": [
+    "FUN_1000bccc0"
+  ],
+  "JazzEven8thsBass": [
+    "FUN_1000b1390"
+  ],
+  "JazzEven8thsHarmony": [
+    "FUN_1000db860"
+  ],
+  "JazzEven8thsDrums": [
+    "FUN_1000c79e0"
+  ],
+  "JazzEven8thsOpenBass": [
+    "FUN_1000ac940"
+  ],
+  "JazzEven8thsOpenHarmony": [
+    "FUN_1000d7230"
+  ],
+  "JazzEven8thsOpenDrums": [
+    "FUN_1000c1fa0"
+  ],
+  "JazzGuitarTrioBass": [
+    "FUN_1000c56f0"
+  ],
+  "JazzGuitarTrioHarmony": [
+    "FUN_1000a31d0"
+  ],
+  "JazzGuitarTrioDrums": [
+    "FUN_1000da110"
+  ],
+  "JazzGypsyJazzBass": [
+    "FUN_1000e1c50"
+  ],
+  "JazzGypsyJazzHarmony": [
+    "FUN_10009f240"
+  ],
+  "JazzGypsyJazzDrums": [
+    "FUN_100086ae0"
+  ],
+  "JazzLatinBass": [
+    "FUN_1000dd450"
+  ],
+  "JazzLatinHarmony": [
+    "FUN_10009a8a0"
+  ],
+  "JazzLatinDrums": [
+    "FUN_1000821a0"
+  ],
+  "JazzLatinSwingBass": [
+    "FUN_1000d8270"
+  ],
+  "JazzLatinSwingHarmony": [
+    "FUN_100094b80"
+  ],
+  "JazzLatinSwingDrums": [
+    "FUN_1000ecb30"
+  ],
+  "JazzLongNotesBass": [
+    "FUN_1000e91d0"
+  ],
+  "JazzLongNotesHarmony": [
+    "FUN_1000a4fe0"
+  ],
+  "JazzLongNotesHarmony2": [
+    "FUN_1000ba380"
+  ],
+  "JazzLongNotesDrums": [
+    "FUN_10008e470"
+  ],
+  "JazzMediumSwingBass": [
+    "FUN_100088ef0"
+  ],
+  "JazzMediumSwingHarmony": [
+    "FUN_1000b56a0"
+  ],
+  "JazzMediumSwingDrums": [
+    "FUN_1000a0750"
+  ],
+  "JazzMediumUpSwingBass": [
+    "FUN_1000c56f0"
+  ],
+  "JazzMediumUpSwingHarmony": [
+    "FUN_1000eeb90"
+  ],
+  "JazzMediumUpSwingDrums": [
+    "FUN_1000da110"
+  ],
+  "JazzMediumUpSwing2Bass": [
+    "FUN_1000c02f0"
+  ],
+  "JazzMediumUpSwing2Harmony": [
+    "FUN_1000eaa70"
+  ],
+  "JazzMediumUpSwing2Drums": [
+    "FUN_1000d5520"
+  ],
+  "JazzNewOrleansSwingBass": [
+    "FUN_1000bbb90"
+  ],
+  "JazzNewOrleansSwingHarmony": [
+    "FUN_1000e5440"
+  ],
+  "JazzNewOrleansSwingDrums": [
+    "FUN_1000d1350"
+  ],
+  "JazzProSwingMediumUpBass": [
+    "FUN_10009af70"
+  ],
+  "JazzProSwingMediumUpHarmony": [
+    "FUN_1000c50e0"
+  ],
+  "JazzProSwingMediumUpDrums": [
+    "FUN_1000afb90"
+  ],
+  "JazzProSwingTwoFourBass": [
+    "FUN_100095420"
+  ],
+  "JazzProSwingTwoFourHarmony": [
+    "FUN_1000eeb90"
+  ],
+  "JazzProSwingTwoFourDrums": [
+    "FUN_1000ab560"
+  ],
+  "JazzSecondLineBass": [
+    "FUN_1000b66e0"
+  ],
+  "JazzSecondLineHarmony": [
+    "FUN_1000e0a30"
+  ],
+  "JazzSecondLineDrums": [
+    "FUN_1000cde40"
+  ],
+  "JazzSlowSwingBass": [
+    "FUN_1000b20a0"
+  ],
+  "JazzSlowSwingHarmony": [
+    "FUN_1000dbc00"
+  ],
+  "JazzSlowSwingDrums": [
+    "FUN_1000c8e10"
+  ],
+  "JazzSwingTwoFourBass": [
+    "FUN_1000ad960"
+  ],
+  "JazzSwingTwoFourHarmony": [
+    "FUN_1000eeb90"
+  ],
+  "JazzSwingTwoFourDrums": [
+    "FUN_1000c3420"
+  ],
+  "JazzTradJazzBass": [
+    "FUN_1000922e0"
+  ],
+  "JazzTradJazzHarmony": [
+    "FUN_1000be6b0"
+  ],
+  "JazzTradJazzDrums": [
+    "FUN_1000a9170"
+  ],
+  "JazzUpTempoSwingBass": [
+    "FUN_10008b6e0"
+  ],
+  "JazzUpTempoSwingHarmony": [
+    "FUN_1000b8e90"
+  ],
+  "JazzUpTempoSwingDrums": [
+    "FUN_1000a38f0"
+  ],
+  "JazzUpTempoSwing2Bass": [
+    "FUN_100087140"
+  ],
+  "JazzUpTempoSwing2Harmony": [
+    "FUN_1000b4770"
+  ],
+  "JazzUpTempoSwing2Drums": [
+    "FUN_10009f440"
+  ],
+  "PopBluegrassBass": [
+    "FUN_1000b9f50"
+  ],
+  "PopBluegrassHarmony": [
+    "FUN_1000e45d0"
+  ],
+  "PopBluegrassHarmony2": [
+    "FUN_100088d40"
+  ],
+  "PopBluegrassDrums": [
+    "FUN_1000d07a0"
+  ],
+  "PopCountryBass": [
+    "FUN_1000cc4b0"
+  ],
+  "PopCountryHarmony": [
+    "FUN_100083d10"
+  ],
+  "PopCountryHarmony2": [
+    "FUN_10009ca30"
+  ],
+  "PopCountryDrums": [
+    "FUN_1000df200"
+  ],
+  "PopDiscoBass": [
+    "FUN_1000daff0"
+  ],
+  "PopDiscoHarmony": [
+    "FUN_100097010"
+  ],
+  "PopDiscoDrums": [
+    "FUN_1000ef5f0"
+  ],
+  "PopFunkBass": [
+    "FUN_1000d6810"
+  ],
+  "PopFunkHarmony": [
+    "FUN_100090d00"
+  ],
+  "PopFunkHarmony2": [
+    "FUN_1000a71d0"
+  ],
+  "PopFunkDrums": [
+    "FUN_1000eb2c0"
+  ],
+  "PopGlamFunkBass": [
+    "FUN_1000e5f50"
+  ],
+  "PopGlamFunkHarmony": [
+    "FUN_1000a2350"
+  ],
+  "PopGlamFunkDrums": [
+    "FUN_10008a670"
+  ],
+  "PopHouseBass": [
+    "FUN_1000e1160"
+  ],
+  "PopHouseHarmony": [
+    "FUN_10009e970"
+  ],
+  "PopHouseDrums": [
+    "FUN_1000855a0"
+  ],
+  "PopReggaeBass": [
+    "FUN_1000dc2c0"
+  ],
+  "PopReggaeHarmony": [
+    "FUN_100099660"
+  ],
+  "PopReggaeHarmony2": [
+    "FUN_1000ae970"
+  ],
+  "PopReggaeDrums": [
+    "FUN_100080cd0"
+  ],
+  "PopRnBBass": [
+    "FUN_1000ebf70"
+  ],
+  "PopRnBHarmony": [
+    "FUN_1000a9460"
+  ],
+  "PopRnBDrums": [
+    "FUN_100092800"
+  ],
+  "PopRockBass": [
+    "FUN_1000e86d0"
+  ],
+  "PopRockHarmony": [
+    "FUN_1000a4010"
+  ],
+  "PopRockHarmony2": [
+    "FUN_1000b9690"
+  ],
+  "PopRockDrums": [
+    "FUN_10008cfd0"
+  ],
+  "PopRock128Bass": [
+    "FUN_100087fc0"
+  ],
+  "PopRock128Harmony": [
+    "FUN_1000b4a40"
+  ],
+  "PopRock128Harmony2": [
+    "FUN_1000cb810"
+  ],
+  "PopRock128Drums": [
+    "FUN_10009fa80"
+  ],
+  "PopShuffleBass": [
+    "FUN_10009be10"
+  ],
+  "PopShuffleHarmony": [
+    "FUN_1000bfda0"
+  ],
+  "PopShuffleHarmony2": [
+    "FUN_1000d4d60"
+  ],
+  "PopShuffleDrums": [
+    "FUN_1000c1b60"
+  ],
+  "PopSlowRockBass": [
+    "FUN_1000a6690"
+  ],
+  "PopSlowRockHarmony": [
+    "FUN_1000d0de0"
+  ],
+  "PopSlowRockHarmony2": [
+    "FUN_1000e4db0"
+  ],
+  "PopSlowRockDrums": [
+    "FUN_1000badd0"
+  ],
+  "PopSmoothBass": [
+    "FUN_1000b5fc0"
+  ],
+  "PopSmoothHarmony": [
+    "FUN_1000e05c0"
+  ],
+  "PopSmoothDrums": [
+    "FUN_1000cd600"
+  ],
+  "PopSoulBass": [
+    "FUN_1000b1970"
+  ],
+  "PopSoulHarmony": [
+    "FUN_1000dba30"
+  ],
+  "PopSoulDrums": [
+    "FUN_1000c7e60"
+  ],
+  "PopVirtualFunkBass": [
+    "FUN_1000acf20"
+  ],
+  "PopVirtualFunkHarmony": [
+    "FUN_1000d7400"
+  ],
+  "PopVirtualFunkDrums": [
+    "FUN_1000c2420"
+  ],
+  "LatinArgentinaTangoBass": [
+    "FUN_10008fa80"
+  ],
+  "LatinArgentinaTangoHarmony": [
+    "FUN_1000ba950"
+  ],
+  "LatinArgentinaTangoDrums": [
+    "FUN_1000a5c40"
+  ],
+  "LatinBrazilBossaAcousticBass": [
+    "FUN_1000895d0"
+  ],
+  "LatinBrazilBossaAcousticHarmony": [
+    "FUN_1000b5bf0"
+  ],
+  "LatinBrazilBossaAcousticDrums": [
+    "FUN_1000a1650"
+  ],
+  "LatinBrazilBossaElectricBass": [
+    "FUN_1000840e0"
+  ],
+  "LatinBrazilBossaElectricHarmony": [
+    "FUN_1000b11e0"
+  ],
+  "LatinBrazilBossaElectricDrums": [
+    "FUN_10009d390"
+  ],
+  "LatinBrazilSambaBass": [
+    "FUN_1000f04f0"
+  ],
+  "LatinBrazilSambaHarmony": [
+    "FUN_1000ac5a0"
+  ],
+  "LatinBrazilSambaDrums": [
+    "FUN_1000976d0"
+  ],
+  "LatinCubaBoleroBass": [
+    "FUN_100091960"
+  ],
+  "LatinCubaBoleroHarmony": [
+    "FUN_1000b7530"
+  ],
+  "LatinCubaBoleroDrums": [
+    "FUN_1000bf610"
+  ],
+  "LatinCubaChaChaChaBass": [
+    "FUN_100086610"
+  ],
+  "LatinCubaChaChaChaHarmony": [
+    "FUN_1000b3e60"
+  ],
+  "LatinCubaChaChaChaDrums": [
+    "FUN_10009ec70"
+  ],
+  "LatinCubaSonMontuno23Bass": [
+    "FUN_1000814c0"
+  ],
+  "LatinCubaSonMontuno23Harmony": [
+    "FUN_1000af7d0"
+  ],
+  "LatinCubaSonMontuno23Harmony2": [
+    "FUN_1000c45c0"
+  ],
+  "LatinCubaSonMontuno23Drums": [
+    "FUN_100099e30"
+  ],
+  "LatinCubaSonMontuno32Bass": [
+    "FUN_100094030"
+  ],
+  "LatinCubaSonMontuno32Harmony": [
+    "FUN_1000bf220"
+  ],
+  "LatinCubaSonMontuno32Harmony2": [
+    "FUN_1000d3fd0"
+  ],
+  "LatinCubaSonMontuno32Drums": [
+    "FUN_1000aa3c0"
+  ],
+  "RnBSoulBalladBass": [
+    "FUN_1000bd4b0"
+  ],
+  "RnBSoulBalladHarmony": [
+    "FUN_1000e7a90"
+  ],
+  "RnBSoulBalladDrums": [
+    "FUN_1000d2700"
+  ],
+  "RnBSoulFunkFreakBass": [
+    "FUN_1000b7750"
+  ],
+  "RnBSoulFunkFreakHarmony": [
+    "FUN_1000e2b40"
+  ],
+  "RnBSoulFunkFreakHarmony2": [
+    "FUN_100086cc0"
+  ],
+  "RnBSoulFunkFreakDrums": [
+    "FUN_1000cf6b0"
+  ],
+  "RnBSoulFunkGetawayBass": [
+    "FUN_1000ca480"
+  ],
+  "RnBSoulFunkGetawayHarmony": [
+    "FUN_1000827d0"
+  ],
+  "RnBSoulFunkGetawayHarmony2": [
+    "FUN_10009aa70"
+  ],
+  "RnBSoulFunkGetawayDrums": [
+    "FUN_1000dd8b0"
+  ],
+  "RnBSoulFunkVirtualityBass": [
+    "FUN_1000d8400"
+  ],
+  "RnBSoulFunkVirtualityHarmony": [
+    "FUN_100094d80"
+  ],
+  "RnBSoulFunkVirtualityHarmony2": [
+    "FUN_1000aae30"
+  ],
+  "RnBSoulFunkVirtualityDrums": [
+    "FUN_1000ecd10"
+  ],
+  "RnBSoulSeptemberBass": [
+    "FUN_1000e94d0"
+  ],
+  "RnBSoulSeptemberHarmony": [
+    "FUN_1000a51b0"
+  ],
+  "RnBSoulSeptemberDrums": [
+    "FUN_10008ea50"
+  ],
+  "BluesChicagoShuffleBass": [
+    "FUN_1000935c0"
+  ],
+  "BluesChicagoShuffleHarmony": [
+    "FUN_1000bea90"
+  ],
+  "BluesChicagoShuffleHarmony2": [
+    "FUN_1000d37f0"
+  ],
+  "BluesChicagoShuffleDrums": [
+    "FUN_1000a9760"
+  ],
+  "BluesFlatTireBass": [
+    "FUN_1000a42c0"
+  ],
+  "BluesFlatTireHarmony": [
+    "FUN_1000cff40"
+  ],
+  "BluesFlatTireHarmony2": [
+    "FUN_1000e3700"
+  ],
+  "BluesFlatTireDrums": [
+    "FUN_1000b9890"
+  ],
+  "BluesFunkyBass": [
+    "FUN_1000b4bf0"
+  ],
+  "BluesFunkyHarmony": [
+    "FUN_1000de2d0"
+  ],
+  "BluesFunkyHarmony2": [
+    "FUN_1000836e0"
+  ],
+  "BluesFunkyDrums": [
+    "FUN_1000cba10"
+  ],
+  "BluesGospelBass": [
+    "FUN_1000c5390"
+  ],
+  "BluesGospelHarmony": [
+    "FUN_1000ee950"
+  ],
+  "BluesGospelHarmony2": [
+    "FUN_1000965f0"
+  ],
+  "BluesGospelDrums": [
+    "FUN_1000d9ea0"
+  ],
+  "BluesLucilleBass": [
+    "FUN_1000d4f10"
+  ],
+  "BluesLucilleHarmony": [
+    "FUN_100090330"
+  ],
+  "BluesLucilleHarmony2": [
+    "FUN_1000a6ad0"
+  ],
+  "BluesLucilleDrums": [
+    "FUN_1000ea630"
+  ],
+  "BluesMoSloBass": [
+    "FUN_1000e4f60"
+  ],
+  "BluesMoSloHarmony": [
+    "FUN_1000a1df0"
+  ],
+  "BluesMoSloHarmony2": [
+    "FUN_1000b6530"
+  ],
+  "BluesMoSloDrums": [
+    "FUN_100089d20"
+  ],
+  "BluesMuddyBass": [
+    "FUN_1000845b0"
+  ],
+  "BluesMuddyHarmony": [
+    "FUN_1000b1da0"
+  ],
+  "BluesMuddyHarmony2": [
+    "FUN_1000c8aa0"
+  ],
+  "BluesMuddyDrums": [
+    "FUN_10009de40"
+  ],
+  "BluesNolaBass": [
+    "FUN_100098660"
+  ],
+  "BluesNolaHarmony": [
+    "FUN_1000c3200"
+  ],
+  "BluesNolaHarmony2": [
+    "FUN_1000d76f0"
+  ],
+  "BluesNolaDrums": [
+    "FUN_1000ad530"
+  ],
+  "BluesShoutBass": [
+    "FUN_1000a8290"
+  ],
+  "BluesShoutHarmony": [
+    "FUN_1000d2e10"
+  ],
+  "BluesShoutHarmony2": [
+    "FUN_1000e7d80"
+  ],
+  "BluesShoutDrums": [
+    "FUN_1000bdcc0"
+  ],
+  "BluesSloMoBass": [
+    "FUN_1000b89b0"
+  ],
+  "BluesSloMoHarmony": [
+    "FUN_1000e3050"
+  ],
+  "BluesSloMoHarmony2": [
+    "FUN_100086f90"
+  ],
+  "BluesSloMoDrums": [
+    "FUN_1000cfb00"
+  ],
+  "BluesStaxBass": [
+    "FUN_1000caa60"
+  ],
+  "BluesStaxHarmony": [
+    "FUN_100082b00"
+  ],
+  "BluesStaxHarmony2": [
+    "FUN_10009adc0"
+  ],
+  "BluesStaxDrums": [
+    "FUN_1000ddb10"
+  ],
+  "BluesTexasRockBass": [
+    "FUN_1000d9440"
+  ],
+  "BluesTexasRockHarmony": [
+    "FUN_100095270"
+  ],
+  "BluesTexasRockHarmony2": [
+    "FUN_1000ab320"
+  ],
+  "BluesTexasRockDrums": [
+    "FUN_1000ed7b0"
+  ],
+  "BrazilianAfoxeBass": [
+    "FUN_10008f4b0"
+  ],
+  "BrazilianAfoxeHarmony": [
+    "FUN_1000ba580"
+  ],
+  "BrazilianAfoxeHarmony2": [
+    "FUN_1000dfd00"
+  ],
+  "BrazilianAfoxeDrums": [
+    "FUN_1000a56c0"
+  ],
+  "BrazilianBaiaoBass": [
+    "FUN_1000b0a80"
+  ],
+  "BrazilianBaiaoHarmony": [
+    "FUN_1000db2e0"
+  ],
+  "BrazilianBaiaoHarmony2": [
+    "FUN_1000f01a0"
+  ],
+  "BrazilianBaiaoDrums": [
+    "FUN_1000c7450"
+  ],
+  "BrazilianBossaBalladBass": [
+    "FUN_1000b7100"
+  ],
+  "BrazilianBossaBalladHarmony": [
+    "FUN_1000e1890"
+  ],
+  "BrazilianBossaBalladHarmony2": [
+    "FUN_1000d6e70"
+  ],
+  "BrazilianBossaBalladDrums": [
+    "FUN_1000c17d0"
+  ],
+  "BrazilianBossaChaBass": [
+    "FUN_1000a76a0"
+  ],
+  "BrazilianBossaChaHarmony": [
+    "FUN_1000d22c0"
+  ],
+  "BrazilianBossaChaHarmony2": [
+    "FUN_1000e7850"
+  ],
+  "BrazilianBossaChaDrums": [
+    "FUN_1000bc9d0"
+  ],
+  "BrazilianBossaNovaBass": [
+    "FUN_1000b7100"
+  ],
+  "BrazilianBossaNovaHarmony": [
+    "FUN_1000e1890"
+  ],
+  "BrazilianBossaNovaHarmony2": [
+    "FUN_1000863f0"
+  ],
+  "BrazilianBossaNovaDrums": [
+    "FUN_1000cef10"
+  ],
+  "BrazilianChoroBass": [
+    "FUN_1000b3b70"
+  ],
+  "BrazilianChoroHarmony": [
+    "FUN_1000dd0b0"
+  ],
+  "BrazilianChoroDrums": [
+    "FUN_1000c9e40"
+  ],
+  "BrazilianMaracatuBass": [
+    "FUN_1000af330"
+  ],
+  "BrazilianMaracatuHarmony": [
+    "FUN_1000d8050"
+  ],
+  "BrazilianMaracatuHarmony2": [
+    "FUN_1000ec650"
+  ],
+  "BrazilianMaracatuDrums": [
+    "FUN_1000c42b0"
+  ],
+  "BrazilianPartidoAltoBass": [
+    "FUN_1000bed40"
+  ],
+  "BrazilianPartidoAltoHarmony": [
+    "FUN_1000e8f80"
+  ],
+  "BrazilianPartidoAltoHarmony2": [
+    "FUN_10008e1d0"
+  ],
+  "BrazilianPartidoAltoDrums": [
+    "FUN_1000d3c00"
+  ],
+  "BrazilianSambaBass": [
+    "FUN_1000d0300"
+  ],
+  "BrazilianSambaHarmony": [
+    "FUN_1000887a0"
+  ],
+  "BrazilianSambaHarmony2": [
+    "FUN_1000a0510"
+  ],
+  "BrazilianSambaDrums": [
+    "FUN_1000e3e60"
+  ],
+  "BrazilianSambaBrushBass": [
+    "FUN_1000d0300"
+  ],
+  "BrazilianSambaBrushHarmony": [
+    "FUN_1000887a0"
+  ],
+  "BrazilianSambaBrushHarmony2": [
+    "FUN_1000a0510"
+  ],
+  "BrazilianSambaBrushDrums": [
+    "FUN_1000dec80"
+  ],
+  "BrazilianSambaFastBass": [
+    "FUN_1000d0300"
+  ],
+  "BrazilianSambaFastHarmony": [
+    "FUN_1000b0650"
+  ],
+  "BrazilianSambaFastHarmony2": [
+    "FUN_1000c6d90"
+  ],
+  "BrazilianSambaFastDrums": [
+    "FUN_1000e3e60"
+  ],
+  "BrazilianSambaFunkBass": [
+    "FUN_100096bd0"
+  ],
+  "BrazilianSambaFunkHarmony": [
+    "FUN_1000c1150"
+  ],
+  "BrazilianSambaFunkHarmony2": [
+    "FUN_1000d6610"
+  ],
+  "BrazilianSambaFunkDrums": [
+    "FUN_1000abdc0"
+  ],
+  "BrazilianSambaPercussionBass": [
+    "FUN_1000d0300"
+  ],
+  "BrazilianSambaPercussionHarmony": [
+    "FUN_1000887a0"
+  ],
+  "BrazilianSambaPercussionHarmony2": [
+    "FUN_1000a0510"
+  ],
+  "BrazilianSambaPercussionDrums": [
+    "FUN_1000a6ee0"
+  ],
+  "BrazilianSambaPopBass": [
+    "FUN_1000e5c70"
+  ],
+  "BrazilianSambaPopHarmony": [
+    "FUN_1000a21d0"
+  ],
+  "BrazilianSambaPopHarmony2": [
+    "FUN_1000b6f00"
+  ],
+  "BrazilianSambaPopDrums": [
+    "FUN_10008a3f0"
+  ],
+  "SalsaCubaAfro68Bass": [
+    "FUN_1000a09a0"
+  ],
+  "SalsaCubaAfro68Harmony": [
+    "FUN_1000ccb50"
+  ],
+  "SalsaCubaAfro68Drums": [
+    "FUN_1000b5910"
+  ],
+  "SalsaCubaBoleroBass": [
+    "FUN_10009cbe0"
+  ],
+  "SalsaCubaBoleroHarmony": [
+    "FUN_1000c71e0"
+  ],
+  "SalsaCubaBoleroDrums": [
+    "FUN_1000b08c0"
+  ],
+  "SalsaCubaChaChaChaBass": [
+    "FUN_1000971c0"
+  ],
+  "SalsaCubaChaChaChaHarmony": [
+    "FUN_1000c1560"
+  ],
+  "SalsaCubaChaChaChaDrums": [
+    "FUN_1000abfc0"
+  ],
+  "SalsaCubaComparsaBass": [
+    "FUN_100090fb0"
+  ],
+  "SalsaCubaComparsaHarmony": [
+    "FUN_1000bc760"
+  ],
+  "SalsaCubaComparsaDrums": [
+    "FUN_1000a73d0"
+  ],
+  "SalsaCubaDanzonBass": [
+    "FUN_1000a2500"
+  ],
+  "SalsaCubaDanzonHarmony": [
+    "FUN_1000dccd0"
+  ],
+  "SalsaCubaDanzonDrums": [
+    "FUN_1000c98c0"
+  ],
+  "SalsaCubaGuajiraBass": [
+    "FUN_1000aec20"
+  ],
+  "SalsaCubaGuajiraHarmony": [
+    "FUN_1000d7e10"
+  ],
+  "SalsaCubaGuajiraDrums": [
+    "FUN_1000c3f90"
+  ],
+  "SalsaCubaGuarachaBass": [
+    "FUN_1000da360"
+  ],
+  "SalsaCubaGuarachaHarmony": [
+    "FUN_100096830"
+  ],
+  "SalsaCubaGuarachaDrums": [
+    "FUN_1000a9bd0"
+  ],
+  "SalsaCubaMamboBass": [
+    "FUN_1000e8ae0"
+  ],
+  "SalsaCubaMamboHarmony": [
+    "FUN_1000a4ad0"
+  ],
+  "SalsaCubaMamboDrums": [
+    "FUN_10008dec0"
+  ],
+  "SalsaCubaMozambiqueBass": [
+    "FUN_1000e38b0"
+  ],
+  "SalsaCubaMozambiqueHarmony": [
+    "FUN_1000a02a0"
+  ],
+  "SalsaCubaMozambiqueDrums": [
+    "FUN_1000884d0"
+  ],
+  "SalsaCubaRumbaGuaguancoBass": [
+    "FUN_1000de4f0"
+  ],
+  "SalsaCubaRumbaGuaguancoHarmony": [
+    "FUN_10009c230"
+  ],
+  "SalsaCubaRumbaGuaguancoDrums": [
+    "FUN_100083900"
+  ],
+  "SalsaCubaSonMontuno23Bass": [
+    "FUN_1000da360"
+  ],
+  "SalsaCubaSonMontuno23Harmony": [
+    "FUN_100096830"
+  ],
+  "SalsaCubaSonMontuno23Drums": [
+    "FUN_1000eedd0"
+  ],
+  "SalsaCubaSonMontuno32Bass": [
+    "FUN_1000d5940"
+  ],
+  "SalsaCubaSonMontuno32Harmony": [
+    "FUN_100090600"
+  ],
+  "SalsaCubaSonMontuno32Drums": [
+    "FUN_1000ead40"
+  ],
+  "SalsaCubaSongoBass": [
+    "FUN_1000d16b0"
+  ],
+  "SalsaCubaSongoHarmony": [
+    "FUN_10008a160"
+  ],
+  "SalsaCubaSongoDrums": [
+    "FUN_1000e5740"
+  ],
+  "SalsaCubaTimbaBass": [
+    "FUN_1000ce390"
+  ],
+  "SalsaCubaTimbaHarmony": [
+    "FUN_1000850e0"
+  ],
+  "SalsaCubaTimbaDrums": [
+    "FUN_1000e0ca0"
+  ],
+  "SalsaDominicanRepublicMerengueBass": [
+    "FUN_1000c9060"
+  ],
+  "SalsaDominicanRepublicMerengueHarmony": [
+    "FUN_1000f0c70"
+  ],
+  "SalsaDominicanRepublicMerengueDrums": [
+    "FUN_1000dbe00"
+  ],
+  "SalsaPuertoRicoBombaBass": [
+    "FUN_1000c3780"
+  ],
+  "SalsaPuertoRicoBombaHarmony": [
+    "FUN_1000ebd50"
+  ],
+  "SalsaPuertoRicoBombaDrums": [
+    "FUN_1000d7940"
+  ],
+  "SalsaPuertoRicoPlenaBass": [
+    "FUN_1000d31b0"
+  ],
+  "SalsaPuertoRicoPlenaHarmony": [
+    "FUN_10008cb50"
+  ],
+  "SalsaPuertoRicoPlenaDrums": [
+    "FUN_1000e8210"
+  ]
+}

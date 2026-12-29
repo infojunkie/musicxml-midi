@@ -1,0 +1,113 @@
+// iReal Pro style: Blues / Nola
+// Internal class: BluesNola
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4' variant 0.
+// Bass: '4root' variant 0.
+// Drums: families plain; 3 usable variants.
+// 12-bar plan (demo-derived): plain:first:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:middle:-:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 12
+Tempo 120
+
+Drum Define N35ED0 1 1680t 124 ; 2.5 960t 124 ; 3 720t 124
+Drum Define N36ED0 1 1680t 80 ; 2.5 960t 80 ; 3 720t 80
+Drum Define N37ED0 1 1680t 95 ; 2.5 960t 95 ; 4 240t 56
+Drum Define N38ED0 1 1680t 78 ; 1.5 1440t 44 ; 1.75 1320t 60 ; 2 1200t 77 ; 2.5 960t 80 ; 3 720t 95 ; 4 240t 104
+Drum Define N57ED0 1 1680t 60
+Drum Define N43ED0 3.5 480t 98
+Drum Define N47ED0 3.5 480t 82
+Drum Define N35ED1 1 1800t 124 ; 2 1320t 124 ; 3 840t 124 ; 4 360t 124 ; 4.5 120t 124
+Drum Define N36ED1 1 1800t 80 ; 2 1320t 80 ; 3 840t 80 ; 4 360t 80 ; 4.5 120t 80
+Drum Define N40ED1 1 1800t 78
+Drum Define N38ED1 1.25 1680t 67 ; 1.5 1560t 83 ; 1.75 1440t 90 ; 2.25 1200t 67 ; 2.5 1080t 83 ; 2.75 960t 90 ; 3.25 720t 67 ; 3.5 600t 83 ; 3.75 480t 90 ; 4 360t 104 ; 4.5 120t 100
+Drum Define N43ED1 2 1320t 90
+Drum Define N47ED1 3 840t 90 ; 4 360t 90 ; 4.5 120t 90
+Drum Define N35ED2 1 1680t 124 ; 2.5 960t 124 ; 3 720t 124
+Drum Define N36ED2 1 1680t 80 ; 2.5 960t 80 ; 3 720t 80
+Drum Define N37ED2 1 1680t 95 ; 2.5 960t 95 ; 4 240t 74
+Drum Define N38ED2 1 1680t 78 ; 1.5 1440t 44 ; 1.75 1320t 60 ; 2 1200t 77 ; 2.5 960t 80 ; 3 720t 94 ; 4 240t 104
+Drum Define N43ED2 3.5 480t 98
+Drum Define N47ED2 3.5 480t 82
+
+Begin Drum-N35
+    Tone 35
+    Articulate 100
+    Sequence N35ED0 N35ED2 N35ED2 N35ED2 N35ED2 N35ED2 N35ED2 N35ED2 N35ED2 N35ED2 N35ED2 N35ED1
+End
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED0 N36ED2 N36ED2 N36ED2 N36ED2 N36ED2 N36ED2 N36ED2 N36ED2 N36ED2 N36ED2 N36ED1
+End
+
+Begin Drum-N37
+    Tone 37
+    Articulate 100
+    Sequence N37ED0 N37ED2 N37ED2 N37ED2 N37ED2 N37ED2 N37ED2 N37ED2 N37ED2 N37ED2 N37ED2 z
+End
+
+Begin Drum-N38
+    Tone 38
+    Articulate 100
+    Sequence N38ED0 N38ED2 N38ED2 N38ED2 N38ED2 N38ED2 N38ED2 N38ED2 N38ED2 N38ED2 N38ED2 N38ED1
+End
+
+Begin Drum-N40
+    Tone 40
+    Articulate 100
+    Sequence z z z z z z z z z z z N40ED1
+End
+
+Begin Drum-N43
+    Tone 43
+    Articulate 100
+    Sequence N43ED0 N43ED2 N43ED2 N43ED2 N43ED2 N43ED2 N43ED2 N43ED2 N43ED2 N43ED2 N43ED2 N43ED1
+End
+
+Begin Drum-N47
+    Tone 47
+    Articulate 100
+    Sequence N47ED0 N47ED2 N47ED2 N47ED2 N47ED2 N47ED2 N47ED2 N47ED2 N47ED2 N47ED2 N47ED2 N47ED1
+End
+
+Begin Drum-N57
+    Tone 57
+    Articulate 100
+    Sequence N57ED0 z z z z z z z z z z z
+End
+
+Chord Define C1 1 80t 80 ; 1.5 1560t 86 ; 2 1320t 88 ; 2.5 1080t 91 ; 3.5 600t 88 ; 4.5 120t 70
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1.25 205t 61 ; 1.4833 815t 61 ; 1.9812 576t 61 ; 2.9813 96t 61
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1 1440t 1 127 ; 2.5 720t 1+ 127 ; 3.5 240t 1 127 ; 4 1t 1+ 127
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Blues-Nola  iReal Pro Blues: Nola

@@ -1,0 +1,98 @@
+// iReal Pro style: Brazilian / Bossa Cha
+// Internal class: BrazilianBossaCha
+// Auto-generated from the Swift style dictionaries.
+//
+// Harmony: '4A' variant 0.
+// Bass: '4rootA' variant 0.
+// Drums: families plain; 3 usable variants.
+// 24-bar plan (demo-derived): plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:last:-:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:last:-:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:middle:A:0 plain:last:-:0
+//
+// Approximations: MMA cannot switch bass/chord patterns by chord
+// quality and uses its own chord voicings; drums are exact.
+
+SeqClear
+TimeSig 4/4
+Time 4
+SeqSize 24
+Tempo 120
+
+Drum Define N101ED0 1 67t 77
+Drum Define N10ED0 1 1684t 70 ; 3 724t 70
+Drum Define N38ED0 1.5 193t 100 ; 2 209t 100 ; 3.0146 200t 100 ; 4.0104 212t 110 ; 4.5083 1t 110
+Drum Define N8ED0 1.5 1444t 89 ; 2.5 964t 61 ; 3.5 484t 89 ; 4 244t 82
+Drum Define N9ED0 2 1204t 89 ; 4.5 4t 62
+Drum Define N36ED0 3 724t 122 ; 4 244t 122
+Drum Define N10ED1 1 480t 70 ; 3 480t 70
+Drum Define N101ED1 1.0083 72t 80 ; 2.9958 67t 78
+Drum Define N8ED1 1.5 71t 89 ; 2.5 71t 61 ; 3.5 71t 89 ; 4 71t 82
+Drum Define N9ED1 2 71t 89
+Drum Define N36ED1 3 480t 122 ; 4 71t 122
+Drum Define N101ED2 1 67t 77 ; 3 72t 80
+Drum Define N10ED2 1 1511t 70 ; 3 551t 70
+Drum Define N8ED2 1.5 1271t 89 ; 2.5 791t 61 ; 3.5 311t 89 ; 4 71t 82
+Drum Define N9ED2 2 1031t 89
+Drum Define N36ED2 3 551t 122 ; 4 71t 122
+
+Begin Drum-N8
+    Tone 8
+    Articulate 100
+    Sequence N8ED1 N8ED1 N8ED1 N8ED1 N8ED1 N8ED1 N8ED1 N8ED0 N8ED1 N8ED1 N8ED1 N8ED1 N8ED1 N8ED1 N8ED1 N8ED0 N8ED1 N8ED1 N8ED1 N8ED1 N8ED1 N8ED1 N8ED1 N8ED0
+End
+
+Begin Drum-N9
+    Tone 9
+    Articulate 100
+    Sequence N9ED1 N9ED1 N9ED1 N9ED1 N9ED1 N9ED1 N9ED1 N9ED0 N9ED1 N9ED1 N9ED1 N9ED1 N9ED1 N9ED1 N9ED1 N9ED0 N9ED1 N9ED1 N9ED1 N9ED1 N9ED1 N9ED1 N9ED1 N9ED0
+End
+
+Begin Drum-N10
+    Tone 10
+    Articulate 100
+    Sequence N10ED1 N10ED1 N10ED1 N10ED1 N10ED1 N10ED1 N10ED1 N10ED0 N10ED1 N10ED1 N10ED1 N10ED1 N10ED1 N10ED1 N10ED1 N10ED0 N10ED1 N10ED1 N10ED1 N10ED1 N10ED1 N10ED1 N10ED1 N10ED0
+End
+
+Begin Drum-N36
+    Tone 36
+    Articulate 100
+    Sequence N36ED1 N36ED1 N36ED1 N36ED1 N36ED1 N36ED1 N36ED1 N36ED0 N36ED1 N36ED1 N36ED1 N36ED1 N36ED1 N36ED1 N36ED1 N36ED0 N36ED1 N36ED1 N36ED1 N36ED1 N36ED1 N36ED1 N36ED1 N36ED0
+End
+
+Begin Drum-N38
+    Tone 38
+    Articulate 100
+    Sequence z z z z z z z N38ED0 z z z z z z z N38ED0 z z z z z z z N38ED0
+End
+
+Begin Drum-N101
+    Tone 101
+    Articulate 100
+    Sequence N101ED1 N101ED1 N101ED1 N101ED1 N101ED1 N101ED1 N101ED1 N101ED0 N101ED1 N101ED1 N101ED1 N101ED1 N101ED1 N101ED1 N101ED1 N101ED0 N101ED1 N101ED1 N101ED1 N101ED1 N101ED1 N101ED1 N101ED1 N101ED0
+End
+
+Chord Define C1 1.4896 354t 100 ; 3.4896 360t 100
+Begin Chord-Piano
+    Voice Piano1
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C1
+End
+
+Chord Define C2 1 120t 70 ; 1.4958 34t 54 ; 1.9958 122t 70 ; 2.4958 34t 54 ; 2.9958 135t 70 ; 3.4937 333t 70 ; 4.4958 34t 54
+Begin Chord-Guitar
+    Voice JazzGuitar
+    Octave 5
+    Voicing Mode=Optimal
+    Articulate 100
+    Sequence C2
+End
+
+Bass Define B1 1.9875 486t 1 100 ; 2 471t 1+ 100 ; 3.5 480t 1 90 ; 3.5104 475t 1+ 90 ; 4 240t 1 100 ; 4.0104 235t 1+ 100
+Begin Bass
+    Voice AcousticBass
+    Octave 3
+    Articulate 100
+    Sequence B1
+End
+
+DefGroove Brazilian-BossaCha  iReal Pro Brazilian: Bossa Cha
